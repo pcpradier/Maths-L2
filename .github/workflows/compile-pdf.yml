@@ -28,8 +28,11 @@ jobs:
           sudo mv tectonic /usr/local/bin/tectonic
           tectonic --version
 
-      - name: Draft mode for missing image files
-        run: sed -i 's/\\usepackage{graphicx}/\\usepackage[draft]{graphicx}/' tex/*.tex
+      - name: Neutralize unavailable bits (missing images, unused slashbox)
+        run: |
+          sed -i 's/\\usepackage{graphicx}/\\usepackage[draft]{graphicx}/' tex/*.tex
+          sed -i 's/^\\usepackage{slashbox}/%\\usepackage{slashbox} (non dispo, non utilise)/' tex/*.tex
+          grep -c 'usepackage{slashbox}' tex/*.tex || true
 
       - name: Compile every .tex
         run: |
@@ -41,16 +44,18 @@ jobs:
               echo "OK: $f"
             else
               echo "FAILED: $f"
-              fail=1
+              fail=$((fail+1))
             fi
           done
+          echo "echecs=$fail"
           ls -la pdf/
-          echo "fail=$fail"
 
       - name: Zip the PDFs
         run: |
+          n=$(ls pdf/*.pdf 2>/dev/null | wc -l)
+          echo "PDF produits: $n"
+          if [ "$n" -eq 0 ]; then echo "Aucun PDF compile"; exit 1; fi
           cd pdf
-          ls *.pdf | wc -l
           zip -q ../Maths-L2_2026-2027_PDF.zip *.pdf
           cd ..
           ls -la Maths-L2_2026-2027_PDF.zip
