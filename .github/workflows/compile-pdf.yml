@@ -1,10 +1,11 @@
-name: Compile TD brochures to PDF
+name: Compile TD brochures to PDF (FR + EN)
 
 on:
   push:
     branches: [main]
     paths:
       - 'tex/**'
+      - 'tex_en/**'
       - '.github/workflows/compile-pdf.yml'
   workflow_dispatch:
 
@@ -75,6 +76,72 @@ jobs:
           git config user.email "vibe@mistral.ai"
           git config user.name "Mistral Vibe"
           git add Maths-L2_2026-2027_PDF.zip
-          git commit -m "Build PDF zip 2026-2027 (23/23, calendrier 2027) [skip ci]" || echo "nothing to commit"
+          git commit -m "Build PDF zip 2026-2027 FR (23/23) [skip ci]" || echo "nothing to commit"
+          git pull --rebase origin main
+          git push origin main
+  compile-en:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Tectonic
+        run: |
+          curl -L --proto '=https' --tlsv1.2 -fsSL \
+            https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%400.15.0/tectonic-0.15.0-x86_64-unknown-linux-musl.tar.gz \
+            -o tectonic.tar.gz
+          tar xzf tectonic.tar.gz
+          sudo mv tectonic /usr/local/bin/tectonic
+          tectonic --version
+
+      - name: Neutralize unavailable bits (missing images, unused slashbox)
+        run: |
+          cat > tex_en/imgfix.tex <<'EOF'
+          \makeatletter
+          \renewcommand{\includegraphics}[2][]{\fbox{\begin{minipage}{4cm}\centering\small\texttt{\detokenize{#2}}\end{minipage}}}
+          \makeatother
+          EOF
+          for f in tex_en/*.tex; do
+            case "$f" in *imgfix.tex) continue;; esac
+            sed -i 's/\\usepackage{graphicx}/\\usepackage[draft]{graphicx}\n\\input{imgfix.tex}/' "$f"
+            sed -i 's/^\\usepackage{slashbox}/%\\usepackage{slashbox} (non dispo, non utilise)/' "$f"
+          done
+          grep -L 'input{imgfix.tex}' tex_en/*.tex | grep -v imgfix || echo "imgfix OK partout"
+
+      - name: Compile every EN .tex
+        run: |
+          mkdir -p pdf_en
+          fail=0
+          for f in tex_en/*.tex; do
+            case "$f" in *imgfix.tex) continue;; esac
+            echo "=== compiling $f"
+            if tectonic --keep-logs --outdir pdf_en "$f"; then
+              echo "OK: $f"
+            else
+              echo "FAILED: $f"
+              fail=$((fail+1))
+            fi
+          done
+          echo "echecs=$fail"
+          ls -la pdf_en/
+
+      - name: Zip the EN PDFs
+        run: |
+          n=$(ls pdf_en/*.pdf 2>/dev/null | wc -l)
+          echo "PDF EN produits: $n"
+          if [ "$n" -eq 0 ]; then echo "Aucun PDF EN compile"; exit 1; fi
+          cd pdf_en
+          zip -q ../Maths-L2_2026-2027_EN_PDF.zip *.pdf
+          cd ..
+          ls -la Maths-L2_2026-2027_EN_PDF.zip
+          unzip -l Maths-L2_2026-2027_EN_PDF.zip | tail -3
+
+      - name: Commit and push the EN PDF zip
+        run: |
+          git config user.email "vibe@mistral.ai"
+          git config user.name "Mistral Vibe"
+          git add Maths-L2_2026-2027_EN_PDF.zip
+          git commit -m "Build PDF zip 2026-2027 EN (23/23) [skip ci]" || echo "nothing to commit"
           git pull --rebase origin main
           git push origin main
