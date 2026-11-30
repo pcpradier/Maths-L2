@@ -1,0 +1,412 @@
+\documentclass[english]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage[english]{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=3cm,lmargin=2.5cm,rmargin=2.5cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsfrench{\renewcommand{\chaptername}{Session}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+\usepackage{enumitem}
+%package to customize the appearance of enumerate environments
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%essential package to load for maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Paris 1 University  } 
+\fancyhead[C]{Mathematics L2 S4 } 
+\fancyhead[R]{ 2026-2027}
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{Session}
+ 
+\begin{center}
+	\huge{L2 - Paris School of Economics}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	%\Large{Preparation for the exam in} \\
+	\huge{\textbf{Linear Algebra and Optimization (2)}\\
+	Pierre-Charles Pradier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+
+
+
+
+\setcounter{chapter}{0}
+
+
+\section{Tutorial 1: Revision: Study of real-valued functions of one real variable}
+
+\subsection{Principles for studying a function of one variable }
+\begin{itemize}
+\item  The domain ;
+\item  Parity ; 
+\item  Monotonicity: The first derivative ; 
+\item  Convexity/concavity ; 
+\item  Limits and asymptotes ;  
+\item  The variation table ; 
+\item  Graph of the function. 
+\end{itemize}
+
+\subsection{Exercises}
+\begin{enumerate}
+		
+		\item Study the following functions:
+			\begin{enumerate}
+				\item $f(x)=\dfrac{2x-3}{5x+4}$
+				\item $g(x)=\dfrac{x}{\ln{x}}$
+				
+				
+			\end{enumerate}
+			
+	\textbf{Solution:}
+Reminder of the key points to cover when studying a function:
+\begin{itemize}
+\item Domain, parity
+\item Asymptotes
+\item First and second derivatives
+\item Nature of candidate points for an extremum and monotonicity: sign table
+\item Graph
+\end{itemize}
+
+\begin{enumerate}
+\item $f(x)=\dfrac{2x-3}{5x+4}$. 
+\begin{itemize}
+\item
+Its domain is $\mathcal D_f=\mathbb R \setminus\left\{-\dfrac{4}{5} \right\}$. The function $f$ is defined and continuous on $\mathcal D_f$. 
+$$f(-x)=\dfrac{-2x-3}{-5x+4}\neq f(x) \ \textrm{ et } \neq -f(x)$$
+it is therefore neither even nor odd.
+\item 
+Looking for an asymptote: 
+$$\lim\limits_{x \to \left(-\dfrac{4}{5}\right)^{\pm}}f(x)=\dfrac{2\cdot \dfrac{-4}{5}-3}{0^{\pm}}=\mp \infty.$$
+There is a vertical asymptote with equation $x=-\frac{4}{5}$.\newline
+Since $2x-2 \underset{\pm \infty}{\sim}2x$ and $5x+4 \underset{\pm \infty}{\sim}5x$, $f(x) \underset{\pm\infty}{\sim}\dfrac{2x}{5x}=\dfrac{2}{5}$. The function $f$ has a horizontal asymptote with equation $y=\dfrac{2}{5}$ at infinity (both positive and negative).
+\item Derivatives:
+$$f'(x)=\frac{2(5x+4)-5(2x-3)}{(5x+4)^2}=\frac{23}{(5x+4)^2}>0$$
+the function $f$ is increasing on its domain and has no stationary point. 
+$$f''(x)=-46(5x+4)^{-3}(5)=\frac{-230}{(5x+4)^3}$$
+The function is convex for all $x<-4/5$ and concave for all $x>-4/5$.
+
+\begin{center}
+\includegraphics[scale=1]{tabvar1.pdf}
+\end{center}
+
+\begin{center}
+\definecolor{zzttff}{rgb}{0.6,0.2,1.}
+\begin{tikzpicture}[line cap=round,line join=round,>=triangle 45,x=1.0cm,y=1.0cm,scale=1.3]
+\draw[->,color=black] (-5.170580364723323,0.) -- (3.677128581433766,0.);
+\foreach \x in {-5.,-4.,-3.,-2.,-1.,1.,2.,3.}
+\draw[shift={(\x,0)},color=black] (0pt,2pt) -- (0pt,-2pt) node[below] {\footnotesize $\x$};
+\draw[->,color=black] (0.,-2.9896816649419224) -- (0.,4.225777527355171);
+\foreach \y in {-2.,-1.,1.,2.,3.,4.}
+\draw[shift={(0,\y)},color=black] (2pt,0pt) -- (-2pt,0pt) node[left] {\footnotesize $\y$};
+\draw[color=black] (0pt,-10pt) node[right] {\footnotesize $0$};
+\clip(-5.170580364723323,-2.9896816649419224) rectangle (3.677128581433766,4.225777527355171);
+\draw [line width=1.2pt,domain=-5.170580364723323:3.677128581433766] plot(\x,{(--0.4-0.*\x)/1.});
+\draw [line width=1.2pt] (-0.8,-2.9896816649419224) -- (-0.8,4.225777527355171);
+\draw[line width=1.2pt,color=zzttff,smooth,samples=100,domain=-5.170580364723323:-0.82] plot(\x,{((2.0*(\x)-3.0)/(5.0*(\x)+4.0)});
+\draw[line width=1.2pt,color=zzttff,smooth,samples=100,domain=-0.78:3.6] plot(\x,{(2.0*(\x)-3.0)/(5.0*(\x)+4.0)});
+\begin{scriptsize}
+\draw[color=black] (-4.8542999948743,0.6561846076986807) node {$2/5$};
+\draw[color=black] (-1.2,4.118994833177412) node {$-4/5$};
+\draw[color=zzttff] (-5,0.22905383098764776) node {$f$};
+\end{scriptsize}
+\end{tikzpicture}
+%\end{document}
+\end{center}
+
+
+
+ 
+\end{itemize}
+
+\item $g(x)=\dfrac{x}{\ln{x}}$
+\begin{itemize}
+\item The function $\ln$ is defined on $\mathbb R^*_+$. Since it is in the denominator, we need $\ln{x}\neq 0 \Leftrightarrow x \neq 1$. The domain of $g(x)$ is $\mathcal D_g=\mathbb R^*_+ \setminus\{1\}$. The function cannot be symmetric since for all $x \in \mathcal D_g$, $(-x) \notin \mathcal D_g$. The function $g$ is defined and continuous on $\mathcal D_g$. 
+\item Looking for asymptotes:
+$$\lim\limits_{x \to 1^{\pm}}g(x)=\pm\infty.$$
+The function has a vertical asymptote with equation $x=1$.\newline
+Looking for a horizontal asymptote:
+$$\lim\limits_{x \to +\infty}g(x)=+\infty$$
+by the theorem on comparative growth rates. Hence there is no horizontal asymptote.\newline
+Looking for an oblique asymptote: 
+$$\lim\limits_{x \to +\infty}\frac{g(x)}{x}=0^+$$
+$$\lim\limits_{x \to +\infty}(g(x)-0\cdot x)=+\infty$$
+No oblique asymptote.
+\item Derivatives:
+$$g'(x)=\frac{\ln{x}-1}{(\ln{x})^2}=\frac{1}{\ln{x}}-\frac{1}{(\ln{x})^2} $$
+$$g''(x)=\frac{-1}{x(\ln{x})^2}+\frac{2}{x(\ln{x})^3}=\frac{2-\ln{x}}{x(\ln{x})^3} $$
+The first derivative vanishes at $x=e$ and $g''(e)>0$. The candidate point $x=e$ is therefore a local minimum. The second derivative is negative for $x \in ]0,1[$ and $x\in  ]e^2;+\infty[$ and positive for $x \in ]1,e^2[$. 
+
+\begin{center}
+\includegraphics[scale=1]{tabvar2.pdf}
+\end{center}
+\begin{center}
+
+\begin{tikzpicture}[line cap=round,line join=round,>=triangle 45,x=1.0cm,y=1.0cm]
+\draw[->,color=black] (-0.8679888223940943,0.) -- (9.670905402009208,0.);
+\foreach \x in {,1.,2.,3.,4.,5.,6.,7.,8.,9.}
+\draw[shift={(\x,0)},color=black] (0pt,2pt) -- (0pt,-2pt) node[below] {\footnotesize $\x$};
+\draw[->,color=black] (0.,-2.716953356671132) -- (0.,5.877696588402573);
+\foreach \y in {-2.,-1.,1.,2.,3.,4.,5.}
+\draw[shift={(0,\y)},color=black] (2pt,0pt) -- (-2pt,0pt) node[left] {\footnotesize $\y$};
+\draw[color=black] (0pt,-10pt) node[right] {\footnotesize $0$};
+\clip(-0.8679888223940943,-2.716953356671132) rectangle (9.670905402009208,5.877696588402573);
+\draw[line width=1.2pt,smooth,samples=100,domain=0.1:0.9670905402009208] plot(\x,{(\x)/ln((\x))});
+\draw[line width=1.2pt,smooth,samples=100,domain=1.1:9] plot(\x,{(\x)/ln((\x))});
+\draw (1.,-2.716953356671132) -- (1.,5.877696588402573);
+\begin{scriptsize}
+\draw[color=black] (0.24041212189659783,-0.11857081513722123) node {$f$};
+\draw[color=black] (1.1852785006362043,5.750503037418396) node {$1$};
+\end{scriptsize}
+\end{tikzpicture}
+
+\end{center}
+
+
+
+\end{itemize}
+\end{enumerate}	
+
+\item{Local and global extrema}%\footnote{N. Hayek and JP. Leca, Mathematics for Economics in 27 Flashcards. Ed. Dunod, 2011}
+		\begin{flushleft}
+			\noindent
+			%\newline
+		Study the local and global extrema of the following functions:\\
+		\begin{enumerate}
+		\begin{multicols}{2}
+			\item $f\left( x\right) =-2x^{3}+12x+3$.
+				\item $g\left( x\right) =-x\cdot \ln{x},\ x\in{\mathbb R_{+}^{\ast}}$.
+			%\item $h\left( x\right) =xe^{x}-3$.
+			\end{multicols}
+		\end{enumerate}	
+ 
+		\end{flushleft}
+	 
+		
+
+
+\textbf{Solution:}		
+		 
+			\begin{enumerate}
+				\item \textbf{$f\left( x\right) =-2x^{3}+12x+3$.}\\
+				First-order necessary condition: We look for $x$ such that $f^{'}\left( x\right)=0$.\\
+				$f^{'}\left( x\right)=-6x^{2}+12$ so $f^{'}\left( x\right)=0\Rightarrow{x^{2}=2}$ hence $x_{1}=\sqrt{2}$ and $x_{1}=-\sqrt{2}$.\\
+				The second-order necessary conditions determine the nature of the extremum: \\
+				$f^{''}\left( x\right)=-12x$.\\
+				$f^{''}\left( \sqrt{2}\right)=-12\cdot \sqrt{2}<0$ so $f$ has a \textit{local maximum} at $x=\sqrt{2}$ ;\\
+				$f^{''}\left( -\sqrt{2}\right)=-12\cdot (-\sqrt{2})>0$ so $f$ has a \textit{local minimum} at $x=-\sqrt{2}$ ;\newline
+				
+				Are the max and min global?\\
+				Note that $f''(x)$ is not of constant sign and changes sign when the variable $x$ passes through the value $x=0$. Moreover, $\lim\limits_{x\longrightarrow{+\infty}}f\left( x\right) =-\infty$ and $\lim\limits_{x\longrightarrow{-\infty}}f\left( x\right) =+\infty$ so these minimum and maximum are local.\newline 
+				
+				\item \textbf{$g\left( x\right) =-x\cdot\ln{x}, x\in{\mathbb R_{+}^{\ast}}$.}\\
+				First-order necessary condition: We look for $x$ such that $f^{'}\left( x\right)=0$.\\
+				$f^{'}\left( x\right)=(-1)\ln{x}+(-x)\cdot\dfrac{1}{x}=-\ln{x}-1$ so $f^{'}\left( x\right)=0$ if $\ln{x}=-1 \Leftrightarrow e^{\ln{x}}=e^{-1}\Leftrightarrow x=\dfrac{1}{e}$. Hence $x=\dfrac{1}{e}=e^{-1}$ is a candidate for an extremum.\\
+				The second-order necessary conditions determine the nature of the extremum: \\
+				$f^{''}\left( x\right)=\dfrac{-1}{x}<0$, $\forall{x}\in{\mathbb R_{+}^{\ast}}.$ Hence the function is strictly concave on its domain. Thus the extremum is a global maximum.\\
+				Moreover: $\lim\limits_{x\longrightarrow{+\infty}}f\left( x\right) =-\infty$ and $\lim\limits_{x\longrightarrow{0^{+}}}f\left( x\right) =0^-$. This confirms that the maximum is indeed global.\newline 
+				
+%				\item BONUS : \textbf{$h\left( x\right) =xe^{x}-3$.}\\
+%				First-order necessary condition: We look for $x$ such that $f^{'}\left( x\right)=0$.\\			
+%				$f^{'}\left( x\right)=e^{x}\left( x+1\right) $ so $e^{x}\left( x+1\right) =0\Rightarrow{x=-1}$.\\
+%				The second-order necessary conditions reveal the nature of the extremum : \\
+%				$f^{''}\left( x\right)=e^{x}\left( x+2\right)$ hence $f^{''}\left( -1\right)=e^{-1}\left( -1+2\right)>0.$ It is a minimum. Local or global?\\
+%				
+%				Because $f^{''}\left( x\right)$ is not \underline{strictly} positive over the whole domain, the second derivative changes sign when $x$ passes through the point $(-2)$, it is a local minimum.\newline 
+				
+			\end{enumerate}	
+%		\end{flushleft}
+%		
+		\item{Extrema}
+		\begin{flushleft}
+			Let $f\left( x\right) =x^{3}+\lambda x$. 
+				Discuss the existence of extrema depending on the values of the parameter $\lambda$.\newline
+				
+\textbf{Solution:}\\
+
+			$f^{'}\left( x\right) =3x^{2}+\lambda$.\newline
+			
+			If $\lambda=0$ then $f^{'}\left( x\right) =3x^{2}$ so $f^{'}\left( x\right) = 0 \Rightarrow 3x^{2}=0$. The only critical point is $x=0$.\\
+			
+			But it is neither a maximum nor a minimum since  $f^{''}\left( 0\right) =0$. Indeed, $f^{''}\left( x\right) =6x$.\newline
+			
+			If $\lambda>0$ then $f^{'}\left( x\right) =3x^{2}+\lambda$ so $f^{'}\left( x\right) >0$. The function is strictly increasing on $R$. There is no critical point.\newline
+			
+			If $\lambda<0$ then $f^{'}\left( x\right) =3x^{2}+\lambda$ with $\lambda<0$, so $f^{'}\left( x\right) =3x^{2}-\lvert \lambda\rvert$. Then $f^{'}\left( x\right) = 0 \Rightarrow x^{1}=\sqrt{\dfrac{\lvert \lambda\rvert}{3}}$ and $x^{2}=-\sqrt{\dfrac{\lvert \lambda\rvert}{3}}$.\\
+			Given that $f^{'}\left( x\right) >0 $ when $x\in{\left] -\infty, x^{2}\right[  \cup \left]  x^{1},+\infty\right[ }$, the function is increasing on these two intervals.\\
+			Given that $f^{'}\left( x\right) <0 $ when $x\in{\left]  x^{2},x^{1}\right[ }$, the function is decreasing on this interval.\\
+			We can conclude that $x^{1}$ is a local minimum and $x^{2}$ is a local maximum.\newline
+			
+		\end{flushleft}
+
+%\item 
+%		\begin{flushleft}
+%			\noindent
+%			\newline
+%			Let the function $f\left( x\right) $ be defined by: $f\left( x\right) =\left( 2x+3\right) e^{-x}$
+%
+%\begin{enumerate}
+%	\item Determine the candidate points for an extremum.
+%	\item Determine their nature.
+%	\item Determine the intervals where $f\left( x\right) $ is convex, concave.
+%	\item Plot its graph.
+%	\item Same questions with the functions $h\left( x\right) =x^{3}-6x^{2}+9x-3$ and $g\left( x\right) =\dfrac{x+4}{\sqrt{x-1}}$\newline
+%\end{enumerate}
+%
+%  
+%		\end{flushleft}	
+%
+%
+%\textbf{Solution:}\\
+% \textbf{Let the function $f\left( x\right) $ be defined by: $f\left( x\right) =\left( 2x+3\right) e^{-x}$}\\
+% 
+% 
+%			\begin{enumerate}
+%				\item \textbf{Determine the candidate points for an extremum.}\\
+%				Derivative of the product type $\left( u.v\right) ^{'}=u^{'}v+uv^{'}.$
+%				$$f^{'}\left( x\right) =2e^{-x}-\left( 2x+3\right)e^{-x}=-e^{-x}\left( 2x+1\right) .$$
+%				Candidate points: $x$ such that $f^{'}\left( x\right) =0$.\\
+%				Since $-e^{-x}\neq 0$ for all $x$, we set the second factor to zero: $(2x+1)=0 \Leftrightarrow x=-1/2$ is the only candidate point for an extremum.\\ 
+%				
+%				\item  \textbf{Determine their nature.}\\
+%				Nature of the candidate points: sign of the second derivative at the point considered.\\
+%				$$f''(x)= e^{-x}(2x+1)-2\cdot e^{-x}=e^{-x}(2x-1).$$
+%				Note that $f''(x)=0$ when $x=1/2$, $f''(x)>0$ if $x>1/2$ and $f''(x)<0$ for $x<1/2$. Hence, at the candidate point $x=-1/2$,\ $f''(-1/2)<0$, it is a local maximum. 				
+%			
+%				
+%			 
+%				
+%				\item \textbf{Determine the intervals where $f\left( x\right) $ is convex, concave.} Since $f''(x)>0$ if $x>1/2$, the function is convex on $]1/2,+\infty[$ and $f''(x)<0$ for $x<1/2$, the function is concave on $]-\infty,1/2[$.
+%				
+%				
+%				
+%				\item \textbf{Plot its graph.} With $\lim\limits_{x \to + \infty}=0^+$ and $\lim\limits_{x \to - \infty}=-\infty$.
+%				\begin{center}
+%				\includegraphics[scale=0.8]{D7_ex5_a.pdf}
+%				\end{center}
+%\end{enumerate}
+%				Let the function $h\left( x\right) =x^{3}-6x^{2}+9x-3$ 
+%			
+%\begin{enumerate}
+%\item Candidate points for an extremum:
+%\begin{align*}
+%h'(x)&=3x^2-12x+9=0 \\
+%    &\Leftrightarrow 3(x^2-4x+3)=0\\
+%    &\Leftrightarrow 3(x-1)(x-3)=0\\
+%    &\Leftrightarrow x=1\qquad \textrm{ or }\qquad x=3
+%\end{align*}
+%
+%
+%\item Nature of the candidate points:
+%\begin{align*}
+%h''(x)&=6x-12\\
+%        &=0\qquad \textrm{in $x=2$}\\
+%        &>0\qquad \textrm{for $x>2$}\\
+%        &<0\qquad \textrm{for $x<2$}.
+%\end{align*}
+%Hence at $x=1$ the function $h$ has a local maximum and at $x=3$ a local minimum. 
+%
+%\item Interval(s) of concavity/convexity: the function is concave on $]-\infty,2[$ and convex on $]2,+\infty[$.
+%\item Graph:
+%\begin{center}
+%\includegraphics[scale=0.8]{D7_ex5_b.pdf}
+%\end{center}
+%
+%\end{enumerate}
+%
+%Let the function be $g\left( x\right) =\dfrac{x+4}{\sqrt{x-1}}$
+%\begin{enumerate}
+%\item Candidate points for an extremum:
+%\begin{align*}
+%g'(x)&=\dfrac{\sqrt{x-1}-(x+4)\dfrac{1}{2\sqrt{x-1}}}{x-1}\\
+%    &=\dfrac{1}{\sqrt{x-1}}-\dfrac{x+4}{2(x-1)^{3/2}}\\
+%    &=\dfrac{(2x-2)-(x+4)}{2(x-1)^{3/2}}\\
+%    &=\dfrac{x-6}{2(x-1)^{3/2}}
+%\end{align*}
+%which vanishes at $x=6$
+%
+%\item Nature of the candidate points:
+%\begin{align*}
+%g''(x)&=\dfrac{2(x-1)^{3/2}-(2)(3/2)(x-1)^{1/2}(1)(x-6)}{4(x-1)^3}\\
+%        &=\dfrac{2(x-1)^{2/2}-3(x-6)}{4(x-1)^{5/2}}\\
+%        &=\dfrac{16-x}{4(x-1)^{5/2}}.
+%\end{align*}
+%At $x=6$, the numerator is positive and the denominator is positive. The function $g$ has a local minimum at the point $x=6$.
+%
+%
+%\item Interval(s) of concavity/convexity: The second derivative $g''$ vanishes at $x=16$. It is positive for all $x \in ]1,16[$ where the function is convex and negative for all $x \in ]16,+\infty[$ where the function is concave. 
+%\item Graph:
+%\begin{center}
+%\includegraphics[scale=0.8]{D7_ex5_c.pdf}
+%\end{center}
+%\end{enumerate}
+
+%\item
+%	\begin{flushleft}
+%		\noindent
+%		\newline
+%		Study the following functions:
+%		\begin{enumerate}
+%			\item $f(x)=\dfrac{2x-3}{5x+4}$
+%			\item $g(x)=\dfrac{x}{\ln{x}}$
+%			\item $h(x)=\dfrac{(x-2)^3}{(x-3)^2}$
+%			
+%		\end{enumerate}
+%	
+%\end{flushleft}	
+
+
+\end{enumerate}		
+
+
+\end{document}
