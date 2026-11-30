@@ -17,13 +17,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
-      - name: Checkout (main a jour)
+      - name: Checkout (main a jour, avec token)
         run: |
-          git clone --depth 1 https://github.com/pcpradier/Maths-L2.git repo
+          git clone --depth 1 "https://x-access-token:\${GITHUB_TOKEN}@github.com/\${GITHUB_REPOSITORY}.git" repo
           cd repo
           git config user.email "vibe@mistral.ai"
           git config user.name "Mistral Vibe"
-        # on travaille dans ./repo
+
       - name: Install Tectonic
         run: |
           curl -L --proto '=https' --tlsv1.2 -fsSL \
