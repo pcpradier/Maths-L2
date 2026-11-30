@@ -1,0 +1,312 @@
+\documentclass[french]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=3cm,lmargin=2.5cm,rmargin=2.5cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+\usepackage{comment}
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsfrench{\renewcommand{\chaptername}{Séance}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+\usepackage{enumitem}
+%package pour customiser l'aspect des environnement enumerate
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%package essentiel  charger pour les maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Université-Paris 1  } 
+\fancyhead[C]{Mathématiques L2 S4 } 
+\fancyhead[R]{ 2026-2027} 
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{TD}
+ 
+\begin{center}
+	\huge{L2 - École d'Économie de la Sorbonne}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	%\Large{Préparation à l'épreuve de} \\
+	\huge{\textbf{Algèbre linéaire et optimisation (2)}\\
+	Pierre-Charles Pradier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+
+
+
+
+\setcounter{section}{3}
+
+
+
+\section{TD 4 : Calcul de différentielles (fonctions à une variable) et Taylor-Maclaurin - Rappel : calcul de dérivées partielles}
+
+\begin{enumerate}
+		
+	\item Approximation du premier degré\newline
+		L'approximation du premier degré de la fonction $f$ au voisinage de $x=a$ s'écrit
+		$$f(x) \approx f(a)+f'(a)(x-a).$$
+
+		\begin{enumerate}
+		
+			\item Déterminez l'approximation du premier degré de $f(x)=\sqrt[3]{x}$ au voisinage de $x=1$. %H-S français p.215
+			
+%\begin{comment}
+				\textit{Corrigé :}\newline
+%				\begin{center}
+%					\includegraphics[scale=0.6]{2_1}
+%				\end{center}
+				$f(1)=1, f'(1)=\frac{1}{3}$ donc $f(x) \approx 1+\frac{1}{3}(x-1)$ au voisinage de $x=1$
+%\end{comment}
+		
+
+			\item Déterminez l'approximation du premier degré de $f(k)=120k^{1/3}$ dans un voisinage du point $k=64$. %H-S instructor manual p. 37 
+
+%\begin{comment}
+				\textit{Corrigé :}\newline
+%				\begin{center}
+%					\includegraphics[scale=0.6]{2_2.jpeg}
+%				\end{center}
+				$f(64)=480, f'(64)=\frac{5}{2}$ donc $f(k) \approx 480+\frac{5}{2}(k-64)$ au voisinage de $x=64$
+%\end{comment}
+
+			
+			\item \textbf{La règle du 70}. Montrez qu'un montant $K$ placé au taux d'intérêt annuel de $p\ \%\ $ double de valeur en $t$ années, avec $$t=\frac{\ln 2}{\ln{(1+p/100})}.$$ %H-S français p.215
+
+%\begin{comment}
+				\textit{Corrigé :}\newline
+%				\begin{center}
+%					\includegraphics[scale=0.6]{2_3.jpeg}
+%				\end{center}
+				$K_t=(1+\frac{p}{100})^tK$. $K_t=2K$ quand $2K=(1+\frac{p}{100})^tK$ soit $\ln2=t\ln(1+\frac{p}{100})$. Donc le capital est doublé quand $t=\frac{\ln2}{\ln(1+\frac{p}{100})}.$\newline
+				$\ln2 \approx 0.7$. Par ailleurs, $\ln(1+x) \approx x$, donc $\ln(1+\frac{p}{100}) \approx \frac{p}{100}$. Donc le capital est doublé quand $t=\frac{\ln2}{\ln(1+\frac{p}{100})} \approx \frac{0.7}{\frac{p}{100}}=\frac{70}{p}.$
+%\end{comment}
+
+		\end{enumerate}
+
+
+	\item Différentielle\newline
+		La différentielle de la fonction $y=f(x)$ se note
+		$$dy=f'(x)dx.$$
+		Calculez les différentielles suivantes :
+			%H-S instructor manual p. 37
+
+		\begin{multicols}{4}
+		\begin{enumerate}
+			\item $d(x^{10}-10)$
+			\item $d(\ln{(x^2+2)})$
+			\item $d(\ln{(\sqrt{K}+1/\sqrt{K})})$
+			\item $d(\rho 2 ^{-1/\rho})$ 
+		\end{enumerate}
+		\end{multicols}
+
+%\begin{comment}
+		\textit{Corrigé :}
+%		 \begin{center}
+%			\includegraphics[scale=0.4]{2_4.jpeg}
+%		\end{center}
+		\begin{multicols}{2}
+		\begin{enumerate}
+			\item $10x^9dx$
+			\item $\frac{2xdx}{x^2+2}$
+			\item $\frac{k-1}{2k(k+1)}dk$
+			\item $2^{-1/\rho}(1+\frac{\ln2}{\rho})d\rho$ 
+		\end{enumerate}
+		\end{multicols}
+%		Correct answer for 6. : $d\left(\ln{\left(\sqrt{k}+\frac{1}{\sqrt{k}}\right)}\right)=d\left(\ln{\left(\frac{k+1}{k^{1/2}} \right)}\right)=d\left(\ln{(k+1)}-1/2\ln{k} \right)=\left(\frac{1}{k+1}-\frac{1}{2k}\right)dk=\frac{k-1}{2k(k+1)}dk$.
+%\end{comment}
+
+
+	\item Approximations polynomiales : la formule de Taylor\newline
+		L'approximation du second degré de $f(x)$ au voisinage de $x=a$ s'écrit
+		$$f(x) \approx f(a)+f'(a)(x-a)+\frac{1}{2}f''(a)(x-a)^2.$$
+		L'approximation de Taylor de degré $n$ au voisinage de $x=a$ s'écrit
+		$$f(x) \approx f(a)+\frac{f'(a)}{1!}(x-a)+\frac{f''(a)}{2!}(x-a)^2+\cdots+\frac{f^{(n)}(a)}{n!}(x-a)^n.$$
+		La formule de Taylor autour de $0$ avec reste :
+		$$f(x)=f(0)+\frac{1}{1!}f'(0)x+\cdots+\frac{1}{n!}f^{(n)}(0)x^n+\frac{1}{(n+1)!}f^{(n+1)}(c)x^{n+1}$$
+		avec $c \in [0,x]$.\newline
+
+		Développez l'approximation de Taylor des fonctions suivantes à l'ordre indiqué et au voisinage de $0$ : %H-			S Instructor manual P.37
+
+		\begin{enumerate}
+
+			\item $f(x)=3x+e^{-x^2}$ à l'ordre 2 sans reste\newline
+%\begin{comment}
+%				\textit{Corrigé :}
+%				\begin{center}
+%					\includegraphics[scale=0.4]{2_8.jpeg}
+%				\end{center}
+				$f(x) \approx 1+3x-x^2$
+%\end{comment}
+			\item $g(x)=\ln{(2-x)}+\frac{1}{2}x^2$ à l'ordre 2 sans reste\newline
+%\begin{comment}
+%				\textit{Corrigé :}
+%				\begin{center}
+%					\includegraphics[scale=0.4]{2_9.jpeg}
+%				\end{center}
+				$g(x) \approx \ln2-\frac{1}{2}x+\frac{3}{8}x^2$
+%\end{comment}
+			\item $h(x)=e^{2x}-e^{-2x}$ à l'ordre 2 sans reste\newline
+%\begin{comment}
+%				\textit{Corrigé :}
+%				\begin{center}
+%					\includegraphics[scale=0.4]{2_10.jpeg}
+%				\end{center}
+				$h(x) \approx 4x$
+%\end{comment}
+			\item $f(x)=\sqrt{1+x}$ à l'ordre 2 avec reste\newline
+%\begin{comment}
+%				\textit{Corrigé :}
+%				\begin{center}
+%					\includegraphics[scale=0.4]{2_11a.jpeg}
+%				\end{center}
+%				\begin{center}
+%					\includegraphics[scale=0.4]{2_11b.jpeg}
+%				\end{center}
+				$f(x)=\sqrt{1+x} \approx 1+\frac{1}{2}x-\frac{1}{8}x^2+\frac{1}{16}(1+c)^{-5/2}x^3$ pour un certain $c$ entre 0 et $x$.
+%\end{comment}
+			\item $f(x)=\ln{(1+x)}$ à l'ordre 4 avec reste. Vous estimerez ensuite le reste pour $x=0,2$ 	et calculerez une valeur approchée de $\ln{(1,2)}$.\newline
+\newline
+%\begin{comment}
+%				\textit{Corrigé :}
+%				\begin{center}
+%					\includegraphics[scale=0.4]{2_12.jpeg}
+%				\end{center}
+				$f(x)=\ln{(1+x)} \approx x-\frac{1}{2}x^2+\frac{1}{3}x^3-\frac{1}{4}x^4+\frac{1}{5}(\frac{1}{1+c})^5x^5$ pour un certain $c$ entre 0 et $x$.\newline
+				Le reste à l'ordre 5 est $R_5(x)=\frac{1}{5}(\frac{1}{1+c})^5x^5$.\newline
+				Pour $x=0.2$, $\lvert R_5(x) \rvert<\frac{1}{5}(0.2)^5=0.000064$ car pour $c>0,\frac{1}{1+c}<1$.\newline
+				Donc $\ln{(1+0.2)}=\ln(1.2) \approx 0.2-\frac{1}{2}(0.2)^2+\frac{1}{3}(0.2)^3-\frac{1}{4}(0.2)^4 \approx 0.18227$ avec une erreur inférieure à 0.000064. (la vraie valeur est 0.18232...).
+%\end{comment}
+
+		\end{enumerate}
+
+	\item Déterminez toutes les dérivées partielles du premier ordre des fonctions suivantes :
+	\begin{multicols}{2}
+		\begin{enumerate}
+		\item $f(x,y)=8x^2+14xy+5y^2$
+		\item $f(x,y)=4x^3+2x^2y-7y^5$
+		\item $f(x,y,w)=6x^3+4wx+3x^2-7xy-8y^2$
+		\item $f(x,y,w)=2w^2+8wxy-x^2+y^3$
+		\item $f(x,y)=3x^2(5x+7y)$
+		\item $f(x,y)=(9x-4y)(12x+2y)$
+		\item $f(x,y)=(2x^2+6y)(5x-3y^3)$
+		\item $f(x,y,w)=(w-x-y)(3w-2x-4y)$
+		\item $f(x,y)=\dfrac{5x}{6x-7y}$
+		\item $f(x,y)=\dfrac{x^2-y^2}{3x+2y}$
+		\item $f(x,y)=\dfrac{(5x^2-7y)(3x^2+8y)}{4x+2y}$
+		\end{enumerate}
+	\end{multicols}
+
+%\begin{comment}
+		\textit{Corrigé :}\newline	
+		\textbf{\large Remarque : dans tout ce qui suit, $f_i$ signifie la dérivée partielle de la fonction $f$ par rapport à la variable $x_i$, et $f_{ij}$ la dérivée partielle du second ordre par rapport à $x_i$ puis par rapport à $x_j$.}
+		\begin{enumerate}
+			\item $f_1=16x+14y$ ; $f_2=10y+14x$
+			\item $f_1=12 x^2 + 4 x y$ ; $f_2=2 x^2 - 35 y^4$
+			\item $f_1=4 w + 6 x + 18 x^2 - 7 y ; f_2=-7 x - 16 y ; f_3=4x$
+			\item $f_1=-2x+8 w y$ ; $f_2=8 w x + 3 y^2$ ; $f_3=4 w + 8 x y$
+			\item $f_1=15 x^2 + 6 x (5 x + 7 y)$ ; $f_2=21 x^2$
+			\item $f_1=12 (9 x - 4 y) + 9 (12 x + 2 y)=216 x - 30 y ; f_2=-30 x - 16 y$
+			\item $f_1=30 x^2 + 30 y - 12 x y^3$ ; $f_2=30 x - 18 x^2 y^2 - 72 y^3$
+			\item $f_1=-5 w + 4 x + 6 y$ ; $f_2=-7 w + 6 x + 8 y$ ; $f_3=6 w - 5 x - 7 y$
+			\item $f_1=\dfrac{5}{6 x-7 y}-\dfrac{30 x}{(6 x-7 y)^2}=-\dfrac{35 y}{(6 x-7 y)^2}$ ; $f_2=\dfrac{35 x}{(6 x-7 y)^2}$
+			\item $f_1=-\dfrac{3 x^2}{(3 x+2 y)^2}+\dfrac{3 y^2}{(3 x+2 y)^2}+\dfrac{2 x}{3 x+2 y}=\dfrac{3 x^2+4 x y+3 y^2}{(3 x+2 y)^2}$ ;\\ $f_2=-\dfrac{2 x^2}{(3 x+2 y)^2}+\dfrac{2 y^2}{(3 x+2 y)^2}-\dfrac{2 y}{3 x+2 y}=-\dfrac{2 \left(x^2+3 x y+y^2\right)}{(3 x+2 y)^2}$
+			\item $f_1=-\dfrac{60 x^4}{(4 x+2 y)^2}+\dfrac{60 x^3}{4 x+2 y}-\dfrac{76 x^2 y}{(4 x+2 y)^2}+\dfrac{224 y^2}{(4 x+2 y)^2}+\dfrac{38 x y}{4 x+2 y}=\dfrac{45 x^4+30 x^3 y+19 x^2 y+19 x y^2+56 y^2}{(2 x+y)^2}$ ;\\ $f_2=-\dfrac{30 x^4}{(4 x+2 y)^2}+\dfrac{19 x^2}{4 x+2 y}-\dfrac{38 x^2 y}{(4 x+2 y)^2}+\dfrac{112 y^2}{(4 x+2 y)^2}-\dfrac{112 y}{4 x+2 y}=\dfrac{-15 x^4+38 x^3-224 x y-56 y^2}{2 (2 x+y)^2}$
+		\end{enumerate}
+%\end{comment}
+
+	
+	\item Donnez l'expression des productivités marginales du travail et du capital de la fonction de production suivante :
+	\[
+	Q=36KL-3K^2-2L^2.
+	\]
+	
+%\begin{comment}
+		\textit{Corrigé :}\newline
+		\begin{enumerate}
+			\item $PM_L=36K-4L$
+			\item $PM_K=36L-6K$
+	\end{enumerate}
+%\end{comment}
+	
+	\item\label{LES} Définissez la notion de taux marginal de substitution pour un consommateur. Donnez l'expression de ce taux marginal de substitution si l'utilité du consommateur peut se représenter par la fonction $u$ définie par 
+	\[
+	u(x_1,x_2)=(x_1-\lambda_1)^{0,3}(x_2-\lambda_2)^{0,4}
+	\]
+	où $\lambda_i$, $i=1,2$ sont des paramètres positifs. 
+	
+%\begin{comment}
+		\textit{Corrigé :}\newline
+		\begin{enumerate}
+			\item $TMS=\dfrac{\partial u/\partial x_1}{\partial u/\partial x_2} $.
+			\item $TMS=\dfrac{3}{4} \dfrac{x_2-\lambda_2}{x_1-\lambda_1}$.
+		\end{enumerate}
+%\end{comment}
+	
+	
+	\item Refaites l'exercice \ref{LES} avec la fonction d'utilité suivante :
+	 \[
+	 v(x_1,x_2)=0,3 \ln{(x_1-\lambda_1)}+0,4 \ln{(x_2-\lambda_2)}.
+	 \]
+	Qu'en concluez-vous ?
+	
+%\begin{comment}
+		\textit{Corrigé :}\newline
+	
+			 $TMS=\dfrac{3}{4} \dfrac{x_2-\lambda_2}{x_1-\lambda_1}$.
+	
+	C'est la même réponse qu'à l'exercice précédent. La fonction $v=\ln{u}$ est une transformation monotone croissante. Les fonctions d'utilités ordinales sont définies à une transformation monotone croissante près.
+%\end{comment}
+
+
+\end{enumerate}		
+
+
+\end{document}
