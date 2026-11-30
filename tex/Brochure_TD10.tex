@@ -1,0 +1,121 @@
+\documentclass[french]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=2cm,lmargin=2cm,rmargin=2cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+%\usepackage{enumitem}
+\usepackage{comment}
+\usepackage{enumerate}
+%\usepackage[shortlabels]{enumitem}
+
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsfrench{\renewcommand{\chaptername}{Séance}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+%\usepackage{enumitem}
+%package pour customiser l'aspect des environnement enumerate
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%package essentiel  charger pour les maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Université-Paris 1  } 
+\fancyhead[C]{Mathématiques L2 S4 } 
+\fancyhead[R]{ 2024-2025}
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{Session}
+ 
+\begin{center}
+	\huge{L2 - École d'Économie de la Sorbonne}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	
+	\huge{\textbf{Algèbre linéaire et optimisation (2)}\\
+	Jean-François Caulier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+	 
+\setcounter{section}{9}
+
+\section{TD 10 : Optimisation libre}
+\begin{enumerate}
+
+\item On considère la fonction définie par $f(x,y)=x^3+y^2+6xy$.
+ \begin{enumerate}
+\item Construisez le vecteur gradient de $f$ et déterminez l'ensemble des candidats à un extremum ;
+\item Construisez la hessienne de $f$ ;
+\item Grâce à cette dernière, déterminez la nature du ou des points critiques.
+\end{enumerate}
+\item Pour les fonctions ci-dessous, déterminez le gradient et la matrice hessienne, à partir desquels vous déterminerez les points candidats à un extremum et caractériserez leur nature. 
+\begin{multicols}{2}
+\begin{enumerate}
+\item $f(x,y)=x^3-y^3-6xy$
+\item $f(x,y)=x^2+y^3-2xy-y$
+\item $f(x,y)=x^3-3 x y+y^3$
+\item $f(x,y)=(x-y)^4(y-1)^4$
+\item $f(x,y)=x y \ln (x)+y^2$
+\end{enumerate}
+\end{multicols}
+
+\item\label{MCO} On dispose de $n$ observations de deux variables $x$ et $y$ : $(x_1,y_1), (x_2,y_2),\dots (x_n,y_n)$. On souhaite prédire la valeur de $y$ en fonction de la valeur de $x$ de manière linéaire, c'est-à-dire trouver $a$ et $b$ tels que pour tout $i$, $y_i=ax_i+b$ soit assez précis  en ``moyenne''. L'objectif est de minimiser la somme du carré des erreurs commises, où l'erreur est définie pour tout $i$ par $\epsilon_i=y_i-ax_i-b$. 
+
+L'objectif est donc de minimiser $\sum_i\epsilon^2$. Trouvez $a$ et $b$.
+\item Appliquez vos résultats précédents aux données suivantes :
+ \begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline $x_i$ & 1& 2& 3 & 4 & 5 & 6\\\hline
+ $y_i$ & 1& 2& 4 & 2 & 4 & 4 \\\hline
+\end{tabular}
+\end{center}
+
+\end{enumerate}
+
+
+\end{document}
