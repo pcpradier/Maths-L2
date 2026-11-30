@@ -1,0 +1,308 @@
+\documentclass[french]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=3cm,lmargin=2.5cm,rmargin=2.5cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+\usepackage{comment}
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsfrench{\renewcommand{\chaptername}{Séance}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+\usepackage{enumitem}
+%package pour customiser l'aspect des environnement enumerate
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%package essentiel  charger pour les maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Université-Paris 1  } 
+\fancyhead[C]{Mathématiques L2 S4 } 
+\fancyhead[R]{ 2026-2027} 
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{TD}
+ 
+\begin{center}
+	\huge{L2 - École d'Économie de la Sorbonne}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	%\Large{Préparation à l'épreuve de} \\
+	\huge{\textbf{Algèbre linéaire et optimisation (2)}\\
+	Pierre-Charles Pradier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+
+
+
+
+\setcounter{section}{1}
+
+\section{TD 2 : Matrices et déterminants}
+
+\begin{enumerate}
+
+	\item Soit la matrice $\mathbf C$ définie par : \[ \mathbf C=\begin{pmatrix}
+		1 & 2 & 1 \\
+		0 & 2 & 1 \\
+		0 & 0 & 2 
+		\end{pmatrix}.
+		\]
+	
+		\begin{enumerate}
+	
+		\item Écrivez sa transposée $\mathbf C'$.
+
+%\begin{comment}
+			\textit{Corrigé :}\newline
+			$\mathbf C'=\left(
+			\begin{array}{ccc}
+			 1 & 0 & 0 \\
+			 2 & 2 & 0 \\
+			 1 & 1 & 2 \\
+			\end{array}
+			\right)	$
+%\end{comment}
+
+		\item Calculez la matrice $\mathbf D$ telle que $\mathbf D=\mathbf{C'C}$.
+
+%\begin{comment}
+			\textit{Corrigé :}\newline
+			$\mathbf D=\begin{pmatrix}
+				1 & 2 & 1 \\
+				2 & 8 & 4 \\
+				1 & 4 & 6
+			\end{pmatrix}
+			$
+%\end{comment}
+ 
+		\item Soit $\mathbf E=\dfrac{1}{16}\begin{pmatrix}
+			32 & -8 & 0 \\
+			-8 & 5 & -2 \\
+			0 & -2 & 4
+			\end{pmatrix}.$ Vérifier que $\mathbf E$ est la matrice inverse de la matrice $\mathbf D$. 
+	
+%\begin{comment}
+			\textit{Corrigé :}\newline $\mathbf {ED=I_3}$.
+%\end{comment}
+
+		\end{enumerate}
+
+	\item Montrez que les colonnes de la matrice	$\mathbf D=\begin{pmatrix}
+		1 & 2 & 1 \\
+		2 & 8 & 4 \\
+		1 & 4 & 6
+		\end{pmatrix}
+		$ sont linéairement indépendantes. Que peut-on dire de la singularité de $\mathbf D$ ?
+
+%\begin{comment}
+	\textit{Corrigé :}\newline
+
+	\begin{align*}
+		\lambda_1 \begin{pmatrix}
+		1 \\ 2 \\1
+		\end{pmatrix}
+		+ \lambda_2 \begin{pmatrix}
+		2 \\ 8 \\ 4
+		\end{pmatrix}
+		+\lambda_3 \begin{pmatrix}
+		1 \\ 4 \\ 6
+		\end{pmatrix}
+		&= \begin{pmatrix}
+		0 \\ 0 \\ 0 
+		\end{pmatrix} 
+	\end{align*}
+
+	$\Leftrightarrow$
+
+	\begin{align}
+		\lambda_1+2 \lambda_2+\lambda_3 & =0 \\
+		2\lambda_1+8 \lambda_2+4\lambda_3 & =0 \\
+		\lambda_1+4 \lambda_2+6\lambda_3 & =0 
+	\end{align}
+
+	\[
+	(3)-(1) \Rightarrow 2 \lambda_2+5 \lambda_3=0 
+	\]
+	\[
+	(2)-(1)-(3) \Rightarrow 2 \lambda_2-3 \lambda_3=0
+	\]
+	Donc
+	\[
+	\lambda_2=\lambda_3=0 \Rightarrow \lambda_1=0
+	\]
+
+	La matrice est non-singulière. 
+	
+%\end{comment}
+
+
+	\item Calculez les déterminants suivants :
+		\begin{multicols}{4}
+		\begin{enumerate}
+			\item $\begin{vmatrix}
+				3 & 0 \\
+				2 & 6
+				\end{vmatrix}$
+			\item $\begin{vmatrix}
+				a & a \\
+				b & b
+				\end{vmatrix}$
+			\item $\begin{vmatrix}
+				a+b & a-b \\
+				a-b & a+b
+				\end{vmatrix}$
+			\item $\begin{vmatrix}
+				3^t & 2^t \\
+				3^{t-1} & 2^{t-1}
+				\end{vmatrix}$
+		\end{enumerate}
+		\end{multicols}
+
+%\begin{comment}
+			\textit{Corrigé :}\newline
+			\includegraphics[scale=0.35]{16_1}
+%\end{comment}
+
+
+	\item Résolvez ce système par la méthode de Cramer :
+		$$\begin{matrix}
+		3x-y &=8 \\
+		x-2y & =5.
+		\end{matrix}$$
+
+%\begin{comment}
+			\textit{Corrigé :}\newline
+			$ x = 11/5 $ ;
+			$ y = -7/5 $
+%\end{comment}
+
+
+	\item Calculez le déterminant de la matrice $\mathbf D$ définie à l'exercice 2. 
+
+%\begin{comment}
+		\textit{Corrigé :}\newline En développant par rapport à la première ligne.\newline  
+		$\begin{vmatrix}
+			1 & 2 & 1 \\
+			2 & 8 & 4 \\
+			1 & 4 & 6
+			\end{vmatrix}=1 \cdot (6\cdot 8-4 \cdot 4)-2\cdot(2 \cdot 6-4 \cdot 1)+(2 \cdot 4-8 \cdot 1)=32-16=16.$
+%\end{comment}
+		\textit{Corrigé :}\newline En développant par rapport à la première ligne.\newline
+			$\lvert D \rvert = 16$
+		
+
+	\item Résolvez ce système par la méthode de Cramer :
+		$$\begin{matrix}
+			2x_1 & +2x_2 &-x_3 &=-3 \\
+			4x_1 &   &+2x_3 &=8 \\
+			 & 6x_2 &-3x_3 &=-12.
+			\end{matrix}$$
+
+%\begin{comment}
+		\textit{Corrigé :}\newline
+		\begin{center}
+			\includegraphics[scale=0.4]{4_5}	
+		\end{center}
+%\end{comment}
+		Le déterminant de la matrice associée au système est -24.
+		Les numérateurs sont pour $x_1 : -12$, pour $x_2 : 12$ et pour $x_3 : -72$
+		Il y a donc une unique solution qui est : $(1/2,-1/2,3)$
+
+	\item\label{det3} Calculez le déterminant des matrices suivantes en utilisant la règle de Sarrus, le développement de Laplace, ou une propriété des déterminants :
+
+		\begin{multicols}{2}
+		\begin{enumerate}
+			\item $A=\begin{pmatrix}
+				5 & 0 & 4 \\
+				0 & 3 & 1 \\
+				2 & 6 & 0
+				\end{pmatrix}$
+			\item $B=\begin{pmatrix}
+				\dfrac{1}{2} & -1 & 0 \\
+				1 & -2 & 0 \\
+				2 & -4 & 0
+				\end{pmatrix}$
+			\item $C=\left(
+				\begin{array}{ccc}
+				0 & 5 & 4 \\
+				2 & 0 & 0 \\
+				1 & 4 & 2 \\
+				\end{array}
+				\right)$
+			\item $D=\left(
+				\begin{array}{ccc}
+				0 & 1 & 1 \\
+				2 & 2 & 1 \\
+				5 & 1 & 2 \\
+				\end{array}
+				\right)$
+		\end{enumerate}
+		\end{multicols}
+
+%\begin{comment}
+		\textit{Corrigé} :\newline
+		\begin{enumerate}
+			\item 	Pour la matrice $A$, la règle de Sarrus est la plus rapide : $|A|=0+0+0-2 \times 3 \times 3 -6 \times 1 \times 5 =-54$.
+			\item $|B|=0$ puisqu'elle a une colonne de zéros.
+			\item    Le développement de Laplace est idéal pour $C$ avec la second ligne : $|C|								=2(-1)^{2+1}\begin{vmatrix}
+				5 & 4 \\
+				4 & 2
+				\end{vmatrix}=-2 \times (10-16)=12 $.
+			\item Un seul 0 dans $D$, Sarrus privilégié : $|D|=0+5+2-10-0-4=-7.$
+		\end{enumerate}
+	
+%\end{comment}
+
+\end{enumerate}
+
+
+
+
+\end{document}
