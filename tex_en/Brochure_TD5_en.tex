@@ -1,0 +1,160 @@
+\documentclass[english]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage[english]{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=3cm,lmargin=2.5cm,rmargin=2.5cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+\usepackage{enumitem}
+\usepackage{comment}
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsenglish{\renewcommand{\chaptername}{Session}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+\usepackage{enumitem}
+%package to customize the appearance of enumerate environments
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%essential package to load for maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Paris 1 University  } 
+\fancyhead[C]{Mathematics L2 S4 } 
+\fancyhead[R]{ 2026-2027}
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{Session}
+ 
+\begin{center}
+	\huge{L2 - Paris School of Economics}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	
+	\huge{\textbf{Linear Algebra and Optimization (2)}\\
+	Pierre-Charles Pradier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+	 
+\setcounter{section}{4}
+
+\section{Tutorial 5: Functions of several variables: introduction}
+
+\begin{enumerate}
+
+
+
+	\item Give the expression of the differential of the following functions at an arbitrary point $(x,y)$, and then give an approximation of $dz$ by setting $dx=0,01$ and $dy=0,015$ (calculator allowed).
+		\begin{enumerate}
+			\item $f(x,y)=16x+14y$
+			\item $f(x,y)=\ln{\left(x+\sqrt{y}\right)}$
+		\end{enumerate}
+	
+\begin{comment}
+		\textit{Solution:}\newline
+		\begin{enumerate}
+			\item $z=16x+14y$ ; $dz=16dx+14dy$ ; $dz \approx 0,37$.
+			\item $f(x,y)=\ln{\left(x+\sqrt{y}\right)}$ ; $dz=\frac{dy+2dx\sqrt{y}}{2(x+\sqrt{y})\sqrt{y}}$ ; $dz \approx \frac{0,015+0,02\sqrt{y}}{2(x+\sqrt{y})\sqrt{y}}$.
+		\end{enumerate}
+\end{comment}
+	
+
+\item Determine the Cartesian equation of the tangent plane to the surface of the functions $f$ defined below at the point $P$, whose coordinates $(x_0,y_0,z_0)$ are given:
+\begin{multicols}{2}
+	\begin{enumerate} %H&S p.463
+	\item $f(x,y)=x^2+2xy+2y^2$ at $P(1,1,5)$
+	\item $f(x,y)=x^2+y^2$ at $P(1,2,5)$
+	\item $f(x,y)=(y-x^2)(y-2x^2)$ at $P(1,3,2)$
+	\item $f(x,y)=10-x^2-2y^2$ at $P(1,2,1)$ %Schaum Mathematica p.263
+	\end{enumerate}
+\end{multicols}
+\item Let the function $f$ be defined by $f(x,y)=e^{y-x^2}-1$ and the function $g$ be defined by $g(x,y)=y^2+xy^2$. 
+	\begin{enumerate}
+	\item Determine the equation of the level curve $f(x,y)=0$.
+	\item Determine the equation of the level curve $f(x,y)=k$.
+	\item Determine the equation of the level curve $g(x,y)=4$. Does this equation allow us to describe $y$ as a function of $x$?
+	\end{enumerate}
+
+	\item Find the point(s) that set both partial derivatives to zero (i.e. the stationary point(s)) of the following functions:
+		\begin{multicols}{2}
+		\begin{enumerate}
+			\item $f(x,y)=x^2+4 x-2 y^2+y$
+			\item $f(x,z)=x+3 e^z-e^x-e^{3z}$
+			\item $g(u,v)=10+20u-2u^2+16v-v^2-2uv$
+			\item $h(a,b)=(a+5)^2-(b+3)^2$
+		\end{enumerate}	
+		\end{multicols}	
+
+\begin{comment}
+	\textit{Solution:}\newline	
+	\begin{enumerate}
+		\item $f_1=4+2x=0 \Leftrightarrow x=-2$ ; $f_2=1-4 y=0 \Leftrightarrow y=1/4$. Stationary point at $(x,y)=(-2,1/4)$.
+		\item $f_1=1-e^x=0 \Leftrightarrow x=0$ ; $f_2=3e^z-3e^{3z}=0\Leftrightarrow z=0 $. Stationary point at $(x,z)=(0,0)$.
+		\item $g_1=20-4u-2v=0 \Leftrightarrow u=\dfrac{10-v}{2}$ ; $g_2=16 - 2 u - 2 v=0 \Leftrightarrow v=8-u$. Stationary point at $(u,v)=\left(\dfrac{10-v}{2},8-u\right)\Leftrightarrow (u^*,v^*)=(2,6)$.
+		\item $h_1=2 (5 + a)=0 \Leftrightarrow a=-5$ ; $h_2=-2 (3 + b) \Leftrightarrow b=-3$. Stationary point at $(a,b)=(-5,-3)$.
+	\end{enumerate}
+\end{comment}
+
+ \item\label{gradient} Determine the gradient vector $\nabla f$ of the following functions:
+ \begin{multicols}{2}
+	\begin{enumerate} %Kamran p.251
+	\item $f(x,y)=x+y$
+	\item $f(x,y,z)=xz-2xy+y^2+6yz^2$
+	\item $f(x,y,z)=x^2+2xy+y^3$
+	\item $f(x,y)=\dfrac{x}{x^2+y^2}$
+	\item $f(x_1,x_2,x_3)=\ln{(x_1+x_2+x_3)}$
+	\item $f(r,s,t)=\ln{(s^2+t^2+r^2)}$
+	\end{enumerate}
+\end{multicols}
+\item Let the production function $Q$ be defined by $Q(x,y,z)=\left(x^2yz\right)^{3/4}+yx^2-z^2y$ where $x,y,$ and $z$ are the (positive) quantities of production factors. \begin{enumerate}
+	\item Compute $Q(4,1,1)$. Interpret this result.
+	\item Determine the gradient vector $\nabla G$
+	\item Evaluate $\nabla G(4,1,1)$. Interpret each component of this vector. 
+	\end{enumerate}
+
+\end{enumerate}
+\end{document}
