@@ -1,0 +1,104 @@
+\documentclass[english]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage[english]{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=2cm,lmargin=2cm,rmargin=2cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+%\usepackage{enumitem}
+\usepackage{comment}
+\usepackage{enumerate}
+%\usepackage[shortlabels]{enumitem}
+
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsenglish{\renewcommand{\chaptername}{Session}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+%\usepackage{enumitem}
+%package to customize the look of enumerate environments
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%essential package for maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Paris 1 University  } 
+\fancyhead[C]{Mathematics L2 S4 } 
+\fancyhead[R]{ 2024-2025}
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{Session}
+ 
+\begin{center}
+	\huge{L2 - Paris School of Economics}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	
+	\huge{\textbf{Linear Algebra and Optimization (2)}\\
+	Jean-François Caulier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+	 
+\setcounter{section}{10}
+
+\section{Tutorial 11: Constrained optimization and economic applications}
+\begin{enumerate}
+
+\item Solve the following constrained optimization problems %specifying the type of extremum obtained:
+\begin{enumerate}
+\item Optimize $f(x,y)=x^2+3y^2$ subject to the constraint $2x-y=13$ ;
+\item Optimize $f(x,y)=\ln{(x^2y)}$ subject to the constraint $x+y=3$ ;
+\item Optimize $f(x,y)=x^2+2y^2-2xy-x$ subject to the constraint $x-2y=1$ ;
+\item Optimize $f(x,y)=\ln{(x)}+\ln{(y)}$ subject to the constraint $2x+y=4$.
+\end{enumerate}
+
+\item A consumer has an income $R$ to buy two goods in respective quantities $x_1$ and $x_2$. The price of good $i=1,2$ is denoted $p_i$ and we observe $p_1=p$ and $p_2=2p$, with $p>0$. Determine the composition of the optimal basket for this consumer if their utility function $U$ is defined by $U(x_1,x_2)=\ln{(x_1x_2)}.$
+
+
+\end{enumerate}
+
+
+\end{document}
