@@ -1,0 +1,165 @@
+\documentclass[french]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=2cm,lmargin=2cm,rmargin=2cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+%\usepackage{enumitem}
+\usepackage{comment}
+\usepackage{enumerate}
+%\usepackage[shortlabels]{enumitem}
+
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsfrench{\renewcommand{\chaptername}{Séance}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+%\usepackage{enumitem}
+%package pour customiser l'aspect des environnement enumerate
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%package essentiel  charger pour les maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Université-Paris 1  } 
+\fancyhead[C]{Mathématiques L2 S4 } 
+\fancyhead[R]{ 2024-2025}
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{Session}
+ 
+\begin{center}
+	\huge{L2 - École d'Économie de la Sorbonne}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	
+	\huge{\textbf{Algèbre linéaire et optimisation (2)}\\
+	Jean-François Caulier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+	 
+\setcounter{section}{9}
+
+\section{TD 10 : Optimisation libre}
+\begin{enumerate}
+
+\item 
+ \begin{enumerate}
+\item $\nabla_f=\begin{pmatrix}
+	3x^2+6y \\
+	2y+6x
+\end{pmatrix}=\mathbf 0$ si et seulement si $(x_1,y_1)=(0,0)$ ou $(x_2,y_2)=(6,-18)$. 
+\item $\mathcal H_f(x,y)=\begin{pmatrix}
+	6x & 6 \\ 6 & 2
+\end{pmatrix}$. 
+\item $|\mathcal H_f(0,0)|=-36<0$, pas d'extremum. $|\mathcal H_f(6,18)|=36>0$ et $f^"_x=36>0$, la fonction admet un minimum local en ce point.\end{enumerate}
+
+\item 
+\begin{enumerate}
+\item Deux candidats $(0,0)$ et $(-2,2)$. $\mathcal H_f(0,0)$ indéfinie $\to$ point selle. $\mathcal H_f(-2,2)$ définie négative $\to$ maximum local. 
+\item Deux candidats $(-1/3,-1/3)$ et $(1,1)$. $\mathcal H_f(-1/3,-1/3)$ est indéfinie, le candidat est un point selle. $\mathcal H_f(1,1)$ est définie positive, le candidat est un minimum local.  
+\item Deux candidats $(0,0)$ et $(1,1)$. $\mathcal H_f(0,0)$ est indéfinie, le candidat est un point selle. $\mathcal H_f(1,1)$ est définie positive, le candidat est un minimum local.
+\item Les points candidats sont les suivants : $(x,x)$ pour tout $x$, c'est-à-dire $y=x$ pour tout $x$, et les points $(x,1)$ pour tout $x$. Puisque $f(x,y)\geq 0$ pour tout $(x,y)$, donc il s'agit de minima locaux. 
+\item Deux candidats $(1,0)$ et $(1/e,1/2e)$. $\mathcal H_f(1,0)$ indéfinie $\to$ point selle. $\mathcal H_f(1/e,1/2e)$ définie positive $\to$ minimum local. 
+\end{enumerate}
+
+\item \begin{align*}
+	\min_{a,b} \sum_i \epsilon_i^2 &= \min_{a,b} \sum_i(y_i-ax_i-b)^2.
+\end{align*}
+Soit $f(a,b)=\sum_i(y_i-ax_i-b)^2$. Conditions du premier ordre pour minimiser $f(a,b)$ :
+
+\begin{align}
+f_a&=\sum 2(y_i-ax_i-b)(-x_i)=0 \label{mco1}\\
+f_b&=\sum 	2(y_i-ax_i-b)(-1)=0 \label{mco2}
+\end{align}
+Par (\ref{mco2}) :
+\begin{align*}
+	\sum(y_i-ax_i-b)=0 \\
+	\Leftrightarrow \sum y_i = a\sum x_i +nb \\
+	\Leftrightarrow \frac{1}{n}\sum y_i = \frac{1}{n}a\sum x_i +b \\
+	\Leftrightarrow \bar y =\hat a \bar x +\hat b \Leftrightarrow \hat b=\bar y-\hat a \bar x
+\end{align*}
+où $\hat a$ et $\hat b$ sont les valeurs à l'optimum. Trouvons maintenant $\hat a$ grâce à (\ref{mco1}).  En multipliant les deux membres par $-1/2$, on a 
+\begin{align*}
+\sum (y_i-\hat a x_i- \hat b)(x_i)=0	\\
+\Leftrightarrow \sum y_ix_i =\sum (\hat a x_i+\hat b)(x_i) \\
+\Leftrightarrow \sum y_ix_i =\sum (\hat a x_i+\bar y-\hat a \bar x)(x_i) \\
+\Leftrightarrow \sum y_ix_i =\hat a \sum  x_i^2+\bar y\sum x_i-\hat a \bar x \sum x_i \\
+\Leftrightarrow \frac{1}{n}\sum x_iy_i = \frac{\hat a }{n}\sum x_i^2+\frac{\bar y}{n}n \bar x-\frac{\hat a \bar x}{n}n \bar x \\
+\Leftrightarrow \frac{1}{n}\sum x_iy_i-\bar x \bar y=\hat a\left(\frac{1}{n}\sum x_i^2-\bar x^2 \right) \\
+\Leftrightarrow \hat a = \frac{\frac{1}{n} \sum x_iy_i-\bar x \bar y}{\frac{1}{n}\sum x_i^2-\bar x^2}=\frac{\frac{1}{n}\sum(x_i-\bar x)(y_i-\bar y)}{\frac{1}{n}\sum (x_i-\bar x)^2}=\frac{cov(x,y)}{var(x)}.
+\end{align*}
+La droite de régression linéaire passe par le point milieu du nuage de points $(\bar x,\bar y)$ et sa pente est le rapport de la covariance de $x$ et $y$ sur la variance de $x$. 
+
+Pour aller plus loin : vérifions les conditions du second ordre.
+
+$$H=\begin{pmatrix}
+	f_{aa} & f_{ab} \\ f_{ba} & f_{bb}
+\end{pmatrix}=\begin{pmatrix}
+	\sum 2x_i^2 & \sum 2x_i \\ \sum 2 x_i & 2n
+\end{pmatrix}. $$
+Examinons le signe des mineurs diagonaux principaux : $|H_1|=\sum 2 x_i^2>0$. $$|H_2|=4\left(\sum nx_i^2-\left(\sum x_i\right)\left(\sum x_i \right) \right)=4n\left(\sum (x_i-\bar x)^2 \right)>0$$
+avec $\bar x= \frac{1}{n} \sum x_i$. Le hessien étant défini positif, il s'agit bien d'un minimum. 
+
+\item Application \[Cov(x,y)=\frac{1}{n}\sum x_iy_i\ -\ \bar x \bar y=\frac{1}{6}(1+4+12+8+20+24)-\frac{1}{6}(1+2+3+4+5+6)\times \frac{1}{6}(1+2+4+2+4+4)=\frac{19}{12}.\]
+\[Var(x)=\frac{1}{n}\sum x_i^2-\bar x^2=\frac{1^2+2^2+3^2+4^2+5^2+6^2}{6}-\left(\frac{1+2+3+4+5+6}{6} \right)^2=\frac{35}{12}.\]
+\[
+a=\frac{Cov(x,y)}{var(x)}=\frac{19}{35}
+\]
+\[
+\bar x=7/2\ ;\ \bar y=17/6 
+\]
+\[
+b=\bar y-a\bar x=17/6-19/35 \times 7/2= 14/15.
+\]
+L'équation de la droite de régression des moindres carrés s'écrit $y=\frac{19}{35}x+\frac{14}{15}.$
+
+
+\end{enumerate}
+
+
+\end{document}
