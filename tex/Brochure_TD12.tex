@@ -1,0 +1,121 @@
+\documentclass[french]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=2cm,lmargin=2cm,rmargin=2cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+%\usepackage{enumitem}
+\usepackage{comment}
+\usepackage{enumerate}
+%\usepackage[shortlabels]{enumitem}
+
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsfrench{\renewcommand{\chaptername}{Séance}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+%\usepackage{enumitem}
+%package pour customiser l'aspect des environnement enumerate
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%package essentiel  charger pour les maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Université-Paris 1  } 
+\fancyhead[C]{Mathématiques L2 S4 } 
+\fancyhead[R]{ 2024-2025}
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{Session}
+ 
+\begin{center}
+	\huge{L2 - École d'Économie de la Sorbonne}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	
+	\huge{\textbf{Algèbre linéaire et optimisation (2)}\\
+	Jean-François Caulier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+	 
+\setcounter{section}{11}
+
+\section{TD 12 : Optimisation libre et sous contrainte - Applications économiques}
+\begin{enumerate}
+
+
+%\item Soit la fonction $f(x,y)=3xy^2+2x$ où $x(t)=-3t^2$ et $y(t)=4t^3+t$. \begin{enumerate}
+% \item Utilisez la règle de dérivation en chaîne pour obtenir l'expression générale du taux de variation de $f(x(t),y(t))$ lorsque $t$ varie.
+% \item Procédez directement par substitution et utilisez la règle de différenciation pour obtenir une expression du taux de variation de $f(x(t),y(t))$ lorsque $t$ varie. Comparez avec votre résultat précédent. 	
+% \end{enumerate}
+%
+%\item À une période de temps donnée, la productivité marginale du travail est de 2,5 unités et celle du capital de 3. Sachant que le stock de capital augmente de 2 unités par unité de temps et que le taux de variation du facteur travail est de +0,5, peut-on en déduire le taux de variation de la production ?
+%
+%\item Une firme produit deux biens vendus sur des marchés réputés en concurrence parfaite aux prix respectifs $p_1$ et $p_2$. La recette totale de ce producteur s'écrit $$R=p_1q_1+p_2q_2$$ où $q_1$ et $q_2$ sont les quantités produites et vendues de bien $1$ et de bien $2$, respectivement. 
+%La fonction de coût total de la firme est la suivante : $$C=2q_1^2+q_1q_2+2q_2^2.$$
+%Écrivez la fonction de profit de cette firme. Quelles quantités $q_1$ et $q_2$ doit-elle produire pour maximiser ce profit ?
+%
+%\item On écrit la fonction de demande inverse sur un marché quelconque par $P(Q)$, où le prix de vente unitaire $P$ dépend de la quantité totale $Q$ vendue. Si un vendeur est en position de monopole sur ce marché, sa recette totale vaudra $P(Q)\times Q$. Montrez comment sa recette \textit{marginale} dépend de l'élasticité-prix de la demande $\epsilon=\frac{dQ/Q}{dP/P}.$
+
+\item 
+
+Pour les deux questions qui suivent, CPO uniquement : 
+ 
+Une firme produit du plastique à partir de deux ingrédients en quantités $x$ et $y$. Sa fonction de production donne la quantité de plastique produite $q=xy$. L'ingrédient $x$ a un prix de $2$ l'unité, $y$ un prix de 5. La firme dispose d'un budget de 10. La firme souhaite maximiser sa production de plastique et respecter sa contrainte budgétaire. Quelles quantités de $x$ et $y$ va-t-elle choisir à l'optimum ?
+\item Une firme (toujours la même) produit du plastique à partir de deux ingrédients $x$ et $y$ au prix respectif de $2$ et $5$. Elle souhaite minimiser son coût de production tout en atteignant un niveau de production de 2,5 quantités de plastique. Sachant que sa fonction de production est $q=xy$, quelles quantités de $x$ et $y$ va-t-elle choisir à l'optimum ? Combien va-t-elle dépenser ?
+
+\item Soit deux biens dont les demandes inverses en fonction des quantités respectives $x_1$ et $x_2$ sont liées aux prix de vente unitaire variable $p_1$ et $p_2$ par
+\begin{align*}
+	p_1&=12-x_1 \\
+	p_2&=4-x_2.
+	\end{align*}
+Déterminez les quantités et les prix qui maximisent le profit pour un monopole, sachant que sa fonction de coût total est :
+$$ C(x_1,x_2)=x_1^2+x_1x_2+x_2^2.$$
+
+\end{enumerate}
+
+\end{document}
