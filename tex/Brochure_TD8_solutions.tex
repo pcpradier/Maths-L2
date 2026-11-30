@@ -1,0 +1,390 @@
+\documentclass[french]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=3cm,lmargin=2.5cm,rmargin=2.5cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+\usepackage{enumitem}
+\usepackage{comment}
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsfrench{\renewcommand{\chaptername}{Séance}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+\usepackage{enumitem}
+%package pour customiser l'aspect des environnement enumerate
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%package essentiel  charger pour les maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Université-Paris 1  } 
+\fancyhead[C]{Mathématiques L2 S4 } 
+\fancyhead[R]{ 2024 – 2025}
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{Session}
+ 
+\begin{center}
+	\huge{L2 - École d'Économie de la Sorbonne}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	
+	\huge{\textbf{Algèbre linéaire et optimisation (2)}\\
+	Jean-François Caulier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+	 
+\setcounter{section}{7}
+
+\section{TD 8 : Valeurs et vecteurs propres}
+
+\begin{enumerate}
+
+	\item Déterminez les valeurs propres et vecteurs propres associés aux matrices suivantes :
+	\begin{multicols}{2}
+	\begin{enumerate}
+	\item $A=\begin{pmatrix}
+		2 & -7 \\ 3 & -8
+	\end{pmatrix}$
+	\item $B=\begin{pmatrix}
+		1 & \phantom{-}4 \\ 6 & -1
+	\end{pmatrix}$
+	\end{enumerate}
+	\end{multicols}
+
+\textit{Corrigé :}\newline	
+
+	\begin{enumerate}
+	\item Annulation du polynôme caractéristique : \[\rho(\lambda)=(2-\lambda)(-8-\lambda)+21=\lambda^2+6\lambda+5=(\lambda+1)(\lambda+5)=0\]
+	pour $\lambda_1=-1$ et $\lambda_2=-5$.
+	
+	Pour $\lambda_1=-1$, on a $AX=-1X$ :
+	
+	\begin{align*}
+	 	\left\{\begin{array}{rl}
+			2x_1-7x_2&=-x_1 \\
+			3x_1-8x_2&=-x_2
+		\end{array}\right.& \\
+		\Leftrightarrow \left\{\begin{array}{rl}
+			3x_1-7x_2&=0 \\
+			3x_1-7x_2&=0
+		\end{array}\right.\\
+	\end{align*}
+soit $x_1=\frac{7}{3} x_2$. Les vecteurs propres associés sont de la forme $X_1=s\begin{pmatrix}
+	7/3 \\ 1
+\end{pmatrix}$ avec $s\neq 0$. 
+	Pour $\lambda_1=-5$, on a $AX=-5X$ :
+	
+	\begin{align*}
+	\qquad 	\left\{\begin{array}{rl}
+			2x_1-7x_2&=-5x_1 \\
+			3x_1-8x_2&=-5x_2
+		\end{array}\right.& \\
+		\Leftrightarrow \left\{\begin{array}{rl}
+			7x_1-7x_2&=0 \\
+			3x_1-3x_2&=0
+		\end{array}\right.\\
+	\end{align*}
+soit $x_1= x_2$. Les vecteurs propres associés sont de la forme $X_2=t\begin{pmatrix}
+	1 \\ 1
+\end{pmatrix}$ avec $t\neq 0$.
+
+\item Annulation du polynôme caractéristique : \[\rho(\lambda)=(1-\lambda)(-1-\lambda)-24=\lambda^2-25=0\]
+	pour $\lambda_1=5$ et $\lambda_2=-5$.
+	
+	Pour $\lambda_1=5$, on a $AX=5X$ :
+	
+	\begin{align*}
+	 	\left\{\begin{array}{rl}
+			x_1+4x_2&=5x_1 \\
+			6x_1-x_2&=5x_2
+		\end{array}\right.& \\
+		\Leftrightarrow \left\{\begin{array}{rl}
+			-4x_1+4x_2&=0 \\
+			x_1-x_2&=0
+		\end{array}\right.\\
+	\end{align*}
+soit $x_1= x_2$. Les vecteurs propres associés sont de la forme $X^1=s\begin{pmatrix}
+	1 \\ 1
+\end{pmatrix}$ avec $s\neq 0$. 
+	Pour $\lambda_1=-5$, on a $AX=-5X$ :
+	
+	\begin{align*}
+	\qquad 	\left\{\begin{array}{rl}
+			x_1+4x_2&=-5x_1 \\
+			6x_1-x_2&=-5x_2
+		\end{array}\right.& \\
+		\Leftrightarrow \left\{\begin{array}{rl}
+			6x_1+4x_2&=0 \\
+			6x_1+4x_2&=0
+		\end{array}\right.\\
+	\end{align*}
+soit $x_1=\frac{2}{3} x_2$. Les vecteurs propres associés sont de la forme $X^2=t\begin{pmatrix}
+	2/3 \\ 1
+\end{pmatrix}$ avec $t\neq 0$. 
+
+\end{enumerate}
+	
+\item Déterminez les valeurs propres des matrices suivantes et déduisez-en leur signe éventuel : 	
+	\begin{multicols}{2}
+	\begin{enumerate}	
+	\item $C=\begin{pmatrix}
+		9& 2 \\
+		2 & 7
+	\end{pmatrix}$
+	\item $D=\begin{pmatrix}
+		4 & -2 & -2 \\ -2 & 4 & -2 \\ -2 & -2 & 4
+	\end{pmatrix}$
+	\end{enumerate}	
+	\end{multicols}
+
+\textit{Corrigé :}\newline	
+
+\begin{enumerate}
+	
+\item Annulation du polynôme caractéristique : \[\rho(\lambda)=(9-\lambda)(7-\lambda)-4=\lambda^2-16\lambda+59=(\lambda-(8+\sqrt{5}))(\lambda-(8-\sqrt{5}))\]
+Les deux valeurs propres $\lambda=(8+\sqrt{5})$ et $\lambda=(8-\sqrt{5})$ sont strictement positives donc la matrice est définie positive.
+
+\item Annulation du polynôme caractéristique (obtenu avec la règle de Sarrus par exemple) : \[\rho(\lambda)=(4-\lambda)^3-8-8-4(4-\lambda)-4(4-\lambda)-4(4-\lambda)=-\lambda(6-\lambda)^2\]
+Les deux valeurs propres $\lambda=0$ et $\lambda=6$ (valeur propre double) sont l'une nulle, l'autre positive strictement donc la matrice est demi-définie positive.
+
+\end{enumerate}
+ 	 
+	\item Déterminez les valeurs de $a,b,c,d,e$ et $f$ de la matrice $A=\begin{pmatrix}
+		a & b & c \\ b & d & e \\ c & e & f
+	\end{pmatrix}$ sachant que les trois valeurs propres sont $\lambda_1=3$, $\lambda_2=1$ et $\lambda_3=4$ dont des vecteurs propres correspondants sont 
+	\[
+	v_1=\begin{pmatrix}
+		\phantom{-}1 \\ \phantom{-}0 \\ -1
+	\end{pmatrix}
+	\qquad
+	v_2=\begin{pmatrix}
+		1 \\ 2 \\ 1
+	\end{pmatrix}
+	\qquad v_3=\begin{pmatrix}
+		\phantom{-}1 \\-1 \\ \phantom{-}1
+	\end{pmatrix}.
+	\]
+
+\textit{Corrigé :}\newline
+
+On a les trois relations suivantes :
+\[ \begin{pmatrix}
+	a & b & c \\ b &d & e \\ c & e & f
+\end{pmatrix}\begin{pmatrix}
+	1 \\ 0 \\ -1
+\end{pmatrix}=3\begin{pmatrix}
+	1 \\ 0 \\-1
+\end{pmatrix}\quad \begin{pmatrix}
+	a & b & c \\ b &d & e \\ c & e & f
+\end{pmatrix}\begin{pmatrix}
+	1 \\ 2 \\ 1
+\end{pmatrix}=\begin{pmatrix}
+	1 \\ 2 \\ 1
+\end{pmatrix} \quad \begin{pmatrix}
+	a & b & c \\ b &d & e \\ c & e & f
+\end{pmatrix}\begin{pmatrix}
+	1 \\ -1 \\ 1
+\end{pmatrix}=4\begin{pmatrix}
+	1 \\ -1 \\ 1
+\end{pmatrix}
+\]
+Ce qui donne
+\begin{align}
+	a-c&=3 \\
+	b-e&=0\\
+	c-f&=-3\\
+	a+2b+c&=1\\
+	b+2d+e&=2\\
+	c+2e+f&=1\\
+	a-b+c&=4\\
+	b-d+e&=-4\\
+	c-e+f&=4
+	\end{align}
+	Avec (2) on a $b=e$, (5) et (8) deviennent
+	\[
+	\left\{\begin{array}{cl}
+		2e+2d&=1\\
+		2e-d&=-4
+	\end{array} \right.
+	\]
+	par Cramer $e=\frac{\begin{vmatrix}
+		1 & 1 \\ -4 & -1
+	\end{vmatrix}}{\begin{vmatrix}
+		1 & 1 \\ 2 & -1
+	\end{vmatrix}}=\frac{3}{-3}=-1$ et $d=\frac{\begin{vmatrix}
+		1 & 1 \\ 2 & -4
+	\end{vmatrix}}{\begin{vmatrix}
+		1 & 1 \\ 2 & -1
+	\end{vmatrix}}=\frac{-6}{-3}=2$, donc $b=-1$.
+	
+	Avec (1) on sait que $a=3+c$, et (4) devient $3+c-2+c=1$ c'est-à-dire $c=0$, donc $a=3$. L'équation (6) devient $0-2+f=1\Leftrightarrow f=3$.
+	
+	En résumé, $\begin{pmatrix}
+	a & b & c \\ b &d & e \\ c & e & f
+\end{pmatrix}=\begin{pmatrix}
+	3 & -1 & 0 \\-1 & 2 & -1 \\ 0 & -1 & 3
+\end{pmatrix}$.
+
+
+\item (Adapté du CAPES externe 2012) On imagine un échange de population entre deux villes $A$ et $B$ à partir d'une année initiale tel que, chaque année, la ville $A$ conserve 70$\%$ de sa population et accueille $15\%$ de la population de la ville $B$. On suppose que cet échange est stable sur une longue période et que la population totale des deux villes reste constante. 
+
+Soit $P_n=\begin{pmatrix}
+	a_n \\ b_n
+\end{pmatrix}$ l'état de la répartition de la population totale entre les deux villes au bout de $n$ années. On s'intéresse à l'évolution de ces deux populations.
+\begin{enumerate}
+\item Construire un graphe schématisant la situation.
+\item Ecrire la matrice $M$ de transition de ce graphe.
+\item Existe-t-il un état stable où la part des deux populations n'évolue plus ? Si oui, le déterminer et l'interpréter. 
+\end{enumerate}
+
+\textit{Corrigé :}\newline
+
+\begin{enumerate}
+\item On obtient \newline
+\includegraphics{graphetransitionvilles.png}
+\item On sait que d'une année à l'autre, on observe les mouvements suivants :
+\[
+\left\{
+\begin{array}{cc}
+	a_{n+1}&=0,7a_n+0,15b_n \\
+	b_{n+1}&=0,3a_n+0,85b_n
+\end{array}
+ \right.
+\]
+ce qui donne en écriture matricielle
+\[
+P_{n+1}=MP_n
+\]
+avec $M=\begin{pmatrix}
+	0,7 & 0,15 \\ 0,3 & 0,85
+\end{pmatrix}$.
+\item On cherche les valeurs propres de $M$ :
+\[
+|M-\lambda I|=(0,7-\lambda)(0,85-\lambda)-0,045=\lambda^2-1,55\lambda+0,55=0
+\]
+pour deux valeurs propres $\lambda_1=1$ et $\lambda_2=0,55$. Les vecteurs propres associés à $\lambda_1$ sont de la forme $s\begin{pmatrix}
+	1 \\ 2
+\end{pmatrix}$, $s\neq 0$ et ceux associés à $\lambda_2$ sont de la forme $t\begin{pmatrix}
+	-1 \\1
+\end{pmatrix}$, $t\neq 0$. La matrice est diagonalisable et on peut écrire
+\[
+M=QDQ^{-1}
+\]
+avec $Q=\begin{pmatrix}
+	1 & -1 \\ 2 & 1
+\end{pmatrix}$, donc $Q^{-1}=\begin{pmatrix}
+	1/3 & 1/3 \\ -2/3 & 1/3
+\end{pmatrix}$ et $D=\begin{pmatrix}
+	1 & 0 \\ 0 & 0,55
+\end{pmatrix}$. \newline
+
+Puisque $P_{n+1}=MP_n$, par récurrence, on obtient $P_{n+1}=M^{n+1}P_0$ ou encore à l'ordre $n$, $P_n=M^nP_0$.
+
+On a, 
+\[
+M^n=QD^nQ^{-1}=\begin{pmatrix}
+	1/3+2/3\times 0,55^n & 1/3-1/3 \times 0,55^n \\2/3-2/3 \times 0,55^n & 2/3+1/3 \times 0,55^n
+\end{pmatrix}
+\]
+On calcule la limite :
+\[
+\lim\limits_{n \to +\infty}M^n=\begin{pmatrix}
+	1/3 & 1/3 \\ 2/3 & 2/3
+\end{pmatrix}=M
+\]
+Posons $P_0=\begin{pmatrix}
+	a\\1-a\end{pmatrix}$ où $a$ est la proportion initiale dans la ville A et $b=1-a$ celle dans la ville B. \newline
+Alors $\lim\limits_{n \to +\infty}P^n=(\lim\limits_{n \to +\infty}M^n)P_0=MP_0$. \newline
+Puisque la limite de $P^n$ est finie, on a un état stable et cet état stable est défini par $MP_0$.
+On calcule alors 
+\begin{align*}
+MP_0 = \begin{pmatrix}
+	1/3 & 1/3 \\ 2/3 & 2/3
+	\end{pmatrix} \begin{pmatrix}
+	a\\1-a \end{pmatrix} = \begin{pmatrix}
+	1/3\\2/3 \end{pmatrix}
+\end{align*}
+%On obtient un état stable si $P_{n+1}=P_n$ en même temps que $P_{n+1}=\begin{pmatrix}
+%	1/3 & 1/3 \\ 2/3 & 2/3
+%\end{pmatrix}P_n$.
+%Cette dernière égalité implique
+%\begin{align*}
+%	\begin{pmatrix}
+%	a_{n+1} \\ b_{n+1}
+%\end{pmatrix}&=\begin{pmatrix}
+%	1/3 & 1/3 \\ 2/3 & 2/3
+%\end{pmatrix}\begin{pmatrix}
+%	a_n \\ b_n
+%\end{pmatrix}\\
+%&=a_n\begin{pmatrix}
+%	1/3 \\ 2/3
+%\end{pmatrix}+b_n \begin{pmatrix}
+%	1/3 \\ 2/3
+%\end{pmatrix}\\
+%&=\begin{pmatrix}
+%	1/3 \\ 2/3
+%\end{pmatrix}
+%\end{align*}
+%en remarquant que $a_n=1-b_n$.
+
+On s'attend donc à long terme que la ville $A$ dispose d'un tiers de la population globale et deux tiers pour la ville $B$. Ce point d'équilibre est indépendant de la répartition initiale $(a,1-a)$.
+
+\end{enumerate} 
+
+\end{enumerate}
+
+
+
+		
+%\end{comment}
+
+
+
+\end{document}
