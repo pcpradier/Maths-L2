@@ -1,0 +1,159 @@
+\documentclass[english]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage[english]{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=2cm,lmargin=2cm,rmargin=2cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+%\usepackage{enumitem}
+\usepackage{comment}
+\usepackage{enumerate}
+%\usepackage[shortlabels]{enumitem}
+
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsenglish{\renewcommand{\chaptername}{Session}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+%\usepackage{enumitem}
+%package to customize the look of enumerate environments
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%essential package for maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Paris 1 University  } 
+\fancyhead[C]{Mathematics L2 S4 } 
+\fancyhead[R]{ 2024-2025}
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{Session}
+ 
+\begin{center}
+	\huge{L2 - Paris School of Economics}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	
+	\huge{\textbf{Linear Algebra and Optimization (2)}\\
+	Jean-François Caulier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+	 
+\setcounter{section}{6}
+
+\section{Tutorial 7: Sign of a matrix - sign of a quadratic form}
+
+
+\boxed{\begin{minipage}[t]{1.\textwidth}
+	\textbf{Definition:} The \textbf{leading principal minor} of order $k$ of a square matrix $A$ is the determinant, denoted $|A_k|$, of the submatrix of order $k$ obtained by deleting the last $n-k$ columns and rows of $A$. For example, if $A=\begin{pmatrix}
+	a_{11} & a_{12} & a_{13} \\
+	a_{21} & a_{22} & a_{23} \\
+	a_{31} & a_{32} & a_{33}
+\end{pmatrix}$, then $|A_1|=a_{11}$, $|A_2|=\begin{vmatrix}
+	a_{11} & a_{12} \\
+	a_{21} & a_{22}
+\end{vmatrix}$ and $|A_3|=|A|$.
+\newline
+\textbf{Theorem:} \begin{itemize}
+	\item A symmetric matrix $A$ is positive definite if and only if all its leading principal minors are strictly positive.
+	\item A symmetric matrix $A$ is negative definite if and only if its leading principal minors alternate in sign, starting with $|A_1|<0$.\footnote{This means that the leading principal minors of odd order must be strictly negative and those of even order strictly positive.}
+\end{itemize}
+\end{minipage}}
+
+\begin{enumerate}
+\item %Karman p.145
+Determine whether the following matrices are positive definite, negative definite or otherwise:
+\begin{multicols}{4}
+	\begin{enumerate}
+	\item $\begin{pmatrix}
+		9 & 2 \\
+		2 & 7
+	\end{pmatrix}$ %positive
+	\item $\begin{pmatrix}
+		-7 & \phantom{-}0.5 \\
+		0.5 & -6
+	\end{pmatrix}$ %negative
+	\item $\begin{pmatrix}
+		14 & 5 & -1 \\
+		5 & 14 & -1 \\
+		-1 & -1 & 2
+	\end{pmatrix}$ %positive
+	\item $\begin{pmatrix}
+		\phantom{-}1 & \phantom{-}0 & \phantom{-}2 \\ -2 & \phantom{-}4 & \phantom{-}1 \\ \phantom{-}1 & \phantom{-}3 & -1
+	\end{pmatrix}$ %none Guillo p.257
+\end{enumerate}
+\end{multicols}
+
+\item A quadratic form $Q(X)$ is positive (negative) definite if and only if its associated symmetric matrix is positive (negative) definite. Determine, for each of the following quadratic forms, whether it is positive definite, negative definite or otherwise:
+\begin{multicols}{2}
+	\begin{enumerate}
+	\item $Q(X)=x_1^2+8x_2^2$
+	\item $Q(X)=-(x_1-x_2)^2$
+	\item $Q(X)=5x_1^2+2x_1x_3+2x_2^2+2x_2x_3+4x_3^2$
+	\item $Q(X)=-3x_1^2+2x_1x_2-x_2^2+4x_2x_3-8x_3^2$
+	\end{enumerate}
+\end{multicols}
+
+\item (Advanced exercise) Follow the steps below: %Guillo p.273
+\begin{enumerate}[1)]
+\item Determine the symmetric matrix $M$ associated with $Q(x,y)=-x^2+xy-y^2$ ;
+\item Construct the matrix $M-\lambda I$ where $\lambda I=\begin{pmatrix}
+	\lambda & 0 \\
+	0 & \lambda
+\end{pmatrix}$ ;
+\item Expand the expression of the determinant $|M-\lambda I|$ and find the two values $\lambda_1$ and $\lambda_2$ that make this determinant vanish ;
+\item Construct the matrix $D=\begin{pmatrix}
+	\lambda_1 & 0 \\
+	0 & \lambda_2
+\end{pmatrix}$ and show that $M$ and $D$ are similar (they have the same trace\footnote{The trace is the sum of the diagonal elements.} and the same determinant) ;
+\item Construct the quadratic form $R(x,y)$ associated with the matrix $D$. 
+\item The quadratic form $R(x,y)$ always has the same sign as $Q(x,y)$. What do you conclude about the sign of $Q(x,y)$ ?
+\end{enumerate} 
+\end{enumerate}
+
+
+
+\end{document}
