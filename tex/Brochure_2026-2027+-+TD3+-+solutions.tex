@@ -1,0 +1,519 @@
+\documentclass[french]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=3cm,lmargin=2.5cm,rmargin=2.5cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+\usepackage{comment}
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsfrench{\renewcommand{\chaptername}{Séance}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+\usepackage{enumitem}
+%package pour customiser l'aspect des environnement enumerate
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%package essentiel  charger pour les maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Université-Paris 1  } 
+\fancyhead[C]{Mathématiques L2 S4 } 
+\fancyhead[R]{ 2026-2027} 
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{TD}
+ 
+\begin{center}
+	\huge{L2 - École d'Économie de la Sorbonne}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	%\Large{Préparation à l'épreuve de} \\
+	\huge{\textbf{Algèbre linéaire et optimisation (2)}\\
+	Pierre-Charles Pradier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+
+
+
+
+\setcounter{section}{2}
+
+
+
+\section{TD 3 : Inversion de matrices}
+
+\begin{enumerate}
+
+
+	\item On considère la matrice 3x3 $D$ dont les colonnes sont définies par $C_1^D=\begin{pmatrix}
+		0 \\ 2 \\ 5 \end{pmatrix}$, $C_2^D=\begin{pmatrix}
+		1 \\ 2 \\ 1 \end{pmatrix}$, $C_3^D=\begin{pmatrix}
+		1 \\ 1 \\ 2 \end{pmatrix}$, de sorte que $D=\begin{pmatrix}
+		C_1^D & C_2^D & C_3^D
+		\end{pmatrix}$. Calculez le déterminant des matrices suivantes :
+		
+		\begin{multicols}{2}
+		\begin{enumerate}
+			\item $D'$
+			\item $D_1=\begin{pmatrix}
+				C_2^D & C_1^D & C_3^D
+				\end{pmatrix}$
+			\item $D_2=\begin{pmatrix}
+				C_3^D & C_2^D & C_1^D
+				\end{pmatrix}$
+			\item 	$D_3=\begin{pmatrix}
+				k\cdot C_1^D & C_2^D & C_3^D
+				\end{pmatrix}$
+			\item 	$
+				k\cdot D$	
+			\item 	$D_4=\begin{pmatrix}
+				C_1^D+k \cdot C_2^D & C_2^D & C_3^D
+				\end{pmatrix}$	
+			\item 	$D_5=\begin{pmatrix}
+				\lambda\cdot C_1^D+k \cdot C_2^D & C_2^D & C_3^D
+				\end{pmatrix}$	
+			\item 	$D_6=\begin{pmatrix}
+				\lambda\cdot C_2^D+k \cdot C_2^D & C_2^D & C_3^D
+				\end{pmatrix}$		
+		\end{enumerate}	
+		\end{multicols}
+
+%\begin{comment}
+		\textit{Corrigé} :
+		\begin{multicols}{4}
+		\begin{enumerate}
+			\item $|D'|=|D|=-7$
+			\item $|D_1|=7$
+			\item $|D_2|=7$
+			\item $|D_3|=-7k$
+			\item $|k\cdot D|=-7k^3$
+			\item $|D_4|=-7$
+			\item $|D_5|=-7\lambda$
+			\item $|D_6|=0$
+		\end{enumerate}	
+		\end{multicols}
+%\end{comment}
+
+	\item\label{det4} Calculez les déterminants suivants :
+		\begin{multicols}{2}
+		\begin{enumerate}
+			\item $\begin{vmatrix}
+				1 & 0.5 & 0.5 & 2 \\
+				0 & 1 & 2 & 0 \\
+				-1 & 1 & 10 & 0 \\
+				0 & 5 & 1 & -1
+				\end{vmatrix}$
+			\item $\begin{vmatrix}
+				2 & 7 & 0 & 1 \\
+				0 & 0 & 9 & 0 \\
+				5 & 7 & 4 & 6 \\
+				1 & -2 & -1 & 0
+				\end{vmatrix}$
+			\item $\left|
+				\begin{array}{cccc}
+				2 & 1 & 0 & 3 \\
+				3 & 3 & 3 & 3 \\
+				0 & 3 & 4 & 4 \\
+				5 & 4 & 0 & 0 \\
+				\end{array}
+				\right|$
+			\item $\left|
+				\begin{array}{cccc}
+				4 & 4 & 4 & 0 \\
+				2 & 0 & 1 & 3 \\
+				3 & 2 & 2 & 4 \\
+				4 & 5 & 4 & 1 \\
+				\end{array}
+				\right|$
+		\end{enumerate}
+		\end{multicols}
+ 
+%\begin{comment}
+		\textit{ Corrigé :}
+		\begin{multicols}{2}
+		\begin{enumerate}
+			\item =10.5
+			\item =-441
+			\item =99
+			\item =0
+		\end{enumerate}	
+		\end{multicols}
+
+%\end{comment}
+
+	\item Pour chaque matrice de l'exercice 7 du TD 1, déterminez la matrice inverse lorsqu'elle existe, au moyen de la méthode des cofacteurs.
+ 
+%\begin{comment}
+		\textit{Corrigé :}
+		\begin{enumerate}
+			\item Le déterminant de la matrice $A$ est non nul, elle est inversible. On construit la matrice des cofacteurs :
+\[
+\begin{pmatrix}
+(-1)^{1+1} \begin{vmatrix} 3 & 1 \\ 6 & 0 \end{vmatrix} & (-1)^{1+2} \begin{vmatrix} 0 & 1 \\ 2 & 0 \end{vmatrix} & (-1)^{1+3} \begin{vmatrix} 0 & 3 \\ 2 & 6 \end{vmatrix} \\
+(-1)^{2+1} \begin{vmatrix} 0 & 4 \\ 6 & 0 \end{vmatrix} & (-1)^{2+2} \begin{vmatrix} 5 & 4 \\ 2 & 0 \end{vmatrix} & (-1)^{2+3} \begin{vmatrix} 5 & 0 \\ 2 & 6 \end{vmatrix} \\
+(-1)^{3+1} \begin{vmatrix} 0 & 4 \\ 3 & 1 \end{vmatrix} & (-1)^{3+2} \begin{vmatrix} 5 & 4 \\ 0 & 1 \end{vmatrix} & (-1)^{3+3} \begin{vmatrix} 5 & 0 \\ 0 & 3 \end{vmatrix}
+\end{pmatrix}=\begin{pmatrix}
+	-6 & 2 & -6 \\
+	24 & -8 & -30 \\
+	-12 & -5 & 15
+\end{pmatrix}.
+\]
+La transposée de cette matrice des cofacteurs est la matrice adjointe de $A$, notée $Adj(A)$. On calcule donc la matrice inverse de $A$ :
+\[
+A^{-1}=\dfrac{1}{|A|}Adj(A)=\dfrac{-1}{54}\begin{pmatrix}
+	-6 & 24 & -12 \\
+	2 & -8 & -5 \\
+	-6 & -30 & 15
+\end{pmatrix}=\left(
+\begin{array}{ccc}
+ \dfrac{1}{9} & -\dfrac{4}{9} & \dfrac{2}{9} \\
+ -\dfrac{1}{27} & \dfrac{4}{27} & \dfrac{5}{54} \\
+ \dfrac{1}{9} & \dfrac{5}{9} & -\dfrac{5}{18} \\
+\end{array}
+\right).
+\]
+
+			\item $|B|=0$, elle est non inversible.
+			\item $C^{-1}=\dfrac{1}{12}\left(
+				\begin{array}{ccc}
+				0 & 6 & 0 \\
+				-4 & -4 & 8 \\
+				8 & 5 & -10 \\
+				\end{array}
+				\right)$.
+			\item $D^{-1}=\dfrac{-1}{7}\left(
+				\begin{array}{ccc}
+				3 & -1 & -1 \\
+				1 & -5 & 2 \\
+				-8 & 5 & -2 \\
+				\end{array}
+				\right).$
+
+		\end{enumerate}	
+%\end{comment} 
+
+%Incitez les étudiants à inverser les matrices des déterminants de l'exercice \ref{det4} :
+		\begin{enumerate}
+			\item $\dfrac{1}{10.5}\left(
+				\begin{array}{cccc}
+				 -8. & 102.5 & -18.5 & -16. \\
+				 2. & -12.5 & 2. & 4. \\
+				 -1. & 11.5 & -1. & -2. \\
+				 9. & -51. & 9. & 7.5 \\
+				\end{array}
+				\right)$.
+			\item $\dfrac{-1}{441}\left(
+				\begin{array}{cccc}
+					 -108 & -43 & 18 & -315 \\
+					 -54 & 3 & 9 & 63 \\
+					 0 & -49 & 0 & 0 \\
+					 153 & 65 & -99 & 189 \\
+				\end{array}
+				\right)$
+			\item $\dfrac{1}{99}\left(
+				\begin{array}{cccc}
+					 0 & 48 & -36 & -9 \\
+					 0 & -60 & 45 & 36 \\
+					 -33 & 57 & -18 & -21 \\
+					 33 & -12 & 9 & -6 \\
+				\end{array}
+				\right)$
+			\item Non inversible. 
+		\end{enumerate}
+ 
+	\item \textbf{Le modèle IS/LM I}. On nous donne les deux équations suivantes :
+		\begin{align*}
+			 IS : 0.3Y+100R-252 &=0 \\
+			 LM : 0.25Y-200R-176 &=0	
+		\end{align*}
+		où $Y$ est le revenu national, $R$ le taux d'intérêt. Réécrivez ce système sous forme matricielle 		$AX=B$. Déterminez le revenu et le taux d'intérêt d'équilibre par inversion matricielle. 
+
+%\begin{comment}
+		\textit{Corrigé :}\newline	
+		Soit le système
+		\begin{align*}
+			0.3Y+100R&=252 \\
+			0.25Y-200R&=176
+		\end{align*}
+		que l'on écrit sous forme matricielle $AX=B$ avec
+		\begin{center}
+		\begin{tabular}{ccc}
+			$A=\begin{pmatrix}
+				0.3 & 100 \\ 0.25 & -200
+				\end{pmatrix}$	&  
+			$X=\begin{pmatrix}
+				Y \\ R
+				\end{pmatrix} $ & 
+			$B = \begin{pmatrix}
+				252 \\176
+				\end{pmatrix}.$
+		\end{tabular}
+		\end{center}
+		On calcule
+		\[
+		|A|=0.3(-200)-100(0.25)=-85.
+		\]
+		La matrice des cofacteurs :
+		\[
+		C=\begin{pmatrix}
+			-200 & -0.25 \\
+			-100 & 0.3
+			\end{pmatrix}
+		\]
+		La matrice adjointe :
+		\[
+		adj(A)=\begin{pmatrix}
+			-200 & -100 \\
+			-0.25 & 0.3
+			\end{pmatrix}
+		\]
+		Ainsi :
+		\[
+		A^{-1}=\dfrac{-1}{85}\begin{pmatrix}
+			-200 & -100 \\
+			-0.25 & 0.3
+			\end{pmatrix}=\begin{pmatrix}
+			40/17 & 20/17 \\ 0.05/17 & -0.06/17
+			\end{pmatrix}.
+		\]
+		Pour isoler $X$ avec $X=A^{-1}B$, on utilise les résultats précédents :
+
+		\[
+		X=\begin{pmatrix}
+			40/17 & 20/17 \\ 0.05/17 & -0.06/17
+			\end{pmatrix}\begin{pmatrix}
+			252 \\ 176
+			\end{pmatrix}=\begin{pmatrix}
+			\dfrac{10\ 080+3520}{17} \\ \dfrac{12.6-10.56}{17}
+			\end{pmatrix}=\begin{pmatrix}
+			800 \\ 0.12
+			\end{pmatrix}.
+		\]
+		On obtient à l'équilibre $Y^*=800$ et $R^*=0.12$.
+%\end{comment}
+ 
+	\item \textbf{Le modèle IS/LM II}. Ce modèle se fonde sur plusieurs identités :
+		\begin{align*}
+			Y &=C+I+G \\
+			C &=200+0.8Y\\
+			I&=1000-2000R\\
+			\dfrac{M}{P}&=-1000R+0.1Y
+		\end{align*}
+		 avec $Y$ le revenu national, $C$ la consommation, $I$ l'investissement, $G$ les dépenses publiques, $R$ le taux d'intérêt, $M$ l'offre de monnaie nominale et $P$ un indice des prix. On considère que $Y,C,I$ et $R$ sont des variables endogènes, $G$ et $M/P$ sont des variables exogènes. 
+		 
+		\begin{enumerate}
+			\item  Écrivez ce système d'équations sous forme matricielle et calculez le déterminant de la matrice du système.
+			\item Calculez l'impact sur $Y$ d'une augmentation des dépenses publiques $G$ de +100.
+		\end{enumerate}
+ 
+
+%\begin{comment}
+		\textit{ Corrigé :}\newline	
+		\begin{enumerate}
+			\item 
+			\[
+			\begin{pmatrix}
+			1 & -1 & -1 & 0 \\
+			-0.8 & 1 & 0 & 0 \\
+			0 & 0 & 1 & 2000 \\
+			0.1 & 0 & 0 & -1000	
+			\end{pmatrix}
+			\begin{pmatrix}
+			Y \\ C \\ I \\ R
+			\end{pmatrix}
+			=
+			\begin{pmatrix}
+			G \\ 200 \\ 1000 \\ M/P
+			\end{pmatrix}.
+			\]
+			Utilisons la méthode de Laplace avec la quatrième colonne :
+			\[
+			\begin{vmatrix}
+			1 & -1 & -1 & 0 \\
+			-0.8 & 1 & 0 & 0 \\
+			0 & 0 & 1 & 2000 \\
+			0.1 & 0 & 0 & -1000	
+			\end{vmatrix}
+			=2000 \cdot (-1)^7 \begin{vmatrix}
+			1 & -1 & -1 \\
+			-0.8 & 1 & 0 \\
+			0.1 & 0 & 0
+			\end{vmatrix}
+			+(-1000)\cdot (-1)^8 \begin{vmatrix}
+			 1 & -1 & -1 \\
+			 -0.8 & 1 & 0 \\
+			 0 & 0 & 1	
+			 \end{vmatrix}.
+			\]
+			Calculons maintenant les deux déterminants d'ordre 3 :
+			\[
+			\begin{vmatrix}
+			1 & -1 & -1 \\
+			-0.8 & 1 & 0 \\
+			0.1 & 0 & 0 		
+			\end{vmatrix}
+			=0.1 \cdot (-1)^4 \begin{vmatrix}
+			-1 & -1 \\
+			1 & 0
+			\end{vmatrix}=0.1
+			\]
+			et
+			\[
+			\begin{vmatrix}
+			1 & -1 & -1 \\
+			-0.8 & 1 & 0 \\
+			0 & 0 & 1 		
+			\end{vmatrix}
+			=1 \cdot (-1)^6 \begin{vmatrix}
+			1 & -1 \\
+			-0.8 & 1
+			\end{vmatrix}=0.2.
+			\]
+			Ainsi, le déterminant de la matrice du système vaut
+			\[
+			2000 \cdot (-1)^7(0.1)+(-1000)(-1)^8(0.2)=-400.
+			\]
+
+			\item Seules les variables peuvent changer de valeurs, les paramètres restent constants
+			 \[\begin{pmatrix}
+			1 & -1 & -1 & 0 \\
+			-0.8 & 1 & 0 & 0 \\
+			0 & 0 & 1 & 2000 \\
+			0.1 & 0 & 0 & -1000	
+			\end{pmatrix}
+			\begin{pmatrix}
+			\Delta Y \\ \Delta C \\ \Delta I \\ \Delta R
+			\end{pmatrix}
+			=
+			\begin{pmatrix}
+			\Delta G \\ 0 \\ 0 \\ \Delta M/P 
+			\end{pmatrix}	
+			\]	
+		\end{enumerate}
+
+		On pose $\Delta G=100$, $\Delta M/P=0$ et on cherche l'impact sur $\Delta Y$. Avec la méthode de 			Cramer :
+		\[
+		|H_1|=
+		\begin{vmatrix}
+		100 & -1 & -1 & 0 \\
+		0 & 1 & 0 & 0 \\
+		0 & 0 & 1 & 2000 \\
+		0 & 0 & 0 & -1000	
+		\end{vmatrix}=100 \cdot (-1)^2 \begin{vmatrix}
+		1 & 0 & 0 \\
+		0 & 1 & 2000 \\
+		0 & 0 &-1000
+		\end{vmatrix}=100 \cdot (-1000\cdot 1-(2000\cdot 0))=-100\ 000.
+		\]
+		Ainsi :
+		\[
+		\Delta Y=\dfrac{|H_1|}{|H|}=\dfrac{-100\ 000}{-400}=250.
+		\]
+		Une augmentation des dépenses publiques entraîne un accroissement du revenu national de 250, le 			multiplicateur vaut donc 2.5. 
+%\end{comment}
+
+	\item \textbf{Tableau entrée-sortie.} (Calculatrice autorisée) L'économie comporte trois branches. Compte tenu de la matrice des coefficients techniques $A$ et du vecteur de demande finale $B$, déterminez la demande totale $X$ des trois branches :
+		\begin{center}
+		\begin{tabular}{cc}
+			$A=\begin{pmatrix}
+			0.3 & 0.4 & 0.1 \\
+			0.5 & 0.2 & 0.6 \\
+			0.1 & 0.3 & 0.1
+			\end{pmatrix}$ & \qquad $B=\begin{pmatrix}
+			20 \\ 10 \\ 30
+			\end{pmatrix}$.
+		\end{tabular}
+		\end{center}
+
+ 
+%\begin{comment}
+		\textit{Corrigé :}\newline	
+		On doit avoir $X=AX+B \Leftrightarrow X-AX= B \Leftrightarrow(I-A)X=B \Leftrightarrow X=(I-A)^{-1}B.$
+
+		On construit 
+		\[
+		(I-A)=\begin{pmatrix}
+		0.7 & -0.4 & -0.1 \\
+		-0.5 & 0.8 & -0.6 \\
+		-0.1 & -0.3 & 0.9
+		\end{pmatrix}.
+		\]
+		Son inverse :
+		\[
+		(I-A)^{-1}=\dfrac{1}{0.151} \begin{pmatrix}
+		0.54 & 0.39 & 0.32 \\
+		0.51 & 0.62 & 0.47 \\
+		0.23 & 0.25 & 0.36
+		\end{pmatrix}.
+		\]
+		Dès lors
+		\[
+		X=\dfrac{1}{0.151} \begin{pmatrix}
+		0.54 & 0.39 & 0.32 \\
+		0.51 & 0.62 & 0.47 \\
+		0.23 & 0.25 & 0.36
+		\end{pmatrix}\begin{pmatrix}
+		20 \\ 10 \\ 30
+		\end{pmatrix}=\begin{pmatrix}
+		160.93 \\ 201.99 \\ 118.54
+		\end{pmatrix}=\begin{pmatrix}
+		x_1 \\ x_2 \\ x_3
+		\end{pmatrix}.
+		\]
+
+%\end{comment} 
+ 
+\end{enumerate}
+
+
+
+
+
+
+\end{document}
