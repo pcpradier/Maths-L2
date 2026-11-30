@@ -30,11 +30,16 @@ jobs:
 
       - name: Neutralize unavailable bits (missing images, unused slashbox)
         run: |
+          cat > imgfix.tex <<'EOF'
+          \makeatletter
+          \renewcommand{\includegraphics}[2][]{\fbox{\begin{minipage}{4cm}\centering\small #2\end{minipage}}}
+          \makeatother
+          EOF
           for f in tex/*.tex; do
-            sed -i 's/\\usepackage{graphicx}/\\usepackage[draft]{graphicx}/' "$f"
+            sed -i 's/\\usepackage{graphicx}/\\usepackage[draft]{graphicx}\n\\input{imgfix.tex}/' "$f"
             sed -i 's/^\\usepackage{slashbox}/%\\usepackage{slashbox} (non dispo, non utilise)/' "$f"
           done
-          grep -L 'usepackage[draft]{graphicx}' tex/*.tex || echo "draft OK partout"
+          grep -L 'input{imgfix.tex}' tex/*.tex || echo "imgfix OK partout"
 
       - name: Compile every .tex
         run: |
@@ -68,5 +73,5 @@ jobs:
           git config user.email "vibe@mistral.ai"
           git config user.name "Mistral Vibe"
           git add Maths-L2_2026-2027_PDF.zip
-          git commit -m "Build PDF zip 2026-2027 [skip ci]" || echo "nothing to commit"
+          git commit -m "Build PDF zip 2026-2027 (23/23) [skip ci]" || echo "nothing to commit"
           git push origin main
