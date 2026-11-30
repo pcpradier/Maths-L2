@@ -1,0 +1,152 @@
+\documentclass[english]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage[english]{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=2cm,lmargin=2cm,rmargin=2cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+%\usepackage{enumitem}
+\usepackage{comment}
+\usepackage{enumerate}
+%\usepackage[shortlabels]{enumitem}
+
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsenglish{\renewcommand{\chaptername}{Session}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+%\usepackage{enumitem}
+%package to customize the look of enumerate environments
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%essential package for maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Paris 1 University  } 
+\fancyhead[C]{Mathematics L2 S4 } 
+\fancyhead[R]{ 2024-2025}
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{Session}
+ 
+\begin{center}
+	\huge{L2 - Paris School of Economics}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	
+	\huge{\textbf{Linear Algebra and Optimization (2)}\\
+	Jean-François Caulier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+	 
+\setcounter{section}{11}
+
+\section{Tutorial 12: Unconstrained and constrained optimization - Economic applications}
+
+\textit{Solution}
+\begin{enumerate}
+%
+%\item The profit function is written as $$\pi(q_1,q_2)=R-C=p_1q_1+p_2q_2-2q_1^2-q_1q_2-2q_2^2.
+%$$ Note that this is a quadratic function of $q_1$ and $q_2$.
+% Optimization program:
+%\begin{enumerate}
+%\item FOC: \begin{align*}
+%	\nabla_{\pi}=\begin{pmatrix}
+%		\pi'_{q_1} \\ \pi'_{q_2}
+%	\end{pmatrix}=\begin{pmatrix}
+%		p_1-4q_1-q_2 \\ p_2-q_1-4q_2
+%	\end{pmatrix}=\mathbf{0} 
+%\end{align*}
+%whose unique solution is $(q_1^*,q_2^*)=\left(\dfrac{4p_1-p_2}{15},\dfrac{4p_2-p_1}{15} \right)$, the only candidate point. 
+%\item SOC: $$H=\begin{pmatrix}
+%	-4 & -1 \\ -1 & -4
+%\end{pmatrix}.$$
+%The leading principal minors of the Hessian matrix, evaluated at the candidate point, are $|H_1|=-4<0$ et $|H_2|=|H|=15>0$. The Hessian matrix is negative definite, so this is indeed a maximum of the profit function. 
+%\end{enumerate}
+%
+%\item $Rm=\dfrac{dRT}{dQ}=\dfrac{d}{dQ}(P(Q)\times Q)=\dfrac{dP(Q)}{dQ}\times Q+P(Q)\times \dfrac{dQ}{dQ}=P\left(1+\dfrac{dP(Q)}{dQ}\dfrac{Q}{P} \right)=P\left(1+\dfrac{1}{\epsilon} \right)$.
+
+
+\item The program is as follows: $\max_{x,y}xy$ subject to $2x+5y=10$. The Lagrangian is $\mathcal L(x,y,\lambda)=xy+\lambda(2x+5y-10)$. FOC:
+\begin{align}
+	\mathcal L'_x&=y+2\lambda=0 \label{1} \\
+	\mathcal L'_y&=x+5\lambda=0 \label{2}\\
+	\mathcal L'_{\lambda}&=2x+5y=10 \label{3}
+\end{align}
+(\ref{1})/(\ref{2}) $\Rightarrow y=\frac{2}{5}x$; in (\ref{3}), we find $y=1$ and $x=5/2$. The maximized production is therefore $q=5/2$.
+\item The program is as follows: $\min_{x,y}2x+5y$ subject to $xy=5/2$. The Lagrangian is $\mathcal L(x,y,\mu)= 2x+5y+\mu(xy-5/2)$.  FOC:
+\begin{align}
+	\mathcal L'_x&=2+\mu y=0 \label{4} \\
+	\mathcal L'_y&=5+\mu x=0 \label{5}\\
+	\mathcal L'_{\lambda}&=xy=5/2 \label{6}.
+\end{align}
+(\ref{4})/(\ref{5}) $\Rightarrow y=\frac{2}{5}x$. In (\ref{6}): $y=1$ and $x=5/2$ and $\lambda=0,5$. The minimum total cost to produce 2/5 of plastic amounts to $2 \times 5/2+5 \times 1=10$. We obtain the same results as in the previous question. 
+
+
+\item Profit is the difference between Total Revenue (TR) and Total Cost $C(x_1,x_2)$. The $RT=p_1x_1+p_2x_2=(12-x_1)x_1+(4-x_2)x_2$. Hence
+$$\pi(x_1,x_2)=(12-x_1)x_1+(4-x_2)x_2-(x_1^2+x_1x_2+x_2^2).$$
+$$\pi(x_1,x_2)=12x_1-2x_1^2+4x_2-2x_2^2-x_1x_2.$$
+\begin{enumerate}
+\item FOC: $$\nabla_{\pi}=\begin{pmatrix}
+	12-4x_1-x_2 \\
+	4-4x_2-x_1
+\end{pmatrix}=\mathbf 0 \Leftrightarrow \begin{pmatrix}
+	x_1^* \\x_2^*
+\end{pmatrix}=\begin{pmatrix}
+	\dfrac{44}{15} \\[10pt] \dfrac{4}{15}.
+\end{pmatrix} $$
+\item SOC: The Hessian matrix:$$H=\begin{pmatrix}
+	-4 & -1 \\ -1 & -4
+\end{pmatrix}.$$
+We study its sign using its leading principal minors:
+$$|H_1|=-4<0 \qquad |H_2|=|H|=15>0.$$ Alternating in sign starting with negative, the Hessian is negative definite, so this is indeed a profit maximum attained at the candidate point. 
+The equilibrium quantities are therefore $(x_1^*,x_2^*)=(44/15,4/15)$. Using the inverse demand functions, we find the equilibrium prices: $p_1^*=12-44/15=136/15$ et $p_2^*=4-4/15=56/15$.
+\end{enumerate}
+
+\end{enumerate}
+
+
+\end{document}
