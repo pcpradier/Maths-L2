@@ -76,4 +76,5 @@ jobs:
           git config user.name "Mistral Vibe"
           git add Maths-L2_2026-2027_PDF.zip
           git commit -m "Build PDF zip 2026-2027 (23/23, calendrier 2027) [skip ci]" || echo "nothing to commit"
+          git pull --rebase origin main
           git push origin main
