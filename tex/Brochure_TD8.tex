@@ -1,0 +1,145 @@
+\documentclass[french]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=3cm,lmargin=2.5cm,rmargin=2.5cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+\usepackage{enumitem}
+\usepackage{comment}
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsfrench{\renewcommand{\chaptername}{Séance}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+\usepackage{enumitem}
+%package pour customiser l'aspect des environnement enumerate
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%package essentiel  charger pour les maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Université-Paris 1  } 
+\fancyhead[C]{Mathématiques L2 S4 } 
+\fancyhead[R]{ 2024 – 2025}
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{Session}
+ 
+\begin{center}
+	\huge{L2 - École d'Économie de la Sorbonne}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	
+	\huge{\textbf{Algèbre linéaire et optimisation (2)}\\
+	Jean-François Caulier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+	 
+\setcounter{section}{7}
+
+\section{TD 8 : Valeurs propres et vecteurs propres}
+
+\begin{enumerate}
+
+	\item Déterminez les valeurs propres et vecteurs propres associés aux matrices suivantes :
+	\begin{multicols}{2}
+	\begin{enumerate}
+	\item $A=\begin{pmatrix}
+		2 & -7 \\ 3 & -8
+	\end{pmatrix}$
+	\item $B=\begin{pmatrix}
+		1 & \phantom{-}4 \\ 6 & -1
+	\end{pmatrix}$
+	\end{enumerate}
+	\end{multicols}
+	
+	\item Déterminez les valeurs propres des matrices suivantes et déduisez-en leur signe éventuel : 	
+	\begin{multicols}{2}
+	\begin{enumerate}	
+	\item $C=\begin{pmatrix}
+		9& 2 \\
+		2 & 7
+	\end{pmatrix}$
+	\item $D=\begin{pmatrix}
+		4 & -2 & -2 \\ -2 & 4 & -2 \\ -2 & -2 & 4
+	\end{pmatrix}$
+	\end{enumerate}	
+	\end{multicols}
+ 	 
+	\item Déterminez les valeurs de $a,b,c,d,e$ et $f$ de la matrice $A=\begin{pmatrix}
+		a & b & c \\ b & d & e \\ c & e & f
+	\end{pmatrix}$ sachant que les trois valeurs propres sont $\lambda_1=3$, $\lambda_2=1$ et $\lambda_3=4$ dont des vecteurs propres correspondants sont 
+	\[
+	v_1=\begin{pmatrix}
+		\phantom{-}1 \\ \phantom{-}0 \\ -1
+	\end{pmatrix}
+	\qquad
+	v_2=\begin{pmatrix}
+		1 \\ 2 \\ 1
+	\end{pmatrix}
+	\qquad v_3=\begin{pmatrix}
+		\phantom{-}1 \\-1 \\ \phantom{-}1
+	\end{pmatrix}.
+	\]
+\item (Adapté du CAPES externe 2012) On imagine un échange de population entre deux villes $A$ et $B$ à partir d'une année initiale tel que, chaque année, la ville $A$ conserve 70$\%$ de sa population et accueille $15\%$ de la population de la ville $B$. On suppose que cet échange est stable sur une longue période et que la population totale des deux villes reste constante. 
+
+Soit $P_n=\begin{pmatrix}
+	a_n \\ b_n
+\end{pmatrix}$ l'état de la répartition de la population totale entre les deux villes au bout de $n$ années. On s'intéresse à l'évolution de ces deux populations.
+\begin{enumerate}
+\item Construire un graphe schématisant la situation.
+\item Ecrire la matrice $M$ de transition de ce graphe.
+\item Existe-t-il un état stable où la part des deux populations n'évolue plus ? Si oui, le déterminer et l'interpréter. 
+\end{enumerate}
+
+\end{enumerate}
+
+
+
+
+\end{document}
