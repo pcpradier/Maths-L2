@@ -32,20 +32,22 @@ jobs:
         run: |
           cat > tex/imgfix.tex <<'EOF'
           \makeatletter
-          \renewcommand{\includegraphics}[2][]{\fbox{\begin{minipage}{4cm}\centering\small #2\end{minipage}}}
+          \renewcommand{\includegraphics}[2][]{\fbox{\begin{minipage}{4cm}\centering\small\texttt{\detokenize{#2}}\end{minipage}}}
           \makeatother
           EOF
           for f in tex/*.tex; do
+            case "$f" in *imgfix.tex) continue;; esac
             sed -i 's/\\usepackage{graphicx}/\\usepackage[draft]{graphicx}\n\\input{imgfix.tex}/' "$f"
             sed -i 's/^\\usepackage{slashbox}/%\\usepackage{slashbox} (non dispo, non utilise)/' "$f"
           done
-          grep -L 'input{imgfix.tex}' tex/*.tex || echo "imgfix OK partout"
+          grep -L 'input{imgfix.tex}' tex/*.tex | grep -v imgfix || echo "imgfix OK partout"
 
       - name: Compile every .tex
         run: |
           mkdir -p pdf
           fail=0
           for f in tex/*.tex; do
+            case "$f" in *imgfix.tex) continue;; esac
             echo "=== compiling $f"
             if tectonic --keep-logs --outdir pdf "$f"; then
               echo "OK: $f"
@@ -73,5 +75,5 @@ jobs:
           git config user.email "vibe@mistral.ai"
           git config user.name "Mistral Vibe"
           git add Maths-L2_2026-2027_PDF.zip
-          git commit -m "Build PDF zip 2026-2027 [skip ci]" || echo "nothing to commit"
+          git commit -m "Build PDF zip 2026-2027 (23/23, calendrier 2027) [skip ci]" || echo "nothing to commit"
           git push origin main
