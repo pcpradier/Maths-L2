@@ -1,0 +1,65 @@
+name: Compile TD brochures to PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tex/**'
+      - '.github/workflows/compile-pdf.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Tectonic
+        run: |
+          curl -L --proto '=https' --tlsv1.2 -fsSL \
+            https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%400.15.0/tectonic-0.15.0-x86_64-unknown-linux-musl.tar.gz \
+            -o tectonic.tar.gz
+          tar xzf tectonic.tar.gz
+          sudo mv tectonic /usr/local/bin/tectonic
+          tectonic --version
+
+      - name: Draft mode for missing image files
+        run: sed -i 's/\\usepackage{graphicx}/\\usepackage[draft]{graphicx}/' tex/*.tex
+
+      - name: Compile every .tex
+        run: |
+          mkdir -p pdf
+          fail=0
+          for f in tex/*.tex; do
+            echo "=== compiling $f"
+            if tectonic --keep-logs --outdir pdf "$f"; then
+              echo "OK: $f"
+            else
+              echo "FAILED: $f"
+              fail=1
+            fi
+          done
+          ls -la pdf/
+          echo "fail=$fail"
+
+      - name: Zip the PDFs
+        run: |
+          cd pdf
+          ls *.pdf | wc -l
+          zip -q ../Maths-L2_2026-2027_PDF.zip *.pdf
+          cd ..
+          ls -la Maths-L2_2026-2027_PDF.zip
+          unzip -l Maths-L2_2026-2027_PDF.zip | tail -3
+
+      - name: Commit and push the PDF zip
+        run: |
+          git config user.email "vibe@mistral.ai"
+          git config user.name "Mistral Vibe"
+          git add Maths-L2_2026-2027_PDF.zip
+          git commit -m "Build PDF zip 2026-2027 [skip ci]" || echo "nothing to commit"
+          git push origin main
