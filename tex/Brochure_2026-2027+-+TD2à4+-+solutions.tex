@@ -1,0 +1,958 @@
+\documentclass[french]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=3cm,lmargin=2.5cm,rmargin=2.5cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+\usepackage{comment}
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsfrench{\renewcommand{\chaptername}{Séance}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+\usepackage{enumitem}
+%package pour customiser l'aspect des environnement enumerate
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%package essentiel  charger pour les maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Université-Paris 1  } 
+\fancyhead[C]{Mathématiques L2 S4 } 
+\fancyhead[R]{ 2026-2027} 
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{TD}
+ 
+\begin{center}
+	\huge{L2 - École d'Économie de la Sorbonne}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	%\Large{Préparation à l'épreuve de} \\
+	\huge{\textbf{Algèbre linéaire et optimisation (2)}\\
+	Pierre-Charles Pradier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+
+
+
+
+\setcounter{section}{1}
+
+\section{TD 2 : Matrices et déterminants}
+
+\begin{enumerate}
+
+	\item Soit la matrice $\mathbf C$ définie par : \[ \mathbf C=\begin{pmatrix}
+		1 & 2 & 1 \\
+		0 & 2 & 1 \\
+		0 & 0 & 2 
+		\end{pmatrix}.
+		\]
+	
+		\begin{enumerate}
+	
+		\item Écrivez sa transposée $\mathbf C'$.
+
+%\begin{comment}
+			\textit{Corrigé :}\newline
+			$\mathbf C'=\left(
+			\begin{array}{ccc}
+			 1 & 0 & 0 \\
+			 2 & 2 & 0 \\
+			 1 & 1 & 2 \\
+			\end{array}
+			\right)	$
+%\end{comment}
+
+		\item Calculez la matrice $\mathbf D$ telle que $\mathbf D=\mathbf{CC'}$.
+
+%\begin{comment}
+			\textit{Corrigé :}\newline
+			$\mathbf D=\begin{pmatrix}
+				1 & 2 & 1 \\
+				2 & 8 & 4 \\
+				1 & 4 & 6
+			\end{pmatrix}
+			$
+%\end{comment}
+ 
+		\item Soit $\mathbf E=\dfrac{1}{16}\begin{pmatrix}
+			32 & -8 & 0 \\
+			-8 & 5 & -2 \\
+			0 & -2 & 4
+			\end{pmatrix}.$ Vérifier que $\mathbf E$ est la matrice inverse de la matrice $\mathbf D$. 
+	
+%\begin{comment}
+			\textit{Corrigé :}\newline $\mathbf {ED=I_3}$.
+%\end{comment}
+
+		\end{enumerate}
+
+	\item Montrez que les colonnes de la matrice	$\mathbf D=\begin{pmatrix}
+		1 & 2 & 1 \\
+		2 & 8 & 4 \\
+		1 & 4 & 6
+		\end{pmatrix}
+		$ sont linéairement indépendantes. Que peut-on dire de la singularité de $\mathbf D$ ?
+
+%\begin{comment}
+	\textit{Corrigé :}\newline
+
+	\begin{align*}
+		\lambda_1 \begin{pmatrix}
+		1 \\ 2 \\1
+		\end{pmatrix}
+		+ \lambda_2 \begin{pmatrix}
+		2 \\ 8 \\ 4
+		\end{pmatrix}
+		+\lambda_3 \begin{pmatrix}
+		1 \\ 4 \\ 6
+		\end{pmatrix}
+		&= \begin{pmatrix}
+		0 \\ 0 \\ 0 
+		\end{pmatrix} 
+	\end{align*}
+
+	$\Leftrightarrow$
+
+	\begin{align}
+		\lambda_1+2 \lambda_2+\lambda_3 & =0 \\
+		2\lambda_1+8 \lambda_2+4\lambda_3 & =0 \\
+		\lambda_1+4 \lambda_2+6\lambda_3 & =0 
+	\end{align}
+
+	\[
+	(3)-(1) \Rightarrow 2 \lambda_2+5 \lambda_3=0 
+	\]
+	\[
+	(2)-(1)-(3) \Rightarrow 2 \lambda_2-3 \lambda_3=0
+	\]
+	Donc
+	\[
+	\lambda_2=\lambda_3=0 \Rightarrow \lambda_1=0
+	\]
+
+	La matrice est non-singulière. 
+	
+%\end{comment}
+
+
+	\item Calculez les déterminants suivants :
+		\begin{multicols}{4}
+		\begin{enumerate}
+			\item $\begin{vmatrix}
+				3 & 0 \\
+				2 & 6
+				\end{vmatrix}$
+			\item $\begin{vmatrix}
+				a & a \\
+				b & b
+				\end{vmatrix}$
+			\item $\begin{vmatrix}
+				a+b & a-b \\
+				a-b & a+b
+				\end{vmatrix}$
+			\item $\begin{vmatrix}
+				3^t & 2^t \\
+				3^{t-1} & 2^{t-1}
+				\end{vmatrix}$
+		\end{enumerate}
+		\end{multicols}
+
+%\begin{comment}
+			\textit{Corrigé :}\newline
+			\includegraphics[scale=0.35]{16_1}
+%\end{comment}
+
+
+	\item Résolvez ce système par la méthode de Cramer :
+		$$\begin{matrix}
+		3x-y &=8 \\
+		x-2y & =5.
+		\end{matrix}$$
+
+\begin{comment}
+			\textit{Corrigé :}\newline
+			$ x = 11/5 $
+			$ y = -7/5 $
+\end{comment}
+
+
+	\item Calculez le déterminant de la matrice $\mathbf D$ définie à l'exercice 2. 
+
+\begin{comment}
+		\textit{Corrigé :}\newline En développant par rapport à la première ligne.\newline  
+		$\begin{vmatrix}
+			1 & 2 & 1 \\
+			2 & 8 & 4 \\
+			1 & 4 & 6
+			\end{vmatrix}=1 \cdot (6\cdot 8-4 \cdot 4)-2\cdot(2 \cdot 6-4 \cdot 1)+(2 \cdot 4-8 \cdot 1)=32-16=16.$
+\end{comment}
+		\textit{Corrigé :}\newline En développant par rapport à la première ligne.\newline
+			$\lvert D \rvert = 16$
+		
+
+	\item Résolvez ce système par la méthode de Cramer :
+		$$\begin{matrix}
+			2x_1 & +2x_2 &-x_3 &=-3 \\
+			4x_1 &   &+2x_3 &=8 \\
+			 & 6x_2 &-3x_3 &=-12.
+			\end{matrix}$$
+
+\begin{comment}
+		\textit{Corrigé :}\newline
+		\begin{center}
+			\includegraphics[scale=0.4]{4_5}	
+		\end{center}
+\end{comment}
+		Le déterminant de la matrice associée au système est -24.
+		Les numérateurs sont pour $x_1 : -12$, pour $x_2 : 12$ et pour $x_3 : -72$
+		Il y a donc une unique solution qui est : $(1/2,-1/2,3)$
+
+	\item\label{det3} Calculez le déterminant des matrices suivantes en utilisant la règle de Sarrus, le développement de Laplace, ou une propriété des déterminants :
+
+		\begin{multicols}{2}
+		\begin{enumerate}
+			\item $A=\begin{pmatrix}
+				5 & 0 & 4 \\
+				0 & 3 & 1 \\
+				2 & 6 & 0
+				\end{pmatrix}$
+			\item $B=\begin{pmatrix}
+				\dfrac{1}{2} & -1 & 0 \\
+				1 & -2 & 0 \\
+				2 & -4 & 0
+				\end{pmatrix}$
+			\item $C=\left(
+				\begin{array}{ccc}
+				0 & 5 & 4 \\
+				2 & 0 & 0 \\
+				1 & 4 & 2 \\
+				\end{array}
+				\right)$
+			\item $D=\left(
+				\begin{array}{ccc}
+				0 & 1 & 1 \\
+				2 & 2 & 1 \\
+				5 & 1 & 2 \\
+				\end{array}
+				\right)$
+		\end{enumerate}
+		\end{multicols}
+
+\begin{comment}
+		\textit{Corrigé} :\newline
+		\begin{enumerate}
+			\item 	Pour la matrice $A$, la règle de Sarrus est la plus rapide : $|A|=0+0+0-2 \times 3 \times 3 -6 \times 1 \times 5 =-54$.
+			\item $|B|=0$ puisqu'elle a une colonne de zéros.
+			\item    Le développement de Laplace est idéal pour $C$ avec la second ligne : $|C|								=2(-1)^{2+1}\begin{vmatrix}
+				5 & 4 \\
+				4 & 2
+				\end{vmatrix}=-2 \times (10-16)=12 $.
+			\item Un seul 0 dans $D$, Sarrus privilégié : $|D|=0+5+2-10-0-4=-7.$
+		\end{enumerate}
+	
+\end{comment}
+
+\end{enumerate}
+
+
+\section{TD 3 : Inversion de matrices}
+
+\begin{enumerate}
+
+
+	\item On considère la matrice 3x3 $D$ dont les colonnes sont définies par $C_1^D=\begin{pmatrix}
+		0 \\ 2 \\ 5 \end{pmatrix}$, $C_2^D=\begin{pmatrix}
+		1 \\ 2 \\ 1 \end{pmatrix}$, $C_3^D=\begin{pmatrix}
+		1 \\ 1 \\ 2 \end{pmatrix}$, de sorte que $D=\begin{pmatrix}
+		C_1^D & C_2^D & C_3^D
+		\end{pmatrix}$. Calculez le déterminant des matrices suivantes :
+		
+		\begin{multicols}{2}
+		\begin{enumerate}
+			\item $D'$
+			\item $D_1=\begin{pmatrix}
+				C_2^D & C_1^D & C_3^D
+				\end{pmatrix}$
+			\item $D_2=\begin{pmatrix}
+				C_3^D & C_2^D & C_1^D
+				\end{pmatrix}$
+			\item 	$D_3=\begin{pmatrix}
+				k\cdot C_1^D & C_2^D & C_3^D
+				\end{pmatrix}$
+			\item 	$
+				k\cdot D$	
+			\item 	$D_4=\begin{pmatrix}
+				C_1^D+k \cdot C_2^D & C_2^D & C_3^D
+				\end{pmatrix}$	
+			\item 	$D_5=\begin{pmatrix}
+				\lambda\cdot C_1^D+k \cdot C_2^D & C_2^D & C_3^D
+				\end{pmatrix}$	
+			\item 	$D_6=\begin{pmatrix}
+				\lambda\cdot C_2^D+k \cdot C_2^D & C_2^D & C_3^D
+				\end{pmatrix}$		
+		\end{enumerate}	
+		\end{multicols}
+
+%\begin{comment}
+		\textit{Corrigé} :
+		\begin{multicols}{4}
+		\begin{enumerate}
+			\item $|D'|=|D|=-7$
+			\item $|D_1|=7$
+			\item $|D_2|=7$
+			\item $|D_3|=-7k$
+			\item $|k\cdot D|=-7k^3$
+			\item $|D_4|=-7$
+			\item $|D_5|=-7\lambda$
+			\item $|D_6|=0$
+		\end{enumerate}	
+		\end{multicols}
+%\end{comment}
+
+	\item\label{det4} Calculez les déterminants suivants :
+		\begin{multicols}{2}
+		\begin{enumerate}
+			\item $\begin{vmatrix}
+				1 & 0.5 & 0.5 & 2 \\
+				0 & 1 & 2 & 0 \\
+				-1 & 1 & 10 & 0 \\
+				0 & 5 & 1 & -1
+				\end{vmatrix}$
+			\item $\begin{vmatrix}
+				2 & 7 & 0 & 1 \\
+				0 & 0 & 9 & 0 \\
+				5 & 7 & 4 & 6 \\
+				1 & -2 & -1 & 0
+				\end{vmatrix}$
+			\item $\left|
+				\begin{array}{cccc}
+				2 & 1 & 0 & 3 \\
+				3 & 3 & 3 & 3 \\
+				0 & 3 & 4 & 4 \\
+				5 & 4 & 0 & 0 \\
+				\end{array}
+				\right|$
+			\item $\left|
+				\begin{array}{cccc}
+				4 & 4 & 4 & 0 \\
+				2 & 0 & 1 & 3 \\
+				3 & 2 & 2 & 4 \\
+				4 & 5 & 4 & 1 \\
+				\end{array}
+				\right|$
+		\end{enumerate}
+		\end{multicols}
+ 
+%\begin{comment}
+		\textit{ Corrigé :}
+		\begin{multicols}{2}
+		\begin{enumerate}
+			\item =10.5
+			\item =-441
+			\item =99
+			\item =0
+		\end{enumerate}	
+		\end{multicols}
+
+%\end{comment}
+
+	\item Pour chaque matrice de l'exercice 7 du TD 1, déterminez la matrice inverse lorsqu'elle existe, au moyen de la méthode des cofacteurs.
+ 
+%\begin{comment}
+		\textit{Corrigé :}
+		\begin{enumerate}
+			\item Le déterminant de la matrice $A$ est non nul, elle est inversible. On construit la matrice des cofacteurs :
+\[
+\begin{pmatrix}
+(-1)^{1+1} \begin{vmatrix} 3 & 1 \\ 6 & 0 \end{vmatrix} & (-1)^{1+2} \begin{vmatrix} 0 & 1 \\ 2 & 0 \end{vmatrix} & (-1)^{1+3} \begin{vmatrix} 0 & 3 \\ 2 & 6 \end{vmatrix} \\
+(-1)^{2+1} \begin{vmatrix} 0 & 4 \\ 6 & 0 \end{vmatrix} & (-1)^{2+2} \begin{vmatrix} 5 & 4 \\ 2 & 0 \end{vmatrix} & (-1)^{2+3} \begin{vmatrix} 5 & 0 \\ 2 & 6 \end{vmatrix} \\
+(-1)^{3+1} \begin{vmatrix} 0 & 4 \\ 3 & 1 \end{vmatrix} & (-1)^{3+2} \begin{vmatrix} 5 & 4 \\ 0 & 1 \end{vmatrix} & (-1)^{3+3} \begin{vmatrix} 5 & 0 \\ 0 & 3 \end{vmatrix}
+\end{pmatrix}=\begin{pmatrix}
+	-6 & 2 & -6 \\
+	24 & -8 & -30 \\
+	-12 & -5 & 15
+\end{pmatrix}.
+\]
+La transposée de cette matrice des cofacteurs est la matrice adjointe de $A$, notée $Adj(A)$. On calcule donc la matrice inverse de $A$ :
+\[
+A^{-1}=\dfrac{1}{|A|}Adj(A)=\dfrac{-1}{54}\begin{pmatrix}
+	-6 & 24 & -12 \\
+	2 & -8 & -5 \\
+	-6 & -30 & 15
+\end{pmatrix}=\left(
+\begin{array}{ccc}
+ \dfrac{1}{9} & -\dfrac{4}{9} & \dfrac{2}{9} \\
+ -\dfrac{1}{27} & \dfrac{4}{27} & \dfrac{5}{54} \\
+ \dfrac{1}{9} & \dfrac{5}{9} & -\dfrac{5}{18} \\
+\end{array}
+\right).
+\]
+
+			\item $|B|=0$, elle est non inversible.
+			\item $C^{-1}=\dfrac{1}{12}\left(
+				\begin{array}{ccc}
+				0 & 6 & 0 \\
+				-4 & -4 & 8 \\
+				8 & 5 & -10 \\
+				\end{array}
+				\right)$.
+			\item $D^{-1}=\dfrac{-1}{7}\left(
+				\begin{array}{ccc}
+				3 & -1 & -1 \\
+				1 & -5 & 2 \\
+				-8 & 5 & -2 \\
+				\end{array}
+				\right).$
+
+		\end{enumerate}	
+%\end{comment} 
+
+%Incitez les étudiants à inverser les matrices des déterminants de l'exercice \ref{det4} :
+		\begin{enumerate}
+			\item $\dfrac{1}{10.5}\left(
+				\begin{array}{cccc}
+				 -8. & 102.5 & -18.5 & -16. \\
+				 2. & -12.5 & 2. & 4. \\
+				 -1. & 11.5 & -1. & -2. \\
+				 9. & -51. & 9. & 7.5 \\
+				\end{array}
+				\right)$.
+			\item $\dfrac{-1}{441}\left(
+				\begin{array}{cccc}
+					 -108 & -43 & 18 & -315 \\
+					 -54 & 3 & 9 & 63 \\
+					 0 & -49 & 0 & 0 \\
+					 153 & 65 & -99 & 189 \\
+				\end{array}
+				\right)$
+			\item $\dfrac{1}{99}\left(
+				\begin{array}{cccc}
+					 0 & 48 & -36 & -9 \\
+					 0 & -60 & 45 & 36 \\
+					 -33 & 57 & -18 & -21 \\
+					 33 & -12 & 9 & -6 \\
+				\end{array}
+				\right)$
+			\item Non inversible. 
+		\end{enumerate}
+ 
+	\item \textbf{Le modèle IS/LM I}. On nous donne les deux équations suivantes :
+		\begin{align*}
+			 IS : 0.3Y+100R-252 &=0 \\
+			 LM : 0.25Y-200R-176 &=0	
+		\end{align*}
+		où $Y$ est le revenu national, $R$ le taux d'intérêt. Réécrivez ce système sous forme matricielle 		$AX=B$. Déterminez le revenu et le taux d'intérêt d'équilibre par inversion matricielle. 
+
+%\begin{comment}
+		\textit{Corrigé :}\newline	
+		Soit le système
+		\begin{align*}
+			0.3Y+100R&=252 \\
+			0.25Y-200R&=176
+		\end{align*}
+		que l'on écrit sous forme matricielle $AX=B$ avec
+		\begin{center}
+		\begin{tabular}{ccc}
+			$A=\begin{pmatrix}
+				0.3 & 100 \\ 0.25 & -200
+				\end{pmatrix}$	&  
+			$X=\begin{pmatrix}
+				Y \\ R
+				\end{pmatrix} $ & 
+			$B = \begin{pmatrix}
+				252 \\176
+				\end{pmatrix}.$
+		\end{tabular}
+		\end{center}
+		On calcule
+		\[
+		|A|=0.3(-200)-100(0.25)=-85.
+		\]
+		La matrice des cofacteurs :
+		\[
+		C=\begin{pmatrix}
+			-200 & -0.25 \\
+			-100 & 0.3
+			\end{pmatrix}
+		\]
+		La matrice adjointe :
+		\[
+		adj(A)=\begin{pmatrix}
+			-200 & -100 \\
+			-0.25 & 0.3
+			\end{pmatrix}
+		\]
+		Ainsi :
+		\[
+		A^{-1}=\dfrac{-1}{85}\begin{pmatrix}
+			-200 & -100 \\
+			-0.25 & 0.3
+			\end{pmatrix}=\begin{pmatrix}
+			40/17 & 20/17 \\ 0.05/17 & -0.06/17
+			\end{pmatrix}.
+		\]
+		Pour isoler $X$ avec $X=A^{-1}B$, on utilise les résultats précédents :
+
+		\[
+		X=\begin{pmatrix}
+			40/17 & 20/17 \\ 0.05/17 & -0.06/17
+			\end{pmatrix}\begin{pmatrix}
+			252 \\ 176
+			\end{pmatrix}=\begin{pmatrix}
+			\dfrac{10\ 080+3520}{17} \\ \dfrac{12.6-10.56}{17}
+			\end{pmatrix}=\begin{pmatrix}
+			800 \\ 0.12
+			\end{pmatrix}.
+		\]
+		On obtient à l'équilibre $Y^*=800$ et $R^*=0.12$.
+%\end{comment}
+ 
+	\item \textbf{Le modèle IS/LM II}. Ce modèle se fonde sur plusieurs identités :
+		\begin{align*}
+			Y &=C+I+G \\
+			C &=200+0.8Y\\
+			I&=1000-2000R\\
+			\dfrac{M}{P}&=-1000R+0.1Y
+		\end{align*}
+		 avec $Y$ le revenu national, $C$ la consommation, $I$ l'investissement, $G$ les dépenses publiques, $R$ le taux d'intérêt, $M$ l'offre de monnaie nominale et $P$ un indice des prix. On considère que $Y,C,I$ et $R$ sont des variables endogènes, $G$ et $M/P$ sont des variables exogènes. 
+		 
+		\begin{enumerate}
+			\item  Écrivez ce système d'équations sous forme matricielle et calculez le déterminant de la matrice du système.
+			\item Calculez l'impact sur $Y$ d'une augmentation des dépenses publiques $G$ de +100.
+		\end{enumerate}
+ 
+
+%\begin{comment}
+		\textit{ Corrigé :}\newline	
+		\begin{enumerate}
+			\item 
+			\[
+			\begin{pmatrix}
+			1 & -1 & -1 & 0 \\
+			-0.8 & 1 & 0 & 0 \\
+			0 & 0 & 1 & 2000 \\
+			0.1 & 0 & 0 & -1000	
+			\end{pmatrix}
+			\begin{pmatrix}
+			Y \\ C \\ I \\ R
+			\end{pmatrix}
+			=
+			\begin{pmatrix}
+			G \\ 200 \\ 1000 \\ M/P
+			\end{pmatrix}.
+			\]
+			Utilisons la méthode de Laplace avec la quatrième colonne :
+			\[
+			\begin{vmatrix}
+			1 & -1 & -1 & 0 \\
+			-0.8 & 1 & 0 & 0 \\
+			0 & 0 & 1 & 2000 \\
+			0.1 & 0 & 0 & -1000	
+			\end{vmatrix}
+			=2000 \cdot (-1)^7 \begin{vmatrix}
+			1 & -1 & -1 \\
+			-0.8 & 1 & 0 \\
+			0.1 & 0 & 0
+			\end{vmatrix}
+			+(-1000)\cdot (-1)^8 \begin{vmatrix}
+			 1 & -1 & -1 \\
+			 -0.8 & 1 & 0 \\
+			 0 & 0 & 1	
+			 \end{vmatrix}.
+			\]
+			Calculons maintenant les deux déterminants d'ordre 3 :
+			\[
+			\begin{vmatrix}
+			1 & -1 & -1 \\
+			-0.8 & 1 & 0 \\
+			0.1 & 0 & 0 		
+			\end{vmatrix}
+			=0.1 \cdot (-1)^4 \begin{vmatrix}
+			-1 & -1 \\
+			1 & 0
+			\end{vmatrix}=0.1
+			\]
+			et
+			\[
+			\begin{vmatrix}
+			1 & -1 & -1 \\
+			-0.8 & 1 & 0 \\
+			0 & 0 & 1 		
+			\end{vmatrix}
+			=1 \cdot (-1)^6 \begin{vmatrix}
+			1 & -1 \\
+			-0.8 & 1
+			\end{vmatrix}=0.2.
+			\]
+			Ainsi, le déterminant de la matrice du système vaut
+			\[
+			2000 \cdot (-1)^7(0.1)+(-1000)(-1)^8(0.2)=-400.
+			\]
+
+			\item Seules les variables peuvent changer de valeurs, les paramètres restent constants
+			 \[\begin{pmatrix}
+			1 & -1 & -1 & 0 \\
+			-0.8 & 1 & 0 & 0 \\
+			0 & 0 & 1 & 2000 \\
+			0.1 & 0 & 0 & -1000	
+			\end{pmatrix}
+			\begin{pmatrix}
+			\Delta Y \\ \Delta C \\ \Delta I \\ \Delta R
+			\end{pmatrix}
+			=
+			\begin{pmatrix}
+			\Delta G \\ 0 \\ 0 \\ \Delta M/P 
+			\end{pmatrix}	
+			\]	
+		\end{enumerate}
+
+		On pose $\Delta G=100$, $\Delta M/P=0$ et on cherche l'impact sur $\Delta Y$. Avec la méthode de 			Cramer :
+		\[
+		|H_1|=
+		\begin{vmatrix}
+		100 & -1 & -1 & 0 \\
+		0 & 1 & 0 & 0 \\
+		0 & 0 & 1 & 2000 \\
+		0 & 0 & 0 & -1000	
+		\end{vmatrix}=100 \cdot (-1)^2 \begin{vmatrix}
+		1 & 0 & 0 \\
+		0 & 1 & 2000 \\
+		0 & 0 &-1000
+		\end{vmatrix}=100 \cdot (-1000\cdot 1-(2000\cdot 0))=-100\ 000.
+		\]
+		Ainsi :
+		\[
+		\Delta Y=\dfrac{|H_1|}{|H|}=\dfrac{-100\ 000}{-400}=250.
+		\]
+		Une augmentation des dépenses publiques entraîne un accroissement du revenu national de 250, le 			multiplicateur vaut donc 2.5. 
+%\end{comment}
+
+	\item \textbf{Tableau entrée-sortie.} (Calculatrice autorisée) L'économie comporte trois branches. Compte tenu de la matrice des coefficients techniques $A$ et du vecteur de demande finale $B$, déterminez la demande totale $X$ des trois branches :
+		\begin{center}
+		\begin{tabular}{cc}
+			$A=\begin{pmatrix}
+			0.3 & 0.4 & 0.1 \\
+			0.5 & 0.2 & 0.6 \\
+			0.1 & 0.3 & 0.1
+			\end{pmatrix}$ & \qquad $B=\begin{pmatrix}
+			20 \\ 10 \\ 30
+			\end{pmatrix}$.
+		\end{tabular}
+		\end{center}
+
+ 
+%\begin{comment}
+		\textit{Corrigé :}\newline	
+		On doit avoir $X=AX+B \Leftrightarrow X-AX= B \Leftrightarrow(I-A)X=B \Leftrightarrow X=(I-A)^{-1}B.$
+
+		On construit 
+		\[
+		(I-A)=\begin{pmatrix}
+		0.7 & -0.4 & -0.1 \\
+		-0.5 & 0.8 & -0.6 \\
+		-0.1 & -0.3 & 0.9
+		\end{pmatrix}.
+		\]
+		Son inverse :
+		\[
+		(I-A)^{-1}=\dfrac{1}{0.151} \begin{pmatrix}
+		0.54 & 0.39 & 0.32 \\
+		0.51 & 0.62 & 0.47 \\
+		0.23 & 0.25 & 0.36
+		\end{pmatrix}.
+		\]
+		Dès lors
+		\[
+		X=\dfrac{1}{0.151} \begin{pmatrix}
+		0.54 & 0.39 & 0.32 \\
+		0.51 & 0.62 & 0.47 \\
+		0.23 & 0.25 & 0.36
+		\end{pmatrix}\begin{pmatrix}
+		20 \\ 10 \\ 30
+		\end{pmatrix}=\begin{pmatrix}
+		160.93 \\ 201.99 \\ 118.54
+		\end{pmatrix}=\begin{pmatrix}
+		x_1 \\ x_2 \\ x_3
+		\end{pmatrix}.
+		\]
+
+%\end{comment} 
+ 
+\end{enumerate}
+
+
+
+
+
+\section{TD 4 : Calcul de différentielles (fonctions à une variable) et Taylor-Maclaurin - Rappel : calcul de dérivées partielles}
+
+\begin{enumerate}
+		
+	\item Approximation du premier degré\newline
+		L'approximation du premier degré de la fonction $f$ au voisinage de $x=a$ s'écrit
+		$$f(x) \approx f(a)+f'(a)(x-a).$$
+
+		\begin{enumerate}
+		
+			\item Déterminez l'approximation du premier degré de $f(x)=\sqrt[3]{x}$ au voisinage de $x=1$. %H-S français p.215
+			
+%\begin{comment}
+				\textit{Corrigé :}\newline
+%				\begin{center}
+%					\includegraphics[scale=0.6]{2_1}
+%				\end{center}
+				$f(1)=1, f'(1)=\frac{1}{3}$ donc $f(x) \approx 1+\frac{1}{3}(x-1)$ au voisinage de $x=1$
+%\end{comment}
+		
+
+			\item Déterminez l'approximation du premier degré de $f(k)=120k^{1/3}$ dans un voisinage du point $k=64$. %H-S instructor manual p. 37 
+
+%\begin{comment}
+				\textit{Corrigé :}\newline
+%				\begin{center}
+%					\includegraphics[scale=0.6]{2_2.jpeg}
+%				\end{center}
+				$f(64)=480, f'(64)=\frac{5}{2}$ donc $f(k) \approx 480+\frac{5}{2}(k-64)$ au voisinage de $x=64$
+%\end{comment}
+
+			
+			\item \textbf{La règle du 70}. Montrez qu'un montant $K$ placé au taux d'intérêt annuel de $p\ \%\ $ double de valeur en $t$ années, avec $$t=\frac{\ln 2}{\ln{(1+p/100})}.$$ %H-S français p.215
+
+%\begin{comment}
+				\textit{Corrigé :}\newline
+%				\begin{center}
+%					\includegraphics[scale=0.6]{2_3.jpeg}
+%				\end{center}
+				$K_t=(1+\frac{p}{100})^tK$. $K_t=2K$ quand $2K=(1+\frac{p}{100})^tK$ soit $\ln2=t\ln(1+\frac{p}{100})$. Donc le capital est doublé quand $t=\frac{\ln2}{\ln(1+\frac{p}{100})}.$\newline
+				$\ln2 \approx 0.7$. Par ailleurs, $\ln(1+x) \approx x$, donc $\ln(1+\frac{p}{100}) \approx \frac{p}{100}$. Donc le capital est doublé quand $t=\frac{\ln2}{\ln(1+\frac{p}{100})} \approx \frac{0.7}{\frac{p}{100}}=\frac{70}{p}.$
+%\end{comment}
+
+		\end{enumerate}
+
+
+	\item Différentielle\newline
+		La différentielle de la fonction $y=f(x)$ se note
+		$$dy=f'(x)dx.$$
+		Calculez les différentielles suivantes :
+			%H-S instructor manual p. 37
+
+		\begin{multicols}{4}
+		\begin{enumerate}
+			\item $d(x^{10}-10)$
+			\item $d(\ln{(x^2+2)})$
+			\item $d(\ln{(\sqrt{K}+1/\sqrt{K})})$
+			\item $d(\rho 2 ^{-1/\rho})$ 
+		\end{enumerate}
+		\end{multicols}
+
+%\begin{comment}
+		\textit{Corrigé :}
+%		 \begin{center}
+%			\includegraphics[scale=0.4]{2_4.jpeg}
+%		\end{center}
+		\begin{multicols}{2}
+		\begin{enumerate}
+			\item $10x^9dx$
+			\item $\frac{2xdx}{x^2+2}$
+			\item $\frac{k-1}{2k(k+1)}dk$
+			\item $2^{-1/\rho}(1+\frac{\ln2}{\rho})d\rho$ 
+		\end{enumerate}
+		\end{multicols}
+%		Correct answer for 6. : $d\left(\ln{\left(\sqrt{k}+\frac{1}{\sqrt{k}}\right)}\right)=d\left(\ln{\left(\frac{k+1}{k^{1/2}} \right)}\right)=d\left(\ln{(k+1)}-1/2\ln{k} \right)=\left(\frac{1}{k+1}-\frac{1}{2k}\right)dk=\frac{k-1}{2k(k+1)}dk$.
+%\end{comment}
+
+
+	\item Approximations polynomiales : la formule de Taylor\newline
+		L'approximation du second degré de $f(x)$ au voisinage de $x=a$ s'écrit
+		$$f(x) \approx f(a)+f'(a)(x-a)+\frac{1}{2}f''(a)(x-a)^2.$$
+		L'approximation de Taylor de degré $n$ au voisinage de $x=a$ s'écrit
+		$$f(x) \approx f(a)+\frac{f'(a)}{1!}(x-a)+\frac{f''(a)}{2!}(x-a)^2+\cdots+\frac{f^{(n)}(a)}{n!}(x-a)^n.$$
+		La formule de Taylor autour de $0$ avec reste :
+		$$f(x)=f(0)+\frac{1}{1!}f'(0)x+\cdots+\frac{1}{n!}f^{(n)}(0)x^n+\frac{1}{(n+1)!}f^{(n+1)}(c)x^{n+1}$$
+		avec $c \in [0,x]$.\newline
+
+		Développez l'approximation de Taylor des fonctions suivantes à l'ordre indiqué et au voisinage de $0$ : %H-			S Instructor manual P.37
+
+		\begin{enumerate}
+
+			\item $f(x)=3x+e^{-x^2}$ à l'ordre 2 sans reste\newline
+%\begin{comment}
+%				\textit{Corrigé :}
+%				\begin{center}
+%					\includegraphics[scale=0.4]{2_8.jpeg}
+%				\end{center}
+				$f(x) \approx 1+3x-x^2$
+%\end{comment}
+			\item $g(x)=\ln{(2-x)}+\frac{1}{2}x^2$ à l'ordre 2 sans reste\newline
+%\begin{comment}
+%				\textit{Corrigé :}
+%				\begin{center}
+%					\includegraphics[scale=0.4]{2_9.jpeg}
+%				\end{center}
+				$g(x) \approx \ln2-\frac{1}{2}x+\frac{3}{8}x^2$
+%\end{comment}
+			\item $h(x)=e^{2x}-e^{-2x}$ à l'ordre 2 sans reste\newline
+%\begin{comment}
+%				\textit{Corrigé :}
+%				\begin{center}
+%					\includegraphics[scale=0.4]{2_10.jpeg}
+%				\end{center}
+				$h(x) \approx 4x$
+%\end{comment}
+			\item $f(x)=\sqrt{1+x}$ à l'ordre 2 avec reste\newline
+%\begin{comment}
+%				\textit{Corrigé :}
+%				\begin{center}
+%					\includegraphics[scale=0.4]{2_11a.jpeg}
+%				\end{center}
+%				\begin{center}
+%					\includegraphics[scale=0.4]{2_11b.jpeg}
+%				\end{center}
+				$f(x)=\sqrt{1+x} \approx 1+\frac{1}{2}x-\frac{1}{8}x^2+\frac{1}{16}(1+c)^{-5/2}x^3$ pour un certain $c$ entre 0 et $x$.
+%\end{comment}
+			\item $f(x)=\ln{(1+x)}$ à l'ordre 4 avec reste. Vous estimerez ensuite le reste pour $x=0,2$ 	et calculerez une valeur approchée de $\ln{(1,2)}$.\newline
+\newline
+%\begin{comment}
+%				\textit{Corrigé :}
+%				\begin{center}
+%					\includegraphics[scale=0.4]{2_12.jpeg}
+%				\end{center}
+				$f(x)=\ln{(1+x)} \approx x-\frac{1}{2}x^2+\frac{1}{3}x^3-\frac{1}{4}x^4+\frac{1}{5}(\frac{1}{1+c})^5x^5$ pour un certain $c$ entre 0 et $x$.\newline
+				Le reste à l'ordre 5 est $R_5(x)=\frac{1}{5}(\frac{1}{1+c})^5x^5$.\newline
+				Pour $x=0.2$, $\lvert R_5(x) \rvert<\frac{1}{5}(0.2)^5=0.000064$ car pour $c>0,\frac{1}{1+c}<1$.\newline
+				Donc $\ln{(1+0.2)}=\ln(1.2) \approx 0.2-\frac{1}{2}(0.2)^2+\frac{1}{3}(0.2)^3-\frac{1}{4}(0.2)^4 \approx 0.18227$ avec une erreur inférieure à 0.000064. (la vraie valeur est 0.18232...).
+%\end{comment}
+
+		\end{enumerate}
+
+	\item Déterminez toutes les dérivées partielles du premier ordre des fonctions suivantes :
+	\begin{multicols}{2}
+		\begin{enumerate}
+		\item $f(x,y)=8x^2+14xy+5y^2$
+		\item $f(x,y)=4x^3+2x^2y-7y^5$
+		\item $f(x,y,w)=6x^3+4wx+3x^2-7xy-8y^2$
+		\item $f(x,y,w)=2w^2+8wxy-x^2+y^3$
+		\item $f(x,y)=3x^2(5x+7y)$
+		\item $f(x,y)=(9x-4y)(12x+2y)$
+		\item $f(x,y)=(2x^2+6y)(5x-3y^3)$
+		\item $f(x,y,w)=(w-x-y)(3w-2x-4y)$
+		\item $f(x,y)=\dfrac{5x}{6x-7y}$
+		\item $f(x,y)=\dfrac{x^2-y^2}{3x+2y}$
+		\item $f(x,y)=\dfrac{(5x^2-7y)(3x^2+8y)}{4x+2y}$
+		\end{enumerate}
+	\end{multicols}
+
+%\begin{comment}
+		\textit{Corrigé :}\newline	
+		\textbf{\large Remarque : dans tout ce qui suit, $f_i$ signifie la dérivée partielle de la fonction $f$ par rapport à la variable $x_i$, et $f_{ij}$ la dérivée partielle du second ordre par rapport à $x_i$ puis par rapport à $x_j$.}
+		\begin{enumerate}
+			\item $f_1=16x+14y$ ; $f_2=10y+14x$
+			\item $f_1=12 x^2 + 4 x y$ ; $f_2=2 x^2 - 35 y^4$
+			\item $f_1=4 w + 6 x + 18 x^2 - 7 y ; f_2=-7 x - 16 y ; f_3=4x$
+			\item $f_1=-2x+8 w y$ ; $f_2=8 w x + 3 y^2$ ; $f_3=4 w + 8 x y$
+			\item $f_1=15 x^2 + 6 x (5 x + 7 y)$ ; $f_2=21 x^2$
+			\item $f_1=12 (9 x - 4 y) + 9 (12 x + 2 y)=216 x - 30 y ; f_2=-30 x - 16 y$
+			\item $f_1=30 x^2 + 30 y - 12 x y^3$ ; $f_2=30 x - 18 x^2 y^2 - 72 y^3$
+			\item $f_1=-5 w + 4 x + 6 y$ ; $f_2=-7 w + 6 x + 8 y$ ; $f_3=6 w - 5 x - 7 y$
+			\item $f_1=\dfrac{5}{6 x-7 y}-\dfrac{30 x}{(6 x-7 y)^2}=-\dfrac{35 y}{(6 x-7 y)^2}$ ; $f_2=\dfrac{35 x}{(6 x-7 y)^2}$
+			\item $f_1=-\dfrac{3 x^2}{(3 x+2 y)^2}+\dfrac{3 y^2}{(3 x+2 y)^2}+\dfrac{2 x}{3 x+2 y}=\dfrac{3 x^2+4 x y+3 y^2}{(3 x+2 y)^2}$ ;\\ $f_2=-\dfrac{2 x^2}{(3 x+2 y)^2}+\dfrac{2 y^2}{(3 x+2 y)^2}-\dfrac{2 y}{3 x+2 y}=-\dfrac{2 \left(x^2+3 x y+y^2\right)}{(3 x+2 y)^2}$
+			\item $f_1=-\dfrac{60 x^4}{(4 x+2 y)^2}+\dfrac{60 x^3}{4 x+2 y}-\dfrac{76 x^2 y}{(4 x+2 y)^2}+\dfrac{224 y^2}{(4 x+2 y)^2}+\dfrac{38 x y}{4 x+2 y}=\dfrac{45 x^4+30 x^3 y+19 x^2 y+19 x y^2+56 y^2}{(2 x+y)^2}$ ;\\ $f_2=-\dfrac{30 x^4}{(4 x+2 y)^2}+\dfrac{19 x^2}{4 x+2 y}-\dfrac{38 x^2 y}{(4 x+2 y)^2}+\dfrac{112 y^2}{(4 x+2 y)^2}-\dfrac{112 y}{4 x+2 y}=\dfrac{-15 x^4+38 x^3-224 x y-56 y^2}{2 (2 x+y)^2}$
+		\end{enumerate}
+%\end{comment}
+
+	
+	\item Donnez l'expression des productivités marginales du travail et du capital de la fonction de production suivante :
+	\[
+	Q=36KL-3K^2-2L^2.
+	\]
+	
+%\begin{comment}
+		\textit{Corrigé :}\newline
+		\begin{enumerate}
+			\item $PM_L=36K-4L$
+			\item $PM_K=36L-6K$
+	\end{enumerate}
+%\end{comment}
+	
+	\item\label{LES} Définissez la notion de taux marginal de substitution pour un consommateur. Donnez l'expression de ce taux marginal de substitution si l'utilité du consommateur peut se représenter par la fonction $u$ définie par 
+	\[
+	u(x_1,x_2)=(x_1-\lambda_1)^{0,3}(x_2-\lambda_2)^{0,4}
+	\]
+	où $\lambda_i$, $i=1,2$ sont des paramètres positifs. 
+	
+%\begin{comment}
+		\textit{Corrigé :}\newline
+		\begin{enumerate}
+			\item $TMS=\dfrac{\partial u/\partial x_1}{\partial u/\partial x_2} $.
+			\item $TMS=\dfrac{3}{4} \dfrac{x_2-\lambda_2}{x_1-\lambda_1}$.
+		\end{enumerate}
+%\end{comment}
+	
+	
+	\item Refaites l'exercice \ref{LES} avec la fonction d'utilité suivante :
+	 \[
+	 v(x_1,x_2)=0,3 \ln{(x_1-\lambda_1)}+0,4 \ln{(x_2-\lambda_2)}.
+	 \]
+	Qu'en concluez-vous ?
+	
+%\begin{comment}
+		\textit{Corrigé :}\newline
+	
+			 $TMS=\dfrac{3}{4} \dfrac{x_2-\lambda_2}{x_1-\lambda_1}$.
+	
+	C'est la même réponse qu'à l'exercice précédent. La fonction $v=\ln{u}$ est une transformation monotone croissante. Les fonctions d'utilités ordinales sont définies à une transformation monotone croissante près.
+%\end{comment}
+
+
+\end{enumerate}		
+
+
+\end{document}
