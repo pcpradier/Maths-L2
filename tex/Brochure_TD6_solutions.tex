@@ -1,0 +1,187 @@
+\documentclass[french]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=3cm,lmargin=2.5cm,rmargin=2.5cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+\usepackage{enumitem}
+\usepackage{comment}
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsfrench{\renewcommand{\chaptername}{Séance}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+\usepackage{enumitem}
+%package pour customiser l'aspect des environnement enumerate
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%package essentiel  charger pour les maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Université-Paris 1  } 
+\fancyhead[C]{Mathématiques L2 S4 } 
+\fancyhead[R]{ 2026-2027} 
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{Session}
+ 
+\begin{center}
+	\huge{L2 - École d'Économie de la Sorbonne}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	
+	\huge{\textbf{Algèbre linéaire et optimisation (2)}\\
+	Pierre-Charles Pradier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+	 
+
+\setcounter{section}{5}
+
+\section{TD 6 : Fonctions de plusieurs variables et formes quadratiques}
+\begin{enumerate}
+
+
+\item \begin{multicols}{2}
+	\begin{enumerate}
+	\item $\begin{pmatrix}
+		0 & 0 \\
+		0 & 0
+	\end{pmatrix}$
+	\item $\left(
+\begin{array}{ccc}
+ 0 & -2 & 1 \\
+ -2 & 2 & 12 z \\
+ 1 & 12 z & 12 y \\
+\end{array}
+\right)$
+\item $\left(
+\begin{array}{ccc}
+ 2 & 2 & 0 \\
+ 2 & 6 y & 0 \\
+ 0 & 0 & 0 \\
+\end{array}
+\right)$
+\item $\left(
+\begin{array}{cc}
+ \dfrac{2 \left(x^3-3 x y^2\right)}{\left(x^2+y^2\right)^3} & -\dfrac{2 y \left(y^2-3 x^2\right)}{\left(x^2+y^2\right)^3} \\[10pt]
+ -\dfrac{2 y \left(y^2-3 x^2\right)}{\left(x^2+y^2\right)^3} & -\dfrac{2 x \left(x^2-3 y^2\right)}{\left(x^2+y^2\right)^3} \\
+\end{array}
+\right)$
+\item $\left(
+\begin{array}{ccc}
+ \dfrac{-1}{(x_1+x_2+x_3)^2} & \dfrac{-1}{(x_1+x_2+x_3)^2} & \dfrac{-1}{(x_1+x_2+x_3)^2} \\[10pt]
+ \dfrac{-1}{(x_1+x_2+x_3)^2} & \dfrac{-1}{(x_1+x_2+x_3)^2} & \dfrac{-1}{(x_1+x_2+x_3)^2} \\[10pt]
+ \dfrac{-1}{(x_1+x_2+x_3)^2} & \dfrac{-1}{(x_1+x_2+x_3)^2} & \dfrac{-1}{(x_1+x_2+x_3)^2} \\[10pt]
+\end{array}
+\right)$
+\item $\left(
+\begin{array}{ccc}
+ \dfrac{2 \left(-r^2+s^2+t^2\right)}{\left(r^2+s^2+t^2\right)^2} & \dfrac{-4 r s}{\left(r^2+s^2+t^2\right)^2} & \dfrac{-4 r t}{\left(r^2+s^2+t^2\right)^2} \\[10pt]
+ \dfrac{-4 r s}{\left(r^2+s^2+t^2\right)^2} & \dfrac{2 \left(r^2-s^2+t^2\right)}{\left(r^2+s^2+t^2\right)^2} & \dfrac{-4 s t}{\left(r^2+s^2+t^2\right)^2} \\[10pt]
+ \dfrac{-4 r t}{\left(r^2+s^2+t^2\right)^2} & \dfrac{-4 s t}{\left(r^2+s^2+t^2\right)^2} & \dfrac{2 \left(r^2+s^2-t^2\right)}{\left(r^2+s^2+t^2\right)^2} \\[10pt]
+\end{array}
+\right)$
+	\end{enumerate}
+\end{multicols}
+\item On a $z'_x=2(x-1)$ et $z'_y=2(y-3)$. Ensuite $z''_{xx}=2$, $z''_{yy}=2$ et $z''_{xy}=0$, dès lors $H=\begin{pmatrix}
+	2 & 0 \\
+	0 & 2
+\end{pmatrix}$, consituté de constantes, le hessien garde la même valeur au point $(x,y,z)=(1,3,-5)$.
+\item Le hessien est constant et s'écrit :$\begin{pmatrix}
+	-4 & \phantom{-}1 \\
+	\phantom{-}1 & -2
+\end{pmatrix}$.
+
+\item 
+	\begin{enumerate}
+	\item $Q(X)=2x^2+8xy+y^2$\qquad  $S=\begin{pmatrix}
+		2 & 4 \\ 4 & 1
+	\end{pmatrix}$
+	\item $Q(X)=3x^2+9xy+y^2$\qquad  $S=\begin{pmatrix}
+		3 & 9/2 \\ 9/2 & 1
+	\end{pmatrix}$
+	\item $Q(X)=y^2-6xy$ \qquad  $S=\begin{pmatrix}
+		0 & -3 \\ -3 & 1
+	\end{pmatrix}$
+	\item $Q(X)=x^2-3 x y-2 y^2$\qquad  $S=\begin{pmatrix}
+		1 & -3/2 \\ -3/2 & -2
+	\end{pmatrix}$
+	\end{enumerate}
+
+
+\item %Further Sydsaeter p.39 
+\begin{multicols}{3}
+	\begin{enumerate}
+	\item $\begin{pmatrix}
+		x & y
+	\end{pmatrix} \begin{pmatrix}
+		1 & 1 \\ 1 & 1
+	\end{pmatrix}\begin{pmatrix}
+		x \\ y
+	\end{pmatrix} $
+	\item $\begin{pmatrix}
+		x & y
+	\end{pmatrix} \begin{pmatrix}
+		a & b/2 \\ b/2 & c
+	\end{pmatrix}\begin{pmatrix}
+		x \\ y
+	\end{pmatrix} $
+	\item $\begin{pmatrix}
+		x_1 & x_2 & x_3
+	\end{pmatrix} \begin{pmatrix}
+		3 & -1 & 3/2 \\ -1 & 1 & 0 \\ 3/2 & 0 & 3
+	\end{pmatrix}\begin{pmatrix}
+		x_1 \\ x_2 \\ x_3
+	\end{pmatrix} $
+	\end{enumerate}
+\end{multicols}
+
+\end{enumerate}
+
+\end{document}
