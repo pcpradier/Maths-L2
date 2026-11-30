@@ -29,48 +29,26 @@ jobs:
           sudo mv tectonic /usr/local/bin/tectonic
           tectonic --version
 
-      - name: Neutralize unavailable bits (FR)
+      - name: Comment unused slashbox package (FR + EN)
         run: |
-          cat > tex/imgfix.tex <<'EOF'
-          \makeatletter
-          \renewcommand{\includegraphics}[2][]{\fbox{\begin{minipage}{4cm}\centering\small\texttt{\detokenize{#2}}\end{minipage}}}
-          \makeatother
-          EOF
-          for f in tex/*.tex; do
-            case "$f" in *imgfix.tex) continue;; esac
-            sed -i 's/\\usepackage{graphicx}/\\usepackage[draft]{graphicx}\n\\input{imgfix.tex}/' "$f"
+          for f in tex/*.tex tex_en/*.tex; do
             sed -i 's/^\\usepackage{slashbox}/%\\usepackage{slashbox} (non dispo, non utilise)/' "$f"
           done
 
-      - name: Neutralize unavailable bits (EN)
-        run: |
-          cat > tex_en/imgfix.tex <<'EOF'
-          \makeatletter
-          \renewcommand{\includegraphics}[2][]{\fbox{\begin{minipage}{4cm}\centering\small\texttt{\detokenize{#2}}\end{minipage}}}
-          \makeatother
-          EOF
-          for f in tex_en/*.tex; do
-            case "$f" in *imgfix.tex) continue;; esac
-            sed -i 's/\\usepackage{graphicx}/\\usepackage[draft]{graphicx}\n\\input{imgfix.tex}/' "$f"
-            sed -i 's/^\\usepackage{slashbox}/%\\usepackage{slashbox} (non dispo, non utilise)/' "$f"
-          done
-
-      - name: Compile FR .tex
+      - name: Compile FR .tex (vraies images)
         run: |
           mkdir -p pdf
           fail=0
           for f in tex/*.tex; do
-            case "$f" in *imgfix.tex) continue;; esac
             if tectonic --keep-logs --outdir pdf "$f"; then echo "OK: $f"; else echo "FAILED: $f"; fail=$((fail+1)); fi
           done
           echo "FR echecs=$fail ; PDF=$(ls pdf/*.pdf 2>/dev/null | wc -l)"
 
-      - name: Compile EN .tex
+      - name: Compile EN .tex (vraies images)
         run: |
           mkdir -p pdf_en
           fail=0
           for f in tex_en/*.tex; do
-            case "$f" in *imgfix.tex) continue;; esac
             if tectonic --keep-logs --outdir pdf_en "$f"; then echo "OK: $f"; else echo "FAILED: $f"; fail=$((fail+1)); fi
           done
           echo "EN echecs=$fail ; PDF=$(ls pdf_en/*.pdf 2>/dev/null | wc -l)"
@@ -91,5 +69,5 @@ jobs:
           git fetch origin main
           git reset --hard origin/main
           git add Maths-L2_2026-2027_PDF.zip Maths-L2_2026-2027_EN_PDF.zip 2>/dev/null || true
-          git commit -m "Build PDF zips 2026-2027 FR+EN (23/23 chacun) [skip ci]" || echo "nothing to commit"
+          git commit -m "Build PDF zips 2026-2027 FR+EN avec images [skip ci]" || echo "nothing to commit"
           git push origin main
