@@ -1,0 +1,412 @@
+\documentclass[french]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=3cm,lmargin=2.5cm,rmargin=2.5cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsfrench{\renewcommand{\chaptername}{Séance}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+\usepackage{enumitem}
+%package pour customiser l'aspect des environnement enumerate
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%package essentiel  charger pour les maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Université-Paris 1  } 
+\fancyhead[C]{Mathématiques L2 S4 } 
+\fancyhead[R]{ 2026-2027}
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{Session}
+ 
+\begin{center}
+	\huge{L2 - École d'Économie de la Sorbonne}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	%\Large{Préparation à l'épreuve de} \\
+	\huge{\textbf{Algèbre linéaire et optimisation (2)}\\
+	Pierre-Charles Pradier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+
+
+
+
+\setcounter{chapter}{0}
+
+
+\section{TD 1 : Révisions : Étude de fonctions réelles à une variable réelle}
+
+\subsection{Principes d'étude d'une fonction à une variable }
+\begin{itemize}
+\item  Le domaine de définition ;
+\item  La parité ; 
+\item  Le sens de variation : La dérivée première ; 
+\item  Convexité/concavité ; 
+\item  Limites et asymptotes ;  
+\item  Le tableau de variation ; 
+\item  Représentation graphique de la fonction. 
+\end{itemize}
+
+\subsection{Exercices}
+\begin{enumerate}
+		
+		\item Étudier les fonctions suivantes :
+			\begin{enumerate}
+				\item $f(x)=\dfrac{2x-3}{5x+4}$
+				\item $g(x)=\dfrac{x}{\ln{x}}$
+				
+				
+			\end{enumerate}
+			
+	\textbf{Correction :}
+Rappel des grands points à développer lors d'une étude de fonction :
+\begin{itemize}
+\item Domaine de définition, parité
+\item Asymptotes
+\item Dérivées premières et secondes
+\item Nature des points candidats à un extremum et sens de variation : tableau de variations
+\item Représentation graphique
+\end{itemize}
+
+\begin{enumerate}
+\item $f(x)=\dfrac{2x-3}{5x+4}$. 
+\begin{itemize}
+\item
+Son domaine de définition est $\mathcal D_f=\mathbb R \setminus\left\{-\dfrac{4}{5} \right\}$. La fonction $f$ est définie et continue sur $\mathcal D_f$. 
+$$f(-x)=\dfrac{-2x-3}{-5x+4}\neq f(x) \ \textrm{ et } \neq -f(x)$$
+elle n'est donc ni paire ni impaire.
+\item 
+Recherche d'asymptote : 
+$$\lim\limits_{x \to \left(-\dfrac{4}{5}\right)^{\pm}}f(x)=\dfrac{2\cdot \dfrac{-4}{5}-3}{0^{\pm}}=\mp \infty.$$
+Présence d'une asymptote verticale d'équation $x=-\frac{4}{5}$.\newline
+Puisque $2x-2 \underset{\pm \infty}{\sim}2x$ et $5x+4 \underset{\pm \infty}{\sim}5x$, $f(x) \underset{\pm\infty}{\sim}\dfrac{2x}{5x}=\dfrac{2}{5}$. La fonction $f$ présente une asymptote horizontale d'équation $y=\dfrac{2}{5}$ vers l'infini (positif et négatif).
+\item Dérivées :
+$$f'(x)=\frac{2(5x+4)-5(2x-3)}{(5x+4)^2}=\frac{23}{(5x+4)^2}>0$$
+la fonction $f$ est croissante sur son domaine de définition et ne présente pas de point stationnaire. 
+$$f''(x)=-46(5x+4)^{-3}(5)=\frac{-230}{(5x+4)^3}$$
+La fonction est convexe pour tout $x<-4/5$ et concave pour tout $x>-4/5$.
+
+\begin{center}
+\includegraphics[scale=1]{tabvar1.pdf}
+\end{center}
+
+\begin{center}
+\definecolor{zzttff}{rgb}{0.6,0.2,1.}
+\begin{tikzpicture}[line cap=round,line join=round,>=triangle 45,x=1.0cm,y=1.0cm,scale=1.3]
+\draw[->,color=black] (-5.170580364723323,0.) -- (3.677128581433766,0.);
+\foreach \x in {-5.,-4.,-3.,-2.,-1.,1.,2.,3.}
+\draw[shift={(\x,0)},color=black] (0pt,2pt) -- (0pt,-2pt) node[below] {\footnotesize $\x$};
+\draw[->,color=black] (0.,-2.9896816649419224) -- (0.,4.225777527355171);
+\foreach \y in {-2.,-1.,1.,2.,3.,4.}
+\draw[shift={(0,\y)},color=black] (2pt,0pt) -- (-2pt,0pt) node[left] {\footnotesize $\y$};
+\draw[color=black] (0pt,-10pt) node[right] {\footnotesize $0$};
+\clip(-5.170580364723323,-2.9896816649419224) rectangle (3.677128581433766,4.225777527355171);
+\draw [line width=1.2pt,domain=-5.170580364723323:3.677128581433766] plot(\x,{(--0.4-0.*\x)/1.});
+\draw [line width=1.2pt] (-0.8,-2.9896816649419224) -- (-0.8,4.225777527355171);
+\draw[line width=1.2pt,color=zzttff,smooth,samples=100,domain=-5.170580364723323:-0.82] plot(\x,{((2.0*(\x)-3.0)/(5.0*(\x)+4.0)});
+\draw[line width=1.2pt,color=zzttff,smooth,samples=100,domain=-0.78:3.6] plot(\x,{(2.0*(\x)-3.0)/(5.0*(\x)+4.0)});
+\begin{scriptsize}
+\draw[color=black] (-4.8542999948743,0.6561846076986807) node {$2/5$};
+\draw[color=black] (-1.2,4.118994833177412) node {$-4/5$};
+\draw[color=zzttff] (-5,0.22905383098764776) node {$f$};
+\end{scriptsize}
+\end{tikzpicture}
+%\end{document}
+\end{center}
+
+
+
+ 
+\end{itemize}
+
+\item $g(x)=\dfrac{x}{\ln{x}}$
+\begin{itemize}
+\item La fonction $\ln$ est définie sur $\mathbb R^*_+$. Etant au dénominateur, il faut que $\ln{x}\neq 0 \Leftrightarrow x \neq 1$. Le domaine de définition de $g(x)$ est $\mathcal D_g=\mathbb R^*_+ \setminus\{1\}$. La fonction ne peut être symétrique puisque pour tout $x \in \mathcal D_g$, $(-x) \notin \mathcal D_g$. La fonction $g$ est définie et continue sur $\mathcal D_g$. 
+\item Recherche d'asymptotes :
+$$\lim\limits_{x \to 1^{\pm}}g(x)=\pm\infty.$$
+La fonction présente une asymptote verticale d'équation $x=1$.\newline
+Recherche d'asymptote horizontale :
+$$\lim\limits_{x \to +\infty}g(x)=+\infty$$
+par le théorème des croissances comparées. Il n'y a donc pas d'asymptote horizontale.\newline
+Recherche d'une asymptote oblique : 
+$$\lim\limits_{x \to +\infty}\frac{g(x)}{x}=0^+$$
+$$\lim\limits_{x \to +\infty}(g(x)-0\cdot x)=+\infty$$
+Pas d'asymptote oblique.
+\item Dérivées :
+$$g'(x)=\frac{\ln{x}-1}{(\ln{x})^2}=\frac{1}{\ln{x}}-\frac{1}{(\ln{x})^2} $$
+$$g''(x)=\frac{-1}{x(\ln{x})^2}+\frac{2}{x(\ln{x})^3}=\frac{2-\ln{x}}{x(\ln{x})^3} $$
+La dérivée première s'annule en $x=e$ et $g''(e)>0$. Le point candidat $x=e$ est donc un minimum local. La dérivée seconde est négative pour $x \in ]0,1[$ et $x\in  ]e^2;+\infty[$ et positive pour $x \in ]1,e^2[$. 
+
+\begin{center}
+\includegraphics[scale=1]{tabvar2.pdf}
+\end{center}
+\begin{center}
+
+\begin{tikzpicture}[line cap=round,line join=round,>=triangle 45,x=1.0cm,y=1.0cm]
+\draw[->,color=black] (-0.8679888223940943,0.) -- (9.670905402009208,0.);
+\foreach \x in {,1.,2.,3.,4.,5.,6.,7.,8.,9.}
+\draw[shift={(\x,0)},color=black] (0pt,2pt) -- (0pt,-2pt) node[below] {\footnotesize $\x$};
+\draw[->,color=black] (0.,-2.716953356671132) -- (0.,5.877696588402573);
+\foreach \y in {-2.,-1.,1.,2.,3.,4.,5.}
+\draw[shift={(0,\y)},color=black] (2pt,0pt) -- (-2pt,0pt) node[left] {\footnotesize $\y$};
+\draw[color=black] (0pt,-10pt) node[right] {\footnotesize $0$};
+\clip(-0.8679888223940943,-2.716953356671132) rectangle (9.670905402009208,5.877696588402573);
+\draw[line width=1.2pt,smooth,samples=100,domain=0.1:0.9670905402009208] plot(\x,{(\x)/ln((\x))});
+\draw[line width=1.2pt,smooth,samples=100,domain=1.1:9] plot(\x,{(\x)/ln((\x))});
+\draw (1.,-2.716953356671132) -- (1.,5.877696588402573);
+\begin{scriptsize}
+\draw[color=black] (0.24041212189659783,-0.11857081513722123) node {$f$};
+\draw[color=black] (1.1852785006362043,5.750503037418396) node {$1$};
+\end{scriptsize}
+\end{tikzpicture}
+
+\end{center}
+
+
+
+\end{itemize}
+\end{enumerate}	
+
+\item{Extrema locaux et globaux}%\footnote{N. Hayek et JP. Leca, Mathématiques pour l'économie en 27 fiches. Ed. Dunod, 2011}
+		\begin{flushleft}
+			\noindent
+			%\newline
+		Étudier les extrema locaux et globaux des fonctions suivantes :\\
+		\begin{enumerate}
+		\begin{multicols}{2}
+			\item $f\left( x\right) =-2x^{3}+12x+3$.
+				\item $g\left( x\right) =-x\cdot \ln{x},\ x\in{\mathbb R_{+}^{\ast}}$.
+			%\item $h\left( x\right) =xe^{x}-3$.
+			\end{multicols}
+		\end{enumerate}	
+ 
+		\end{flushleft}
+	 
+		
+
+
+\textbf{Correction :}		
+		 
+			\begin{enumerate}
+				\item \textbf{$f\left( x\right) =-2x^{3}+12x+3$.}\\
+				Condition nécessaire de premier ordre : On cherche $x$ tel que $f^{'}\left( x\right)=0$.\\
+				$f^{'}\left( x\right)=-6x^{2}+12$ donc $f^{'}\left( x\right)=0\Rightarrow{x^{2}=2}$ d'où $x_{1}=\sqrt{2}$ et $x_{1}=-\sqrt{2}$.\\
+				Les conditions nécessaires du second ordre permettent de connaître la nature de l'extremum : \\
+				$f^{''}\left( x\right)=-12x$.\\
+				$f^{''}\left( \sqrt{2}\right)=-12\cdot \sqrt{2}<0$ donc $f$ admet un \textit{maximum local} en $x=\sqrt{2}$ ;\\
+				$f^{''}\left( -\sqrt{2}\right)=-12\cdot (-\sqrt{2})>0$ donc $f$ admet un \textit{minimum local} en $x=-\sqrt{2}$ ;\newline
+				
+				Les max et min sont-ils globaux ?\\
+				On remarque que $f''(x)$ n'est pas de signe constant et change de signe lorsque la variable $x$ passe par la valeur $x=0$. De plus, $\lim\limits_{x\longrightarrow{+\infty}}f\left( x\right) =-\infty$ et $\lim\limits_{x\longrightarrow{-\infty}}f\left( x\right) =+\infty$ donc ces minimum et maximum sont locaux.\newline 
+				
+				\item \textbf{$g\left( x\right) =-x\cdot\ln{x}, x\in{\mathbb R_{+}^{\ast}}$.}\\
+				Condition nécessaire de premier ordre : On cherche $x$ tel que $f^{'}\left( x\right)=0$.\\
+				$f^{'}\left( x\right)=(-1)\ln{x}+(-x)\cdot\dfrac{1}{x}=-\ln{x}-1$ donc $f^{'}\left( x\right)=0$ si $\ln{x}=-1 \Leftrightarrow e^{\ln{x}}=e^{-1}\Leftrightarrow x=\dfrac{1}{e}$. Donc $x=\dfrac{1}{e}=e^{-1}$ est un candidat à l'extremum.\\
+				Les conditions nécessaires du second ordre permettent de connaître la nature de l'extremum : \\
+				$f^{''}\left( x\right)=\dfrac{-1}{x}<0$, $\forall{x}\in{\mathbb R_{+}^{\ast}}.$ Donc la fonction est strictement concave sur son domaine de définition. Ainsi, l'extremum est un maximum global.\\
+				De plus : $\lim\limits_{x\longrightarrow{+\infty}}f\left( x\right) =-\infty$ et $\lim\limits_{x\longrightarrow{0^{+}}}f\left( x\right) =0^-$. Ce qui confirme que le maximum est bien global.\newline 
+				
+%				\item BONUS : \textbf{$h\left( x\right) =xe^{x}-3$.}\\
+%				Condition nécessaire de premier ordre : On cherche $x$ tel que $f^{'}\left( x\right)=0$.\\			
+%				$f^{'}\left( x\right)=e^{x}\left( x+1\right) $ donc $e^{x}\left( x+1\right) =0\Rightarrow{x=-1}$.\\
+%				Les conditions nécessaires du second ordre permettent de Connaître la nature de l'extremum : \\
+%				$f^{''}\left( x\right)=e^{x}\left( x+2\right)$ d'où $f^{''}\left( -1\right)=e^{-1}\left( -1+2\right)>0.$ C'est un minimum. Local ou global ?\\
+%				
+%				Parce que , $f^{''}\left( x\right)$ n'est pas \underline{strictement} positive sur l'ensemble du domaine de définition, la dérive seconde change de signe lorsque $x$ passe par le point $(-2)$, il s'agit d'un minimum local.\newline 
+				
+			\end{enumerate}	
+%		\end{flushleft}
+%		
+		\item{Extrema}
+		\begin{flushleft}
+			Soit $f\left( x\right) =x^{3}+\lambda x$. 
+				Discuter de la présence d'extrema selon les valeurs du paramètre $\lambda$.\newline
+				
+\textbf{Correction :}\\
+
+			$f^{'}\left( x\right) =3x^{2}+\lambda$.\newline
+			
+			Si $\lambda=0$ alors $f^{'}\left( x\right) =3x^{2}$ donc $f^{'}\left( x\right) = 0 \Rightarrow 3x^{2}=0$. Le seul point critique est $x=0$.\\
+			
+			Mais ce n'est ni un maximum, ni un minimum car  $f^{''}\left( 0\right) =0$. En effet, $f^{''}\left( x\right) =6x$.\newline
+			
+			Si $\lambda>0$ alors $f^{'}\left( x\right) =3x^{2}+\lambda$ donc $f^{'}\left( x\right) >0$. La fonction est strictement croissante sur $R$. Il n'existe pas de point critique.\newline
+			
+			Si $\lambda<0$ alors $f^{'}\left( x\right) =3x^{2}+\lambda$ avec $\lambda<0$ donc $f^{'}\left( x\right) =3x^{2}-\lvert \lambda\rvert$. Alors $f^{'}\left( x\right) = 0 \Rightarrow x^{1}=\sqrt{\dfrac{\lvert \lambda\rvert}{3}}$ et $x^{2}=-\sqrt{\dfrac{\lvert \lambda\rvert}{3}}$.\\
+			Étant donné que $f^{'}\left( x\right) >0 $ quand $x\in{\left] -\infty, x^{2}\right[  \cup \left]  x^{1},+\infty\right[ }$ alors la fonction est croissante sur ces deux intervalles.\\
+			Étant donné que $f^{'}\left( x\right) <0 $ quand $x\in{\left]  x^{2},x^{1}\right[ }$ alors la fonction est décroissante sur cet intervalle.\\
+			On peut en conclure que $x^{1}$ est un minimum local et $x^{2}$ est un maximum local.\newline
+			
+		\end{flushleft}
+
+%\item 
+%		\begin{flushleft}
+%			\noindent
+%			\newline
+%			Soit la fonction $f\left( x\right) $ définie par : $f\left( x\right) =\left( 2x+3\right) e^{-x}$
+%
+%\begin{enumerate}
+%	\item Déterminer les points candidats à un extremum.
+%	\item Déterminer leur nature.
+%	\item Déterminer les intervalles où $f\left( x\right) $ est convexe, concave.
+%	\item Tracer son graphe.
+%	\item Mêmes questions avec les fonctions $h\left( x\right) =x^{3}-6x^{2}+9x-3$ et $g\left( x\right) =\dfrac{x+4}{\sqrt{x-1}}$\newline
+%\end{enumerate}
+%
+%  
+%		\end{flushleft}	
+%
+%
+%\textbf{Correction :}\\
+% \textbf{Soit la fonction $f\left( x\right) $ définie par : $f\left( x\right) =\left( 2x+3\right) e^{-x}$}\\
+% 
+% 
+%			\begin{enumerate}
+%				\item \textbf{Déterminer les points candidats à un extremum.}\\
+%				Dérivée du type $\left( u.v\right) ^{'}=u^{'}v+uv^{'}.$
+%				$$f^{'}\left( x\right) =2e^{-x}-\left( 2x+3\right)e^{-x}=-e^{-x}\left( 2x+1\right) .$$
+%				Points candidats : $x$ tel que $f^{'}\left( x\right) =0$.\\
+%				Puisque $-e^{-x}\neq 0$ pour tout $x$, on annule le deuxième facteur : $(2x+1)=0 \Leftrightarrow x=-1/2$ est le seul point candidat à un extremum.\\ 
+%				
+%				\item  \textbf{Déterminer leur nature.}\\
+%				Nature des points candidats : signe de la dérivée seconde au point considéré.\\
+%				$$f''(x)= e^{-x}(2x+1)-2\cdot e^{-x}=e^{-x}(2x-1).$$
+%				On remarque que $f''(x)=0$ lorsque $x=1/2$, $f''(x)>0$ si $x>1/2$ et $f''(x)<0$ pour $x<1/2$. Donc, au point candidat $x=-1/2$,\ $f''(-1/2)<0$, il s'agit d'un maximum local. 				
+%			
+%				
+%			 
+%				
+%				\item \textbf{Déterminer les intervalles où $f\left( x\right) $ est convexe, concave.} Puisque $f''(x)>0$ si $x>1/2$, la fonction est convexe sur $]1/2,+\infty[$ et $f''(x)<0$ pour $x<1/2$, la fonction est concave sur $]-\infty,1/2[$.
+%				
+%				
+%				
+%				\item \textbf{Tracer son graphe.} Avec $\lim\limits_{x \to + \infty}=0^+$ et $\lim\limits_{x \to - \infty}=-\infty$.
+%				\begin{center}
+%				\includegraphics[scale=0.8]{D7_ex5_a.pdf}
+%				\end{center}
+%\end{enumerate}
+%				Soit la fonction $h\left( x\right) =x^{3}-6x^{2}+9x-3$ 
+%			
+%\begin{enumerate}
+%\item Points candidats à un extremum :
+%\begin{align*}
+%h'(x)&=3x^2-12x+9=0 \\
+%    &\Leftrightarrow 3(x^2-4x+3)=0\\
+%    &\Leftrightarrow 3(x-1)(x-3)=0\\
+%    &\Leftrightarrow x=1\qquad \textrm{ ou }\qquad x=3
+%\end{align*}
+%
+%
+%\item Nature des points candidats :
+%\begin{align*}
+%h''(x)&=6x-12\\
+%        &=0\qquad \textrm{en $x=2$}\\
+%        &>0\qquad \textrm{pour $x>2$}\\
+%        &<0\qquad \textrm{pour $x<2$}.
+%\end{align*}
+%Donc en $x=1$ la fonction $h$ présente un maximum local et en $x=3$ un minimum local. 
+%
+%\item Intervalle(s) de concavité/convexité : la fonction est concave sur $]-\infty,2[$ et convexe sur $]2,+\infty[$.
+%\item Représentation graphique :
+%\begin{center}
+%\includegraphics[scale=0.8]{D7_ex5_b.pdf}
+%\end{center}
+%
+%\end{enumerate}
+%
+%Soit la fonction et $g\left( x\right) =\dfrac{x+4}{\sqrt{x-1}}$
+%\begin{enumerate}
+%\item Points candidats à un extremum :
+%\begin{align*}
+%g'(x)&=\dfrac{\sqrt{x-1}-(x+4)\dfrac{1}{2\sqrt{x-1}}}{x-1}\\
+%    &=\dfrac{1}{\sqrt{x-1}}-\dfrac{x+4}{2(x-1)^{3/2}}\\
+%    &=\dfrac{(2x-2)-(x+4)}{2(x-1)^{3/2}}\\
+%    &=\dfrac{x-6}{2(x-1)^{3/2}}
+%\end{align*}
+%qui s'annule en $x=6$
+%
+%\item Nature des points candidats :
+%\begin{align*}
+%g''(x)&=\dfrac{2(x-1)^{3/2}-(2)(3/2)(x-1)^{1/2}(1)(x-6)}{4(x-1)^3}\\
+%        &=\dfrac{2(x-1)^{2/2}-3(x-6)}{4(x-1)^{5/2}}\\
+%        &=\dfrac{16-x}{4(x-1)^{5/2}}.
+%\end{align*}
+%En $x=6$, la numérateur est positif et le dénominateur est positif. La fonction $g$ présente un minimum local au point $x=6$.
+%
+%
+%\item Intervalle(s) de concavité/convexité : La dérivée seconde $g''$ s'annule en $x=16$. Elle est positive pour tout $x \in ]1,16[$ où la fonction est convexe et négative pour tout $x \in ]16,+\infty[$ où la fonction est concave. 
+%\item Représentation graphique :
+%\begin{center}
+%\includegraphics[scale=0.8]{D7_ex5_c.pdf}
+%\end{center}
+%\end{enumerate}
+
+%\item
+%	\begin{flushleft}
+%		\noindent
+%		\newline
+%		Étudier les fonctions suivantes :
+%		\begin{enumerate}
+%			\item $f(x)=\dfrac{2x-3}{5x+4}$
+%			\item $g(x)=\dfrac{x}{\ln{x}}$
+%			\item $h(x)=\dfrac{(x-2)^3}{(x-3)^2}$
+%			
+%		\end{enumerate}
+%	
+%\end{flushleft}	
+
+
+\end{enumerate}		
+
+
+\end{document}
