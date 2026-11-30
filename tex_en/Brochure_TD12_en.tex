@@ -1,0 +1,121 @@
+\documentclass[english]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage[english]{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=2cm,lmargin=2cm,rmargin=2cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+%\usepackage{enumitem}
+\usepackage{comment}
+\usepackage{enumerate}
+%\usepackage[shortlabels]{enumitem}
+
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsenglish{\renewcommand{\chaptername}{Session}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+%\usepackage{enumitem}
+%package to customize the look of enumerate environments
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%essential package for maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Paris 1 University  } 
+\fancyhead[C]{Mathematics L2 S4 } 
+\fancyhead[R]{ 2024-2025}
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{Session}
+ 
+\begin{center}
+	\huge{L2 - Paris School of Economics}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	
+	\huge{\textbf{Linear Algebra and Optimization (2)}\\
+	Jean-François Caulier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+	 
+\setcounter{section}{11}
+
+\section{Tutorial 12: Unconstrained and constrained optimization - Economic applications}
+\begin{enumerate}
+
+
+%\item Consider the function $f(x,y)=3xy^2+2x$ where $x(t)=-3t^2$ and $y(t)=4t^3+t$. \begin{enumerate}
+% \item Use the chain rule to obtain the general expression for the rate of change of $f(x(t),y(t))$ as $t$ varies.
+% \item Proceed directly by substitution and use the differentiation rule to obtain an expression for the rate of change of $f(x(t),y(t))$ as $t$ varies. Compare with your previous result. 	
+% \end{enumerate}
+%
+%\item At a given point in time, the marginal product of labour is 2.5 units and that of capital is 3. Given that the capital stock increases by 2 units per unit of time and that the rate of change of the labour factor is +0.5, can we deduce the rate of change of output?
+%
+%\item A firm produces two goods sold on markets assumed to be perfectly competitive at respective prices $p_1$ and $p_2$. The total revenue of this producer is $$R=p_1q_1+p_2q_2$$ where $q_1$ and $q_2$ are the quantities produced and sold of good $1$ and good $2$, respectively. 
+%The firm's total cost function is as follows: $$C=2q_1^2+q_1q_2+2q_2^2.$$
+%Write this firm's profit function. What quantities $q_1$ and $q_2$ should it produce to maximize this profit?
+%
+%\item The inverse demand function on any market is written as $P(Q)$, where the unit selling price $P$ depends on the total quantity $Q$ sold. If a seller holds a monopoly position on this market, their total revenue will be $P(Q)\times Q$. Show how their \textit{marginal} revenue depends on the price elasticity of demand $\epsilon=\frac{dQ/Q}{dP/P}.$
+
+\item 
+
+For the following two questions, first-order conditions (FOC) only: 
+ 
+A firm produces plastic from two ingredients in quantities $x$ and $y$. Its production function gives the quantity of plastic produced $q=xy$. Ingredient $x$ costs $2$ per unit, $y$ costs 5. The firm has a budget of 10. The firm wants to maximize its plastic production while respecting its budget constraint. What quantities of $x$ and $y$ will it choose at the optimum?
+\item A firm (the same one) produces plastic from two ingredients $x$ and $y$ at respective prices of $2$ and $5$. It wants to minimize its production cost while reaching a production level of 2.5 units of plastic. Given that its production function is $q=xy$, what quantities of $x$ and $y$ will it choose at the optimum? How much will it spend?
+
+\item Consider two goods whose inverse demands as a function of the respective quantities $x_1$ and $x_2$ are linked to the variable unit selling prices $p_1$ and $p_2$ by
+\begin{align*}
+	p_1&=12-x_1 \\
+	p_2&=4-x_2.
+	\end{align*}
+Determine the quantities and prices that maximize the monopoly's profit, given that its total cost function is:
+$$ C(x_1,x_2)=x_1^2+x_1x_2+x_2^2.$$
+
+\end{enumerate}
+
+\end{document}
