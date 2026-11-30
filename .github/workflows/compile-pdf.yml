@@ -88,6 +88,7 @@ jobs:
         run: |
           git config user.email "vibe@mistral.ai"
           git config user.name "Mistral Vibe"
+          git checkout -- tex tex_en
           git add Maths-L2_2026-2027_PDF.zip Maths-L2_2026-2027_EN_PDF.zip 2>/dev/null || true
           git commit -m "Build PDF zips 2026-2027 FR+EN [skip ci]" || echo "nothing to commit"
           git pull --rebase origin main
