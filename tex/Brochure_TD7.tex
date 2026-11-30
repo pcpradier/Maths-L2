@@ -1,0 +1,159 @@
+\documentclass[french]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+%\usepackage[a4paper]{geometry}
+\usepackage{babel}
+\usepackage[a4paper,tmargin=2.5cm,bmargin=2cm,lmargin=2cm,rmargin=2cm]{geometry}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{boxedminipage}
+%\usepackage{pifont}
+%\usepackage{bm}
+\usepackage[dotinlabels]{titletoc}
+\usepackage{titlesec}
+\usepackage{paralist}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{sectsty}
+\usepackage{graphicx}
+\usepackage{tikz} 
+\usepackage{colortbl}
+%\usepackage[frenchb]{babel}
+\usepackage{multicol}
+\usepackage{enumerate}
+\usepackage{xcolor}
+\usepackage{pspicture}
+\usepackage{color}
+%\usepackage{enumitem}
+\usepackage{comment}
+\usepackage{enumerate}
+%\usepackage[shortlabels]{enumitem}
+
+
+\usetikzlibrary{arrows}
+
+%\addto\captionsfrench{\renewcommand{\chaptername}{Séance}} 
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\arabic{section}}
+%\renewcommand{\thesubsection}{\arabic{section} - \arabic{subsection}}
+%\usepackage{enumitem}
+%package pour customiser l'aspect des environnement enumerate
+\usepackage{slashbox}
+
+ \usepackage{pdfpages}
+
+\usepackage{amsmath}
+%package essentiel  charger pour les maths
+\pagestyle{fancy}
+\fancyhead[L,C,R]{}
+\fancyhead[L]{Université-Paris 1  } 
+\fancyhead[C]{Mathématiques L2 S4 } 
+\fancyhead[R]{ 2024-2025}
+\setlength{\headheight}{14pt}
+
+%\rfoot{Page \thepage}
+
+
+
+
+\setlength\parindent{0pt}
+
+\begin{document}
+
+ \def\chaptername{Session}
+ 
+\begin{center}
+	\huge{L2 - École d'Économie de la Sorbonne}
+\end{center}	
+
+\begin{center}
+ \fcolorbox{gray}{gray!0}{
+	\begin{minipage}{14cm}
+\begin{center}
+	
+	\huge{\textbf{Algèbre linéaire et optimisation (2)}\\
+	Jean-François Caulier \\
+	Benoît Rapoport }
+\end{center}	
+	 \end{minipage}
+	 }
+	 \end{center}
+	 
+\setcounter{section}{6}
+
+\section{TD 7 : Signe d'une matrice - signe d'une forme quadratique}
+
+
+\boxed{\begin{minipage}[t]{1.\textwidth}
+	\textbf{Définition :} On appelle le \textbf{mineur diagonal principal} d'ordre $k$ d'une matrice carrée $A$ le déterminant, noté $|A_k|$, de la sous-matrice d'ordre $k$ obtenue en éliminant des $n-k$ dernières colonnes et lignes de $A$. Par exemple, si $A=\begin{pmatrix}
+	a_{11} & a_{12} & a_{13} \\
+	a_{21} & a_{22} & a_{23} \\
+	a_{31} & a_{32} & a_{33}
+\end{pmatrix}$, alors $|A_1|=a_{11}$, $|A_2|=\begin{vmatrix}
+	a_{11} & a_{12} \\
+	a_{21} & a_{22}
+\end{vmatrix}$ et $|A_3|=|A|$.
+\newline
+\textbf{Théorème :} \begin{itemize}
+	\item Une matrice symétrique $A$ est définie positive si et seulement si tous ses mineurs diagonaux principaux sont strictement positifs.
+	\item Une matrice symétrique $A$ est définie négative si et seulement si tous ses mineurs diagonaux principaux alternent de signe en commençant par $|A_1|<0$.\footnote{Ce qui signifie que les mineurs diagonaux principaux d'ordre impair doivent être strictement négatifs et ceux d'ordre pair strictement positifs.}
+\end{itemize}
+\end{minipage}}
+
+\begin{enumerate}
+\item %Karman p.145
+Déterminez si les matrices suivantes sont définies positives, définies négatives ou autre :
+\begin{multicols}{4}
+	\begin{enumerate}
+	\item $\begin{pmatrix}
+		9 & 2 \\
+		2 & 7
+	\end{pmatrix}$ %positive
+	\item $\begin{pmatrix}
+		-7 & \phantom{-}0.5 \\
+		0.5 & -6
+	\end{pmatrix}$ %négative
+	\item $\begin{pmatrix}
+		14 & 5 & -1 \\
+		5 & 14 & -1 \\
+		-1 & -1 & 2
+	\end{pmatrix}$ %positive
+	\item $\begin{pmatrix}
+		\phantom{-}1 & \phantom{-}0 & \phantom{-}2 \\ -2 & \phantom{-}4 & \phantom{-}1 \\ \phantom{-}1 & \phantom{-}3 & -1
+	\end{pmatrix}$ %rien Guillo p.257
+\end{enumerate}
+\end{multicols}
+
+\item Une forme quadratique $Q(X)$ est définie positive (négative) si et seulement si sa matrice symétrique associée est définie positive (négative). Déterminez pour chaque forme quadratique parmi les suivantes si elle est définie positive, négative ou autre :
+\begin{multicols}{2}
+	\begin{enumerate}
+	\item $Q(X)=x_1^2+8x_2^2$
+	\item $Q(X)=-(x_1-x_2)^2$
+	\item $Q(X)=5x_1^2+2x_1x_3+2x_2^2+2x_2x_3+4x_3^2$
+	\item $Q(X)=-3x_1^2+2x_1x_2-x_2^2+4x_2x_3-8x_3^2$
+	\end{enumerate}
+\end{multicols}
+
+\item (Exercice avancé) Suivez les étapes suivantes : %Guillo p.273
+\begin{enumerate}[1)]
+\item Déterminez la matrice symétrique $M$ associée à $Q(x,y)=-x^2+xy-y^2$ ;
+\item Construisez la matrice $M-\lambda I$ où $\lambda I=\begin{pmatrix}
+	\lambda & 0 \\
+	0 & \lambda
+\end{pmatrix}$ ;
+\item Développez l'expression du déterminant $|M-\lambda I|$ et trouvez les deux valeurs $\lambda_1$ et $\lambda_2$ qui annulent ce déterminant ;
+\item Construisez la matrice $D=\begin{pmatrix}
+	\lambda_1 & 0 \\
+	0 & \lambda_2
+\end{pmatrix}$ et montrez que $M$ et $D$ sont semblables (elles ont la même trace\footnote{La trace est la somme des éléments diagonaux.} et le même déterminant) ;
+\item Constuisez la forme quadratique $R(x,y)$ associée à la matrice $D$. 
+\item La forme quadratique $R(x,y)$ est toujours de même signe que $Q(x,y)$. Qu'en concluez-vous sur le signe de $Q(x,y)$ ?
+\end{enumerate} 
+\end{enumerate}
+
+
+
+\end{document}
