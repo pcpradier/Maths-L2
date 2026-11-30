@@ -30,9 +30,11 @@ jobs:
 
       - name: Neutralize unavailable bits (missing images, unused slashbox)
         run: |
-          sed -i 's/\\usepackage{graphicx}/\\usepackage[draft]{graphicx}/' tex/*.tex
-          sed -i 's/^\\usepackage{slashbox}/%\\usepackage{slashbox} (non dispo, non utilise)/' tex/*.tex
-          grep -c 'usepackage{slashbox}' tex/*.tex || true
+          for f in tex/*.tex; do
+            sed -i 's/\\usepackage{graphicx}/\\usepackage[draft]{graphicx}/' "$f"
+            sed -i 's/^\\usepackage{slashbox}/%\\usepackage{slashbox} (non dispo, non utilise)/' "$f"
+          done
+          grep -L 'usepackage[draft]{graphicx}' tex/*.tex || echo "draft OK partout"
 
       - name: Compile every .tex
         run: |
