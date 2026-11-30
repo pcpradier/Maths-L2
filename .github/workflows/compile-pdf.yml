@@ -19,7 +19,7 @@ jobs:
     steps:
       - name: Checkout (main a jour, avec token)
         run: |
-          git clone --depth 1 "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
+          git clone --depth 1 "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" repo
           cd repo
           git config user.email "vibe@mistral.ai"
           git config user.name "Mistral Vibe"
