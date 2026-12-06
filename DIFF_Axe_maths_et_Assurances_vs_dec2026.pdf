@@ -1,0 +1,1744 @@
+%PDF-1.4
+% ASCII-only PDF
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R 42 0 R] /Count 20 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 6298 >>
+stream
+BT /F2 16.00 Tf 1 0 0 1 68.00 757.89 Tm (Rapport de comparaison - Axe maths & assurances) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 738.59 Tm (Fichier A \(r\351f\351rence\) : Axe_maths_et_Assurances.pdf - 59 pages Fichier B \(version de d\351cembre) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 727.09 Tm (2026\) : Axe_math_assurance-vie_dec2026.pdf - 64 pages Date du rapport : 6 d\351cembre 2026) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 712.59 Tm (Les deux documents contiennent le m\352me corpus en trois textes :) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 698.09 Tm (1. Caroline Ehrhardt, << Assurances sur la vie et math\351matiques en France \(1780-1840\) >> ; 2.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 686.59 Tm (Laurent Mazliak, << Les combats d'Henri Galbrun \(1879-1940\) >> ; 3. Un chapitre sur << Le) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 675.09 Tm (d\351veloppement des math\351matiques actuarielles en France au milieu du XXe si\350cle >> \(ISFA, th\351orie du) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 663.59 Tm (risque collectif, \351conomie math\351matique\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 649.09 Tm (La version de d\351cembre 2026 est une r\351vision approfondie : corrections de fond, ajouts) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 637.59 Tm (documentaires et restructuration des notes, et non une simple mise en page.) Tj ET
+68.00 628.39 m 527.28 628.39 l 0.6 w S
+BT /F2 12.50 Tf 1 0 0 1 68.00 601.89 Tm (1. Vue d'ensemble des changements) Tj ET
+BT /F2 8.00 Tf 1 0 0 1 70.00 586.39 Tm (Dimension) Tj ET
+BT /F2 8.00 Tf 1 0 0 1 143.87 576.89 Tm (Fichier A \(v1\)) Tj ET
+BT /F2 8.00 Tf 1 0 0 1 336.58 567.39 Tm (Fichier B \(d\351c. 2026\)) Tj ET
+0.85 g 68.00 564.89 459.28 11.50 re f 0 g
+BT /F1 8.00 Tf 1 0 0 1 70.00 553.89 Tm (Pages) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 143.87 544.39 Tm (59) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 336.58 534.89 Tm (64) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 70.00 521.39 Tm (Apparat critique) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 143.87 511.89 Tm (Notes de bas de page num\351rot\351es par texte) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 336.58 502.39 Tm (Renum\351rot\351es ; le texte 2 passe \340 des notes de) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 336.58 492.89 Tm (fin de chapitre) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 70.00 479.39 Tm (Affiliation des) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 70.00 469.89 Tm (auteurs) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 143.87 460.39 Tm (Ehrhardt : IDHE.S, Universit\351 Paris 8 + email ;) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 143.87 450.89 Tm (Mazliak : email seul) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 336.58 441.39 Tm (Ehrhardt : sans affiliation sur la premi\350re) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 336.58 431.89 Tm (page ; Mazliak : << Sorbonne Universit\351, LPSM >>) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 336.58 422.39 Tm (ajout\351) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 70.00 408.89 Tm (Bibliographie) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 143.87 399.39 Tm (Partiellement consolid\351e) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 336.58 389.89 Tm (Consolid\351e et augment\351e \(~ 25 entr\351es nouvelles) Tj ET
+BT /F1 8.00 Tf 1 0 0 1 336.58 380.39 Tm (ou compl\351t\351es\)) Tj ET
+68.00 366.89 m 527.28 366.89 l 0.6 w S
+BT /F2 12.50 Tf 1 0 0 1 68.00 340.39 Tm (2. Ajouts dans la version de d\351cembre 2026 \(absents du fichier A\)) Tj ET
+BT /F2 11.00 Tf 1 0 0 1 68.00 321.89 Tm (Texte 1 \(Ehrhardt, 1780-1840\)) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 306.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 306.59 Tm (Nouvelle note \(FN6\) citant Luc MARCO, << La gestion du risque dans deux compagnies fran\347aises) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 295.09 Tm (d'assurance avant 1840 >>, Management & Avenir, 2012/7, n\260 57 \(analyse compar\351e incendie/vie\) ;) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 283.59 Tm (entr\351e correspondante ajout\351e en bibliographie.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 272.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 272.09 Tm (Nouveau d\351veloppement sur l'historiographie des tables de mortalit\351 : << Il faut signaler ici que) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 260.59 Tm (l'int\351r\352t pour l'histoire des tables de mortalit\351s s'est manifest\351 pr\351cocement chez les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 249.09 Tm (sp\351cialistes des assurances >>, avec l'article de Joseph HEMARD, << Histoire des tables de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 237.59 Tm (mortalit\351 >> \(1920\) et la r\351f\351rence JONCKHEERE d\351plac\351e ; entr\351e HEMARD ajout\351e en bibliographie.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 226.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 226.09 Tm (Mention de William Morgan \(1750-1833\) int\351gr\351e au corps du texte pour le calcul des rentes) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 214.59 Tm (viag\350res \(auparavant en note\), avec la r\351f\351rence de Richard PRICE, Observations on Reversionary) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 203.09 Tm (Payments \(2e \351d., 1783\) en note.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 191.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 191.59 Tm (Nouvelles donn\351es quantitatives en conclusion : << Ce public \351tait toutefois limit\351 dans la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 180.09 Tm (premi\350re moiti\351 du si\350cle. De fait, 40 258 contrats ont \351t\351 pass\351s entre 1819 et 1849 pour 354) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 168.59 Tm (millions de francs >>, avec comparaison : << pour la seule ann\351e 1882, le total des capitaux) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 157.09 Tm (assur\351s \351tait d'environ 600 millions de francs >> \(d'apr\350s Martial BOSREDON, th\350se 1900\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 145.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 145.59 Tm (Nouvelle remarque : << La p\351n\351tration de l'assurance vie en France, en tant que march\351, est de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 134.09 Tm (fait peu d\351velopp\351e >>, appuy\351e sur Pierre-Cyril HAUTCOEUR \(dir.\), Le march\351 financier fran\347ais au) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 122.59 Tm (XIXe si\350cle \(2007\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 111.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 111.09 Tm (Bibliographie enrichie : BOSREDON \(1900\), HAUTCOEUR \(2007\), HEMARD \(1920\), MARCO \(2012\),) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 99.59 Tm (Proceedings of the Fourth International Congress of Actuaries \(New York, 1903\), Troisi\350me) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 88.09 Tm (congr\350s international d'actuaires \(Paris, 1901\).) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 9065 >>
+stream
+BT /F2 11.00 Tf 1 0 0 1 68.00 762.89 Tm (Texte 2 \(Mazliak, Galbrun\)) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 747.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 747.59 Tm (Affiliation ajout\351e : << Sorbonne Universit\351, LPSM >>.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 736.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 736.09 Tm (Nouveau panorama du march\351 fran\347ais de l'assurance apr\350s 1870 : croissance des capitaux assur\351s) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 724.59 Tm (\(Hautcoeur et Verley, 1998\), effets de la longue d\351pression \(1873-1897\) sur les placements des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 713.09 Tm (soci\351t\351s, comparaison internationale franco-anglo-germano-am\351ricaine, faibles rendements des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 701.59 Tm (placements fix\351s par l'\311tat.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 690.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 690.09 Tm (Nouveau d\351veloppement sur les faillites et liquidations de compagnies : le Moniteur des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 678.59 Tm (Assurances \(1894\) rel\350ve 8 faillites, 9 liquidations judiciaires et 14 liquidations durables) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 667.09 Tm (entre 1882 et 1894 ; << certains auteurs \351voquent le chiffre de 160 soci\351t\351s disparues entre 1882) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 655.59 Tm (et 1908 >> ; ~80 % des soci\351t\351s d'assurance incendie cr\351\351es entre 1819 et 1880 auraient disparu ;) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 644.09 Tm (origines des faillites \(manque de professionnalisme, d\351rives des agents\) ; renvois \340 \(Marco,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 632.59 Tm (1997\) et \(Hautcoeur, 2008\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 621.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 621.09 Tm (Contexte enrichi sur la loi du 17 mars 1905 : elle s'inscrit dans une s\351rie \(12 mai, 9 juin) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 609.59 Tm (1905, 22 et 25 juin 1906\) ; renvois \340 \(Knetsch, 2012\) et \(Crochepeyre et al., 2020\) ; place de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 598.09 Tm (Georges Paulet, premier directeur du service du Contr\364le \(1899-1911\), avec \(Paulet, 1909\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 586.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 586.59 Tm (Nouvelle note \(FN1\) sur l'historiographie du contr\364le : journ\351e d'\351tudes du 24 novembre 2025 \340) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 575.09 Tm (l'ACPR \(<< L'histoire du contr\364le des assurances >>\), actes \340 para\356tre dans la Revue fran\347aise) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 563.59 Tm (d'histoire \351conomique, n\260 26, 2026/2027.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 552.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 552.09 Tm (Nouveau d\351veloppement sur l'affaire << L'\311quitable >> : r\351gulation drastique par l'\311tat de New) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 540.59 Tm (York, enqu\352te Armstrong \(1905\) men\351e par William W. Armstrong et Charles Evans Hughes, fraudes) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 529.09 Tm (r\351v\351l\351es, r\351forme adopt\351e par 19 autres \311tats, dumping de << L'\311quitable >> sur le march\351) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 517.59 Tm (fran\347ais, position paradoxale de L'Argus.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 506.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 506.09 Tm (Nouveau d\351veloppement sur l'assurance populaire : La Populaire et la Compagnie fran\347aise) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 494.59 Tm (d'assurance populaire \(1910\), cotisations hebdomadaires, dispense d'examen m\351dical, tables de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 483.09 Tm (mortalit\351/morbidit\351 ouvri\350res, influence dano-n\351erlandaise et am\351ricaine, discussions aux) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 471.59 Tm (congr\350s de Berlin \(1906\) puis Rome \(1934, communication de J. Petit\) ; comparaison chiffr\351e) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 460.09 Tm (France/\311tats-Unis \(capitaux assur\351s 110 000 millions en 1920 -> 3 200 millions en 1932 ; 50 % de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 448.59 Tm (la population am\351ricaine assur\351e, 14 milliards de dollars en 1926\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 437.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 437.09 Tm (Nouvelles r\351f\351rences sur les congr\350s internationaux et le contr\364le : New York \(1903\) examine les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 425.59 Tm (cas de la France, de l'Allemagne et de la Suisse ; Vienne \(1909\), session sur la surveillance) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 414.09 Tm (technique et le placement de l'actif.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 402.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 402.59 Tm (Bibliographie tr\350s enrichie : Armatte \(2006 et 2024\), Bellom \(1906\), Borscheid/Frax/Plessis) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 391.09 Tm (\(1998\), Bustamante/Cl\351ry/Mazliak \(2015\), Cherfouh-Ba\357ch \(2016\), CRAG \(1907\), Crochepeyre et al.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 379.59 Tm (\(2020\), Crinetz \(2000\), Hautcoeur \(2008\), Hautcoeur & Verley \(1998\), Hertz \(1997\), Kinecke \(1934\),) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 368.09 Tm (Knetsch \(2012\), Laurent \(1905\), Le Van-Lemesle \(2004\), Lengwiler \(2015\), Marco \(1997\), Musterle) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 356.59 Tm (\(2016\), Paulet \(1909\), Petit \(1934\), White \(1997\).) Tj ET
+BT /F2 11.00 Tf 1 0 0 1 68.00 340.39 Tm (Texte 3 \(math\351matiques actuarielles au XXe si\350cle\)) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 325.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 325.09 Tm (Nouvelle section titr\351e : << 2 Le r\364le de l'ISFA dans les math\351matiques actuarielles en France >>,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 313.59 Tm (avec sous-partie << La fondation de l'ISFA \340 Lyon >> \(l'ancien texte avait le m\352me fond mais sans) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 302.09 Tm (ce d\351coupage\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 290.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 290.59 Tm (Nouvelles pr\351cisions institutionnelles : l'Institut des Actuaires Fran\347ais << cr\351\351 en 1890 >> est) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 279.09 Tm (la seule organisation habilit\351e \340 d\351cerner le titre d'actuaire ; le cours de calcul actuariel) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 267.59 Tm (d'Alfred Barriol n'\351tait pas sous la responsabilit\351 de l'Institut.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 256.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 256.09 Tm (Portrait nouveau de Maurice Bellom \(1865-1913\), polytechnicien \(X1884\), ing\351nieur des mines,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 244.59 Tm (membre de l'IAF, partisan de la cr\351ation de l'ISFA.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 233.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 233.09 Tm (Nouveau d\351veloppement sur les critiques corporatistes contre l'ISFA : critiques <<) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 221.59 Tm (quasi-corporatistes >> de membres de l'IAF ; place << centrale, voire h\351g\351monique >> de l'IAF dans) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 210.09 Tm (la profession en 1930 \(Armatte, 2016\) ; opposition d'Henri Auterbe \(1880-1969\), secr\351taire) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 198.59 Tm (g\351n\351ral de l'IAF, et pol\351mique dans L'Argus \(juin 1930, Auterbe contre Anatole Weber\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 187.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 187.09 Tm (Pr\351cisions sur l'enseignement : \340 l'\311cole Nationale d'Assurances, Jules Dubourdieu et Maxime) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 175.59 Tm (Malinski \(1907-1993\) comme professeurs ; Dubourdieu aussi professeur \340 l'ENAss.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 164.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 164.09 Tm (Nouvelles mises en contexte : la collection des Monographies fond\351e par Borel en 1937 << pour) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 152.59 Tm (accueillir les travaux les plus novateurs consacr\351s aux math\351matiques du hasard \(comme ceux de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 141.09 Tm (Paul L\351vy\) >> ; place des questions sociales c\364t\351 OIT et non c\364t\351 congr\350s d'actuaires ; direction) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 129.59 Tm (communiste de la s\351curit\351 sociale apr\350s 1945 et m\351fiance envers les travaux acad\351miques.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 118.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 118.09 Tm (Ajouts sur le colloque de Paris de 1952 : programme CNRS 1946-1949 puis 1950-1953 ;) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 106.59 Tm (confrontation << \351cole \351conomique am\351ricaine >> / << \351cole fran\347aise >>.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 95.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 95.09 Tm (Ajouts sur Mass\351 et Debreu : lettre de Mass\351 \340 Fr\351chet du 27 novembre 1944 sur Dubourdieu ; prix) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 83.59 Tm (de la Banque de Su\350de 1988 \(Debreu\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 72.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 72.09 Tm (Ajouts sur F\351raud/F\351ron et Gumbel : Lucien F\351raud \(1899-1985\), ENS 1922, ISFA 1941-1942 ;) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 8218 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 80.00 764.59 Tm (articles de F\351ron dans le bulletin de l'ISFA \(1963-1964\) sur les s\351ries temporelles et processus) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 753.09 Tm (stochastiques.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 741.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 741.59 Tm (Nouvelles r\351f\351rences sur la th\351orie internationale du risque : de Finetti \(1963, colloque ASTIN,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 730.09 Tm (crit\350re de maximisation du capital\) ; Borch ; << une activit\351 internationale avec la France en) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 718.59 Tm (fond de file >>.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 707.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 707.09 Tm (Bibliographie enrichie : ALLAIS \(1943 et 1953\), BLOM \(1987\), BOITEUX & BERNARD \(1988\), DEPOID) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 695.59 Tm (\(1950 et 1959\), DESROSI\310RES \(2008\), LEBOISNE & EYRAUD-LOISEL \(2016\), LEADBETTER \(1988\), etc.) Tj ET
+68.00 686.39 m 527.28 686.39 l 0.6 w S
+BT /F2 12.50 Tf 1 0 0 1 68.00 659.89 Tm (3. Retir\351s du fichier A \(absents de la version de d\351cembre 2026\)) Tj ET
+BT /F2 11.00 Tf 1 0 0 1 68.00 641.39 Tm (Texte 1 \(Ehrhardt\)) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 626.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 626.09 Tm (Affiliation de premi\350re page << IDHE.S, Universit\351 Paris 8. caroline.ehrhardt@univ-paris8.fr >>) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 614.59 Tm (\(remplac\351e par le seul nom\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 603.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 603.09 Tm (Note bibliographique de BELLHOUSE \(2017\) r\351\351dit\351e en forme courte << David R. BELLHOUSE, Leases) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 591.59 Tm (for Lives... >> \(le contenu est conserv\351, seule la forme change\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 580.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 580.09 Tm (Note De Moivre/Morgan : << William MORGAN, The Doctrine of Annuities... \(1779\) ; Abraham DE MOIVRE,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 568.59 Tm (Annuities on Lives... \(1743\) >> supprim\351e en tant que note \(Morgan passe dans le corps du texte, la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 557.09 Tm (r\351f\351rence Price 1783 la remplace en note\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 545.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 545.59 Tm (Note BARBIN & MAREC \(<< Les recherches sur la probabilit\351 des jugements de Simon-Denis Poisson >>,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 534.09 Tm (Histoire & Mesure, 1987\) : supprim\351e lors de la restructuration de la fin du texte.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 522.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 522.59 Tm (Note 88 v1 \(<< Sur ce point, on pourra consulter... >>\) remplac\351e par les donn\351es chiffr\351es) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 511.09 Tm (1819-1849 \(voir additions\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 499.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 499.59 Tm (Divers fragments de notes \(Fourier, tontines, prix Montyon\) regroup\351s diff\351remment : rien de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 488.09 Tm (substantiel n'est perdu.) Tj ET
+BT /F2 11.00 Tf 1 0 0 1 68.00 471.89 Tm (Texte 2 \(Mazliak, Galbrun\)) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 456.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 456.59 Tm (Formulation << Les questions d'assurance, et notamment d'assurances sur la vie, prenaient une) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 445.09 Tm (importance croissante dans une soci\351t\351 en voie d'industrialisation et de financiarisation) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 433.59 Tm (rapide, m\352me si elle fut plus tardive... >> remplac\351e par << \300 partir du milieu du 19\350me si\350cle, les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 422.09 Tm (questions d'assurance... prirent une importance croissante dans une soci\351t\351 en voie) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 410.59 Tm (d'industrialisation rapide... >>.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 399.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 399.09 Tm (<< En premier lieu, un d\351veloppement spectaculaire de la pr\351sence des probabilit\351s dans le champ) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 387.59 Tm (scientifique qui se traduisait par une approche \340 nouveaux frais... >> remplac\351 par << un) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 376.09 Tm (d\351veloppement spectaculaire d'outils pour approcher \340 nouveaux frais la question de la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 364.59 Tm (quantification scientifique du risque en soci\351t\351, notamment \340 travers l'usage raisonn\351 du) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 353.09 Tm (calcul... >>.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 341.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 341.59 Tm (Paragraphes Fourasti\351 restructur\351s : << Fourasti\351 n'ignore cependant pas les effets pervers li\351s) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 330.09 Tm (\340 l'al\351a moral... >>, << Il met \351galement en garde contre le risque de n\351gliger la qualit\351 des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 318.59 Tm (services statistiques... >>, << Des erreurs statistiques peuvent en effet conduire \340 des primes) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 307.09 Tm (excessives... >>, << Pour l'\351conomiste, un des moyens de corriger ces d\351rives r\351side dans le) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 295.59 Tm (maintien d'une concurrence effective... >>, << Si Fourasti\351 parle d'un retard fran\347ais, celui-ci) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 284.09 Tm (peut toutefois \352tre interpr\351t\351 comme le r\351sultat d'une opposition plus profonde entre le mod\350le) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 272.59 Tm (anglo-saxon... >> sont fondues dans une formulation unique \(<< N'ignorant pas les effets pervers de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 261.09 Tm (l'al\351a moral..., il propose le maintien d'une concurrence effective... >>\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 249.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 249.59 Tm (<< On note que ce fut d'ailleurs moins pour des apports fondamentaux nouveaux que pour le fait) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 238.09 Tm (d'avoir amen\351 au premier plan cette mesure du risque... >> remplac\351 par << Ce qui s'av\351ra d\351cisif) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 226.59 Tm (fut le fait d'avoir amen\351 au premier plan cette mesure du risque comme un \351l\351ment central de la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 215.09 Tm (soci\351t\351 moderne... >>.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 203.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 203.59 Tm (Sous-titre << ### Le colloque de Lyon de 1948 >> supprim\351 \(contenu int\351gr\351 au fil du texte 3\).) Tj ET
+BT /F2 11.00 Tf 1 0 0 1 68.00 187.39 Tm (Texte 3) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 172.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 172.09 Tm (<< D\350s le d\351but du XXe si\350cle, plusieurs personnalit\351s fran\347aises avaient soulign\351 la n\351cessit\351) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 160.59 Tm (de faire \351voluer les enseignements universitaires autour... >> reformul\351 \(<< Au d\351but du XXe si\350cle,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 149.09 Tm (plusieurs personnalit\351s fran\347aises soulignent r\351guli\350rement la n\351cessit\351... >>\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 137.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 137.59 Tm (<< En vertu de la loi du 25 avril 1946 est cr\351\351e l'\311cole Nationale d'Assurances \(ENA, rebaptis\351e) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 126.09 Tm (ult\351rieurement ENAss\), destin\351e \340 former des actuaires par des enseignements dispens\351s au CNAM >>) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 114.59 Tm (reformul\351e \(m\352me fond, nouvelle tournure\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 103.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 103.09 Tm (Mentions des s\351minaires Darmois/Eyraud et fragments de lettres \(Eyraud 1945, Choquet 1945,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 91.59 Tm (Darmois 1951\) conserv\351s mais regroup\351s ; sous-section << Le colloque de Lyon de 1948 >> fusionn\351e.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 80.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 80.09 Tm (Quelques notes de fin renum\351rot\351es ou fondues \(notes 1-18 du chapitre, r\351organis\351es\).) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 8022 >>
+stream
+68.00 769.89 m 527.28 769.89 l 0.6 w S
+BT /F2 12.50 Tf 1 0 0 1 68.00 743.39 Tm (4. Modifications notables \(v1 -> v2\)) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 726.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 726.59 Tm (<< L'\311tat et le public y voyaient un gage indispensable de succ\350s >> -> << L'\311tat et le public) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 715.09 Tm (int\351ress\351 par les assurances y voyaient un gage indispensable de succ\350s >>.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 703.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 703.59 Tm (<< Une conjonction de plusieurs facteurs allait justifier d'une \351volution rapide... >> -> << ... allait) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 692.09 Tm (cependant justifier... >>.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 680.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 680.59 Tm (<< Quasiment au m\352me moment, le gouvernement fran\347ais lan\347ait... >> -> << Quasiment au m\352me moment,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 669.09 Tm (bien que de fa\347on ind\351pendante, le gouvernement fran\347ais lan\347ait... >>.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 657.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 657.59 Tm (<< Une cons\351quence en \351tait l'absence quasiment compl\350te de lieux d'enseignement... >> -> << On note) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 646.09 Tm (donc au d\351but du 20\350me si\350cle l'absence quasiment compl\350te... >>.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 634.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 634.59 Tm (Coquilles corrig\351es : << Myrtil Mass >> -> << Myrtil Maas >> ; << lors de l'un des premiers conseil) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 623.09 Tm (d'administration >> -> << conseils >> ; << pour que renaissse >> -> << pour que renaissiez >> ; <<) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 611.59 Tm (caract\351ristique >> -> << caract\351ristiques >> \(accord\) ; << EHRHARDT... expert >> inchang\351.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 600.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 600.09 Tm (Les r\351f\351rences bibliographiques sont uniformis\351es \(style auteur-date pour le texte 2 et 3,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 588.59 Tm (entr\351es << Sources >> r\351organis\351es\).) Tj ET
+68.00 579.39 m 527.28 579.39 l 0.6 w S
+BT /F2 12.50 Tf 1 0 0 1 68.00 552.89 Tm (5. Avertissements m\351thodologiques) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 536.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 536.09 Tm (La comparaison a \351t\351 faite sur les textes oc\351ris\351s \(OCR\) des deux PDF : quelques diff\351rences) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 524.59 Tm (peuvent refl\351ter l'OCR et non le document \(espaces, tirets, lettres isol\351es\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 513.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 513.09 Tm (Les notes de bas de page \351tant entrelac\351es avec le corps du texte dans l'OCR, les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 501.59 Tm (renum\351rotations de notes \(v1 : notes continues par texte ; v2 : notes de fin de chapitre pour) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 490.09 Tm (les textes 2 et 3\) g\351n\350rent du bruit dans le diff brut ; elles ont \351t\351 filtr\351es manuellement) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 478.59 Tm (ici.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 467.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 467.09 Tm (Seuls les changements substantiels \(ajouts de fond, retraits de fond, reformulations\) sont) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 455.59 Tm (list\351s dans les sections 2 \340 4.) Tj ET
+68.00 446.39 m 527.28 446.39 l 0.6 w S
+BT /F2 12.50 Tf 1 0 0 1 68.00 419.89 Tm (Annexe A - Ajouts bruts d\351tect\351s \(extraits complets, non filtr\351s\)) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 403.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 403.09 Tm (Cette compagnie ayant \351t\351 supprim\351e en 1793, de m\352me que l'ensemble des \351tablissements) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 391.59 Tm (financiers, il fallut attendre 1819 pour que renaissiez le secteur, dans le sillage de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 380.09 Tm (l'autorisation accord\351e par Louis XVIII aux soci\351t\351s La question de l'absence de circulation) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 368.59 Tm (entre les savoirs probabilistes issus des milieux savants et les pratiques des actuaires est) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 357.09 Tm (ainsi soulign\351e par Lorraine DASTON, << Fitting Numbers to the World : The Case of Probability) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 345.59 Tm (Theory >>, dans William ASPRAY & Philip KITCHER \(eds.\), History and Philosophy of Modern) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 334.09 Tm (Mathematics, Minneapolis, University of Minnesota Press, p. 221-237 et Lorraine DASTON,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 322.59 Tm (Classical Probability in the Enlightenment, Princeton, Princeton University Press, 1988.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 311.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 311.09 Tm (La Statistique de la population, des origines \340 1914, Paris, Perrin, 1985, chap. 6\). anonymes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 299.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 299.59 Tm (En pratique, les demandes re\347ues \351taient consign\351es dans un << livre de propositions >> avant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 288.09 Tm (d'\352tre soumises \340 Duvillard, lequel transmettait le r\351sultat des calculs personnalis\351s et pr\351cis) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 276.59 Tm (\340 Pour une analyse compar\351e de la gestion des compagnies d'assurances incendie et sur la vie au) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 265.09 Tm (d\351but du XIX$^{e}$ si\350cle, voir : Luc MARCO, << La gestion du risque dans deux compagnies) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 253.59 Tm (fran\347aises d'assurance avant 1840 >>, Management & Avenir, 2012/7, n\260 57, p. 195-209.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 242.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 242.09 Tm (Compagnie royale d'assurances, Prospectus de l'\351tablissement des assurances sur la vie, Paris,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 230.59 Tm (impr. de Lottin l'a\356n\351 & Lottin de St Germain, 1788, p. 5.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 219.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 219.09 Tm (Il faut signaler ici que l'int\351r\352t pour l'histoire des tables de mortalit\351s s'est manifest\351) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 207.59 Tm (pr\351cocement chez les sp\351cialistes des assurances, comme en t\351moignent l'article de Joseph) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 196.09 Tm (HEMARD, << Histoire des tables de mortalit\351 >>, Annales de droit commercial et industriel,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 184.59 Tm (fran\347ais, \351tranger et international, t. 29, 1920, p. 123-142, ou les << Notices sur l'histoire de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 173.09 Tm (la science actuariat dans diff\351rents pays >> publi\351es dans les actes du Troisi\350me congr\350s) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 161.59 Tm (international d'actuaires \(Paris, 1900, p. 671-1008\), un int\351r\352t parfois li\351 \340 l'\351tude des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 150.09 Tm (\351volutions de la moralit\351 au cours du temps \(voir par exemple Proceedings of the Fourth) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 138.59 Tm (International Congress of Actuaries, vol. 1 : Papers, New York, The Actuarial Society of) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 127.09 Tm (America, 1904, p. 1-55\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 115.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 115.59 Tm (La table de mortalit\351 de Northampton, construite \340 partir des registres de bapt\352mes et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 104.09 Tm (d'enterrements d'une paroisse de cette ville, de m\352me que celle \351tablie par Richard Price) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 92.59 Tm (\(1723-1791\) en agr\351geant des donn\351es locales diverses, constituaient ainsi des r\351f\351rence pour le) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 81.09 Tm (calcul des tarifs des compagnies d'assurances du Royaume-Uni \340 la fin du XVIII$^{e}$ si\350cle.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 9081 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 70.00 764.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 764.59 Tm (En revanche, la mise en place des compagnies reposait de facto sur un travail de nature) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 753.09 Tm (math\351matique effectu\351 \340 partir des tables de mortalit\351, que ce soit par l'utilisation d'ouvrages) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 741.59 Tm (sp\351cialis\351s, par la mise en pratique de m\351thodes de calcul, ou par William MORGAN, The Doctrine) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 730.09 Tm (of Annuities and Assurances on Lives and Survivorships stated and explained, Londres, Cadell) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 718.59 Tm (1779 ; Abraham DE MOIVRE, Annuities on Lives: Second Edition, Plainer, Fuller, and More Correct) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 707.09 Tm (than the Former.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 695.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 695.59 Tm (Richard PRICE, Observations on Reversionary Payments, Londres, Cadell, 2$^{\350me}$ \351d. 1783.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 684.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 684.09 Tm (Compagnie royale d'assurance, op. cit., p. 11. l'\351tablissement des calculs eux-m\352mes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 672.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 672.59 Tm (Dans sa version initiale, le premier projet d'assurance sur la vie envisag\351 en France, r\351dig\351 en) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 661.09 Tm (1787 par Louis Francia de Beaufleury \(1746-1817\), \351tait ainsi fond\351 sur une table de << Buffon et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 649.59 Tm (Deparcieux combin\351[e] >>.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 638.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 638.09 Tm (S'agissant des tables de mortalit\351, Duvillard expliquait ainsi dans un document pr\351paratoire :) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 626.59 Tm (Archives nationales, Administration du commerce et de l'industrie, F/12/798/C, << Observations) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 615.09 Tm (relatives au Bureau d'assurances sur la vie des hommes >>, p. 1.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 603.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 603.59 Tm (Voir par exemple \340 ce sujet l'ouvrage classique d'Alain DESROSIERES, La politique des grands) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 592.09 Tm (nombres.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 580.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 580.59 Tm (Ceci ne manqua pas d'inqui\351ter la Compagnie d'assurances g\351n\351rales, qui demanda \340 Nicollet, Maas) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 569.09 Tm (et Rodrigues de r\351aliser une \351tude d\351taill\351e des tarifs de la concurrence, afin de comprendre) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 557.59 Tm (les param\350tres et les hypoth\350ses sur lesquels reposaient les calculs.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 546.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 546.09 Tm (Laplace d\351fendit \351galement les bienfaits des \351tablissements de pr\351voyance \340 la Archives) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 534.59 Tm (Nationales du monde du Travail, Compagnie d'assurances g\351n\351rales sur la vie des hommes, Proc\350s) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 523.09 Tm (verbaux du conseil d'administration, 1996 96 M1, s\351ance 2 mars 1820.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 511.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 511.59 Tm (En janvier 1819, Joseph Fourier lut ainsi \340 l'Acad\351mie des Sciences un M\351moire sur la th\351orie) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 500.09 Tm (analytique des assurances, o\371 il s'int\351ressait aux conditions math\351matiques de l'assurance) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 488.59 Tm (mutuelle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 477.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 477.09 Tm (De m\352me, au second semestre 1819, \340 la suite de la lecture de son travail Archives) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 465.59 Tm (parlementaires de 1800 \340 1860, recueil complet des d\351bats l\351gislatifs et politiques des chambres) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 454.09 Tm (fran\347aises, 2$^{\350me}$ s\351rie, t. 25, p. 684.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 442.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 442.59 Tm (Joseph FOURIER, << Extrait d'un m\351moire sur la th\351orie analytique des assurances >>, Annales de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 431.09 Tm (Physiques et de Chimie, t. 10, 1819, p. 177-189.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 419.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 419.59 Tm (IV, 1808-1811, p. 102 \(s\351ance du 12 septembre 1808\) et p. 447 \(s\351ance du 11 f\351vrier 1811\). sur) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 408.09 Tm (les assurances, Fourier r\351digea deux notes sur le sujet \340 la demande du minist\350re de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 396.59 Tm (l'Int\351rieur, quelques mois, donc, apr\350s que ce dernier ait autoris\351 la mise en place des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 385.09 Tm (compagnies d'assurances sur la vie.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 373.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 373.59 Tm (Ce rapport, tr\350s critique, fut \351galement publi\351 dans le Moniteur universel - signe que) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 362.09 Tm (l'Acad\351mie, au-del\340 de son avis scientifique, entendait jouer un r\364le dans la modification de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 350.59 Tm (l'opinion publique sur les questions de pr\351voyance et notamment pr\351venir celle-ci des risques) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 339.09 Tm (que faisaient courir \340 leurs souscripteurs des entreprises reposant sur des bases math\351matiques) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 327.59 Tm (douteuses.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 316.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 316.09 Tm (Si ce projet de sujet pr\351d\351fini pour le prix Montyon Ces deux notes sont conserv\351es dans les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 304.59 Tm (manuscrits de Fourier cit\351s pr\351c\351demment.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 293.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 293.09 Tm (Plusieurs math\351maticiens influents manifestaient un Comptes rendus hebdomadaires des s\351ances de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 281.59 Tm (l'Acad\351mie des sciences, t. 1, 1835 p. 157.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 270.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 270.09 Tm (D\351bats sur la statistique de population au XIX$^{e}$ si\350cle en France et en Angleterre >>,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 258.59 Tm (Enqu\352te, vol. 5, 1997, p. 83-108.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 247.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 247.09 Tm (Ce public \351tait toutefois limit\351 dans la premi\350re moiti\351 du si\350cle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 235.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 235.59 Tm (De fait, 40 258 contrats ont \351t\351 pass\351s entre 1819 et 1849 pour 354 millions de francs.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 224.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 224.09 Tm (\300 titre de comparaison, pour la seule ann\351e 1882, le total des capitaux assur\351s \351tait d'environ) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 212.59 Tm (600 millions de francs \(Martial BOSREDON, Histoire des assurances sur la vie, origines,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 201.09 Tm (d\351veloppements en France, th\350se soutenue le 31 mars 1900, Bordeaux, r\351el int\351r\352t pour le sujet,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 189.59 Tm (et des premiers enseignements en la mati\350re \351taient lanc\351s dans des institutions de premier) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 178.09 Tm (plan.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 166.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 166.59 Tm (Plus encore, apr\350s la controverse suscit\351e en 1836 \340 l'Acad\351mie des sciences par un m\351moire de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 155.09 Tm (Poisson sur la probabilit\351 des jugements, et qui rejaillit sur le calcul des probabilit\351s dans) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 143.59 Tm (son ensemble, les recherches en probabilit\351s et statistiques ne firent clairement plus partie de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 132.09 Tm (celles par lesquelles un math\351maticien pouvait esp\351rer lancer sa carri\350re savante??.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 120.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 120.59 Tm (La p\351n\351tration de l'assurance vie en France, en tant que march\351 est de fait peu d\351velopp\351e) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 109.09 Tm (\(Pierre-Cyril HAUTCIEUR \(dir.\), Le march\351 financier fran\347ais au XIXe si\350cle, vol. 1 : R\351cit,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 97.59 Tm (Paris, Publications de la Sorbonne, 2007, chap. 5\). ?? Guy THUILLIER, << Tables de mortalit\351s et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 86.09 Tm (compagnies d'assurance au XIXe si\350cle >>, op. cit. ?? Sur ce point, on pourra consulter : Evelyne) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 74.59 Tm (BARBIN, Yannick MAREC, << Les recherches sur la probabilit\351 des jugements de Simon-Denis Poisson) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 9166 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 80.00 764.59 Tm (>>, Histoire & Mesure, vol. 2, n\260 2, 1987, p. 39-58. - Compagnie Royale d'assurances sur la vie) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 753.09 Tm (des hommes - 1996 89 M1: Proc\350s-verbaux du conseil d'administration, 7 juin 1830-18 janvier) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 741.59 Tm (1853.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 730.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 730.09 Tm (BOSREDON, Martial, Histoire des assurances sur la vie, origines, d\351veloppements en France, th\350se) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 718.59 Tm (soutenue le 31 mars 1900, Bordeaux, Cadoret, 1900.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 707.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 707.09 Tm (HAUTCOEUR, Pierre-Cyril, \(dir.\), Le march\351 financier fran\347ais au XIX$^{e}$ si\350cle, vol. 1 :) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 695.59 Tm (R\351cit, Paris, Publications de la Sorbonne, 2007.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 684.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 684.09 Tm (HEMARD, Joseph, << Histoire des tables de mortalit\351 >>, Annales de droit commercial et industriel,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 672.59 Tm (fran\347ais, \351tranger et international, t. 29, 1920, p. 123-142 JONCKHEERE, Werner G., << La table) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 661.09 Tm (de mortalit\351 de Duvillard >>, Population, vol. 20, n\260 5, 1965, p. 865-874.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 649.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 649.59 Tm (MARCO, Luc, << La gestion du risque dans deux compagnies fran\347aises d'assurance avant 1840 >>,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 638.09 Tm (Management & Avenir, 2012 /7, n\260 57, p. 195-209.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 626.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 626.59 Tm (Proceedings of the Fourth International Congress of Actuaries, held in New York, under the) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 615.09 Tm (auspices of the Actuarial Society of America, August 31 to September 5, 1903, vol. 1 : Papers,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 603.59 Tm (New York, The Actuarial Society of America, 1904.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 592.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 592.09 Tm (Troisi\350me congr\350s international d'actuaires, tenu du 25 au 30 juin 1900 \340 Paris, Paris,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 580.59 Tm (Librairie des assurances, 1901.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 569.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 569.09 Tm (\300 partir du milieu du 19\350me si\350cle, les questions d'assurance, et notamment d'assurance sur la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 557.59 Tm (vie, prirent une importance croissante dans une soci\351t\351 en voie d'industrialisation rapide,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 546.09 Tm (accompagn\351e d'une financiarisation soutenue.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 534.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 534.59 Tm (Les ann\351es 1870 constitu\350rent une rupture dans l'histoire de l'assurance fran\347aise puisque de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 523.09 Tm (nombreuses soci\351t\351s se cr\351\350rent en rapport direct avec le d\351veloppement d'un march\351 qui) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 511.59 Tm (profitait d'abord aux classes moyennes sup\351rieures, mais plus g\351n\351ralement aux \351pargnants.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 500.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 500.09 Tm (Les statistiques montrent clairement que le montant des capitaux assur\351s fut alors en tr\350s forte) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 488.59 Tm (augmentation \(Hautcoeur et Verley, 1998\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 477.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 477.09 Tm (La conjoncture de longue d\351pression du d\351but des ann\351es 1870 jusqu'\340 la fin des ann\351es 1890 eut) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 465.59 Tm (notamment des r\351percussions imm\351diates sur les placements des soci\351t\351s d'assurance.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 454.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 454.09 Tm (En comparaison avec la Grande-Bretagne, les assurances-vie en France progress\350rent cependant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 442.59 Tm (tr\350s lentement et l'on peut \351tendre la comparaison avec l'Allemagne et les Etats-Unis.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 431.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 431.09 Tm (Hautcoeur et Verley ont calcul\351 qu'au d\351but du 20e si\350cle \(plus exactement en 1905, ann\351e durant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 419.59 Tm (laquelle est \351labor\351e la grande loi de 1905 sur l'assurance-vie dont nous allons reparler\) la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 408.09 Tm (France est dans un rapport de 1 \340 5 vis-\340-vis de la Grande-Bretagne \(un peu plus de 3,5) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 396.59 Tm (milliards de francs contre pr\350s de 16 milliards pour l'Angleterre\) quant aux capitaux assur\351s.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 385.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 385.09 Tm (La France se caract\351rise en outre par de faibles rendements de ces placements, qui sont fix\351s) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 373.59 Tm (par l'Etat, par rapport aux autres pays \351voqu\351s, d'o\371 la faiblesse de la demande.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 362.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 362.09 Tm (En premier lieu, un d\351veloppement spectaculaire d'outils pour approcher \340 nouveaux frais la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 350.59 Tm (question de la quantification scientifique du risque en soci\351t\351, notamment \340 travers l'usage) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 339.09 Tm (raisonn\351 du calcul des probabilit\351s.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 327.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 327.59 Tm (Les facult\351s de droit depuis la fin des ann\351es 1880 assuraient un enseignement th\351orique de la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 316.09 Tm (statistique descriptive et une statistique v\351ritablement fond\351e sur des techniques) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 304.59 Tm (math\351matiques, en particulier probabilistes, comme on pouvait la trouver par exemple en) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 293.09 Tm (Allemagne ou en Russie en \351tait totalement absente.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 281.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 281.59 Tm (Cet enseignement se r\351v\351lait donc fortement d\351pendant de la l\351gislation nationale.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 270.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 270.09 Tm (L'autorit\351 acad\351mique des facult\351s de droit s'exprimait aussi dans leurs enseignements) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 258.59 Tm (d'\351conomie politique depuis la fin des ann\351es 1870 et par la tr\350s lente l\351gitimation acad\351mique) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 247.09 Tm (et scientifique des \351conomistes \340 partir du d\351but du 20\350me si\350cle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 235.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 235.59 Tm (Sur ces sujets consulter Le Van-Lemesle \(2004\) \(plus particuli\350rement les chapitres VIII \340 XV de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 224.09 Tm (la 2\350me partie : "Un second syst\350me d'enseignement, autour des facult\351s de droit", p. 257-290\)) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 212.59 Tm (et \(Armatte, 2006\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 201.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 201.09 Tm (Cette loi a fait l'objet de diff\351rents travaux, notamment \(Knetsch, 2012\) et \(Crochepeyre et al.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 189.59 Tm (2020\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 178.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 178.09 Tm (Pour ce qui concerne le contr\364le, dont l'analyse a toujours \351t\351 faite par des professionnels,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 166.59 Tm (une journ\351e d'\351tudes le 24 novembre 2025 << L'histoire du contr\364le des assurances : quelles cl\351s) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 155.09 Tm (pour l'avenir ? >> regroupant praticiens, actuaires, juristes et historiens a permis de commencer) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 143.59 Tm (\340 explorer ce champ de recherche novateur.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 132.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 132.09 Tm (Georges Paulet, cr\351ateur et premier directeur du service du Contr\364le, de 1899 \340 1911, sut, en) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 120.59 Tm (tant que directeur de l'assurance et de la pr\351voyance sociales "avec tact et mesure" \(pour) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 109.09 Tm (reprendre l'expression d'un assureur de l'\351poque\), donner \340 ce contr\364le un maximum) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 97.59 Tm (d'efficacit\351." L'action de Paulet fut d'ailleurs aussi internationale, puisque c'est lui en tant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 86.09 Tm (que membre du comit\351 consultatif des accidents du travail qui repr\351senta le ministre du Commerce) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 74.59 Tm (dans les congr\350s internationaux des accidents du travail et des assurances sociales \(Paris, 1900) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 9113 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 80.00 764.59 Tm (; Dusseldorf, 1902 ; Vienne, 1905 ; Rome, 1908, notamment\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 753.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 753.09 Tm (Il pr\351sente dans \(Paulet, 1909\) de fa\347on tr\350s d\351taill\351e, statistiques \340 l'appui, la mise en) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 741.59 Tm (application de la loi.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 730.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 730.09 Tm (Le texte l\351gislatif sur les assurances sur la vie de mars 1905 \351tait le premier d'une s\351rie \(12) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 718.59 Tm (mai, 9 juin 1905, 22 et 25 juin 1906\) qui en deux ans installait une r\351gulation de ces) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 707.09 Tm (activit\351s.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 695.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 695.59 Tm (Il apparaissait en effet que depuis des d\351cennies des op\351rations d'assurances sur la vie sans) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 684.09 Tm (contr\364le avaient \351t\351 \340 l'origine de faillites en cascade.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 672.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 672.59 Tm (Les gazettes et journaux d'assurances permettent de se faire une id\351e g\351n\351rale du nombre de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 661.09 Tm (disparitions en int\351grant les faillites et liquidations judiciaires, mais contrairement aux) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 649.59 Tm (autres secteurs industriels, il n'existe pas \340 ce jour de travaux quantifi\351s permettant de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 638.09 Tm (mesurer avec pr\351cision les faillites dans le secteur assurantiel.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 626.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 626.59 Tm (Le Moniteur des Assurances en 1894 rel\350ve \340 titre d'exemple en douze ans entre 1882 et 1894, 8) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 615.09 Tm (faillites, 9 liquidations judiciaires et 14 liquidations durables, toutes branches confondues.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 603.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 603.59 Tm (Certains auteurs \351voquent eux le chiffre de 160 soci\351t\351s disparues entre 1882 et 1908 et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 592.09 Tm (d'autres constatent qu'environ 80 % de soci\351t\351s d'assurances contre l'incendie cr\351\351es entre 1819) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 580.59 Tm (et 1880 auraient disparu \340 la fin du 19\350me si\350cle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 569.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 569.09 Tm (Ces disparitions, faillites, liquidations, etc. sont r\351guli\350rement \351voqu\351es au cas par cas dans) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 557.59 Tm (un certain nombre de journaux sp\351cialis\351s, y compris dans les publications de caract\350re) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 546.09 Tm (juridique \(Recueil p\351riodique des assurances, Journal des assurances, etc.\) et posent le) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 534.59 Tm (probl\350me de la solvabilit\351 des compagnies vis-\340-vis des assur\351s et donc la mise en danger des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 523.09 Tm (souscripteurs de contrat-vie.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 511.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 511.59 Tm (Les origines de ces faillites sont vraisemblablement \340 rechercher dans une combinaison entre le) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 500.09 Tm (manque de professionnalisme des dirigeants \(probl\350me de formation\), les d\351rives d'agents) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 488.59 Tm (recrut\351s pour vendre des contrats, la mauvaise appr\351ciation des risques et de la concurrence et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 477.09 Tm (enfin le contexte fluctuant de la conjoncture \351conomique -- comme on l'a d\351j\340 mentionn\351, \340) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 465.59 Tm (partir du d\351but des ann\351es 1870, la France entre dans un cycle de d\351pression qui va durer) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 454.09 Tm (jusqu'\340 la fin des ann\351es 1890.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 442.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 442.59 Tm (Sur ces sujets, on pourra consulter \(Marco, 1997\) et \(Hautcoeur, 2008\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 431.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 431.09 Tm (Villeroy de Galhau, gouverneur et pr\351sident de l'Autorit\351 de contr\364le prudentiel et de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 419.59 Tm (r\351solution \(ACPR\), les actes devraient \352tre publi\351s dans la Revue fran\347aise d'histoire) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 408.09 Tm (\351conomique, n\260 26, 2026 / II. \262 Sur Lefort, et sa somme sur l'assurance vie qui fait autorit\351,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 396.59 Tm (on pourra consulter l'article tr\350s complet \(Cherfouh-Ba\357ch, 2016\)..) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 385.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 385.09 Tm (Comme elle le signalait, l'activit\351 de "L'\311quitable" avait \351t\351 drastiquement r\351gul\351e par l'\311tat) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 373.59 Tm (de New-York, qui comme les autres \351tats aux \311tats-Unis avait le pouvoir en mati\350re assurantielle) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 362.09 Tm (de fixer les r\350gles et de r\351guler son march\351.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 350.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 350.59 Tm (En l'occurrence Equitable Life Insurance Society, mais aussi d'autres grandes compagnies,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 339.09 Tm (avaient \351t\351 accus\351es de manipulation des march\351s et de collusion avec des banques) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 327.59 Tm (d'investissement qui utilisaient les actifs des compagnies.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 316.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 316.09 Tm (Une enqu\352te avait donc \351t\351 ouverte en 1905 et men\351e par le surintendant des assurances William) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 304.59 Tm (W.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 293.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 293.09 Tm (Armstrong \(1864-1944\) et par l'avocat Charles Evans Hughes \(1862-1948\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 281.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 281.59 Tm (Concentr\351e d'abord sur Equitable Life Insurance Society, l'enqu\352te s'\351tait rapidement \351tendue \340) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 270.09 Tm (beaucoup d'autres compagnies am\351ricaines.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 258.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 258.59 Tm (Elle avait r\351v\351l\351 des fraudes, de la corruption et une mauvaise gestion ainsi que des liens) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 247.09 Tm (entre politiciens et le secteur professionnel de l'assurance qui avaient conduit \340 de grandes) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 235.59 Tm (occasions de profit et \340 des luttes extr\352mement violentes pour le contr\364le des soci\351t\351s.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 224.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 224.09 Tm (La commission d'enqu\352te pr\351conisa donc des changements radicaux dans la gestion des soci\351t\351s,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 212.59 Tm (une \351volution des pratiques r\351glementaires dans le secteur assurantiel aussi bien que dans le) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 201.09 Tm (secteur sp\351cifiquement financier \(Wall Street\) pour les transactions sur les march\351s financiers,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 189.59 Tm (et une \351volution profonde de la l\351gislation \351tatique en mati\350re assurantielle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 178.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 178.09 Tm (Ce qui conduisit l'\311tat de New-York \340 voter une r\351forme, adopt\351e ult\351rieurement par 19 autres) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 166.59 Tm (\351tats, qui faisait de la nouvelle loi new-yorkaise une loi nationale qui interdisait aux) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 155.09 Tm (entreprises d'assurances-vie de souscrire des titres et les obligeait \340 se d\351faire de leur) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 143.59 Tm (portefeuille d'actions avant 1916, et donc \340 rompre leurs liens avec les banques) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 132.09 Tm (d'investissement en liquidant des stocks de titres et en supprimant des contrats \340 dividendes) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 120.59 Tm (diff\351r\351s \(semi-tontines\) que les assureurs fran\347ais d\351non\347aient avec force dans la presse depuis) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 109.09 Tm (la fin du 19e si\350cle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 97.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 97.59 Tm (De fait, la concentration de la branche assurance-vie am\351ricaine, puisque quelques grandes) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 86.09 Tm (soci\351t\351s la monopolisaient, s'en trouve desserr\351e et les contrats sont diffus\351s beaucoup plus) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 74.59 Tm (largement aux classes moyennes et ouvri\350res \(assurance vie populaire, avec Metropolitan Life et) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 9078 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 80.00 764.59 Tm (Prudential\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 753.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 753.09 Tm (En France, "L'\311quitable" avait en fait pratiqu\351 un v\351ritable dumping vis-\340-vis du march\351 de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 741.59 Tm (l'assurance vie en profitant de l'absence de r\351glementation avant 1905 pour remporter des parts) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 730.09 Tm (du march\351.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 718.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 718.59 Tm (Cette situation \351tait fortement d\351nonc\351e dans de nombreux articles de presse parus notamment) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 707.09 Tm (dans L'Argus.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 695.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 695.59 Tm (Un paradoxe \351tait que ce journal se faisait le porte-parole de l'Assurance libre contre toutes) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 684.09 Tm (les formes de monopole et d'influence \351tatique, mais qu'il souhaitait en m\352me temps une) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 672.59 Tm (protection \(voire une exclusion du march\351\) contre les soci\351t\351s \351trang\350res qui ne respecteraient) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 661.09 Tm (pas la l\351gislation.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 649.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 649.59 Tm (Notons au passage que les congr\350s internationaux d'actuaires au d\351but du si\350cle se pr\351occup\350rent) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 638.09 Tm (de la question du contr\364le.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 626.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 626.59 Tm (Celui de New York \(1903\) examina les cas de la France, de l'Allemagne et de la Suisse.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 615.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 615.09 Tm (En 1909, au congr\350s de Vienne, une session fut consacr\351e \340 la surveillance technique des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 603.59 Tm (institutions d'assurance et \340 la question du placement de l'actif des compagnies.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 592.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 592.09 Tm (La Populaire faisait partie des deux premi\350res compagnies d'assurances populaire ont \351t\351 cr\351\351es) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 580.59 Tm (en 1910 en France \(l'autre \351tant la Compagnie fran\347aise d'assurance populaire\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 569.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 569.09 Tm (Elles visaient \340 d\351velopper un syst\350me d'assurance-vie au profit des populations modestes) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 557.59 Tm (\(ouvriers, artisans, petits commer\347ants...\) qui se caract\351risait par des contrats-vie adapt\351s) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 546.09 Tm (\(vieillesse, d\351c\350s, contrats mixtes...\) avec des primes fractionn\351es pour suivre au mieux les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 534.59 Tm (rythmes d'encaissements des salaires ou des r\351mun\351rations dans le cas des professions) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 523.09 Tm (ind\351pendantes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 511.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 511.59 Tm (Les faibles cotisations et frais d'assurances \351taient recueillis de fa\347on hebdomadaire par des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 500.09 Tm (agents sp\351cialement form\351s.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 488.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 488.59 Tm (De plus l'assur\351 n'\351tait pas contraint par l'obligation du co\373teux passage de l'examen m\351dical,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 477.09 Tm (usuelle en assurance-vie.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 465.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 465.59 Tm (La prise en consid\351ration de ces consid\351rations techniques impliquait un calcul actuariel adapt\351) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 454.09 Tm (\(tables de mortalit\351 et de morbidit\351, surtout pour les professions ouvri\350res\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 442.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 442.59 Tm (Ces soci\351t\351s avaient \351t\351 fortement influenc\351es dans leur organisation et leur management par une) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 431.09 Tm (combinaison d'assurances-vie populaires qui s'\351tait d\351velopp\351e aux Etats-Unis et en Europe du) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 419.59 Tm (Nord \(Danemark, Grande-Bretagne, Allemagne, Hollande, notamment\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 408.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 408.09 Tm (En l'occurrence pour la Populaire, les r\351assureurs et les actionnaires \351taient majoritairement) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 396.59 Tm (danois et hollandais.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 385.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 385.09 Tm (L'assurance populaire avec ses sp\351cificit\351s techniques a donc fait l'objet d'importants rapports) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 373.59 Tm (suivis de discussions lors de sessions aux congr\350s internationaux d'actuaires de Berlin \(1906\),) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 362.09 Tm (puis apr\350s la Grande Guerre, de Londres \(1927\) et de Rome \(1934\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 350.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 350.59 Tm (A titre de comparaison du retard fran\347ais en assurance populaire, par rapport aux Etats-Unis,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 339.09 Tm (les capitaux assur\351s en France pass\350rent de 110 000 millions en 1920 \340 3 200 millions en 1932) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 327.59 Tm (avec un doublement du nombre de compagnies et un nombre de polices passant de 60 000 \340 525 000.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 316.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 316.09 Tm (Pendant ce temps, 50 % de la population am\351ricaine au moins \351tait assur\351e par une police) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 304.59 Tm (d'assurance populaire et les capitaux assur\351s repr\351sentaient 14 milliards de dollars en 1926.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 293.09 Tm (\(voir \(Petit, 1934\) et \(Kineke, 1934\)\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 281.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 281.59 Tm (Galbrun n'abandonna pas pour autant la recherche acad\351mique.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 270.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 270.09 Tm (Cette politique s'articulait avec l'ambition, au lendemain de la Grande Guerre, d'une) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 258.59 Tm (red\351finition du rapport de l'\311tat \340 l'Assurance dans le cadre d'une politique de r\351gulation) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 247.09 Tm (voulue entre \351tat, organisations professionnelles d'assurance et compagnies.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 235.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 235.59 Tm (Les allers et retours dans ce domaine illustrent bien le rapport toujours tendu entre emprise) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 224.09 Tm (\351tatique, risque d'\351tatisation, en raison des contraintes r\351glementaires et fiscales impos\351es et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 212.59 Tm (la libert\351 entrepreneuriale.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 201.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 201.09 Tm (Bellom, Maurice \(1906\) L'assurance fran\347aise et son avenir. "Moniteur des Assurances" du 15) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 189.59 Tm (d\351cembre 1906 CRAG \(1907\) Compte-Rendu de l'A.G. du 17 janvier 1907, BIAF, 68, 1907, p.6) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 178.09 Tm (Galbrun, Henri \(1900\) Concours g\351n\351ral de Math\351matiques Sp\351ciales 1900.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 166.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 166.59 Tm (Armatte, Michel \(2006\) << Enseignement de la statistique \351conomique \(1885-1925\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 155.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 155.09 Tm (Pr\351sentation de quelques documents >>, Journal \351lectronique d'histoire des probabilit\351s et des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 143.59 Tm (statistiques, vol. 2, n\260 2, d\351cembre 2006 [en ligne].) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 132.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 132.09 Tm (Armatte, Michel \(2024\) << Ren\351 Risser \(1869-1958\) et Paul Razous \(1870-1961\), deux actuaires au) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 120.59 Tm (service des lois sociales traversent la Grande Guerre >>, Statistique et soci\351t\351, 12 | 1 | 2024.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 109.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 109.09 Tm (Bellom, Maurice \(1906\) L'assurance fran\347aise et son avenir. "Moniteur des Assurances" du 15) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 97.59 Tm (d\351cembre 1906.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 86.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 86.09 Tm (Borscheid, Peter, Frax, Esperanza et Plessis, Alain \(dir.\) \(1998\) Insurance industrial) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 74.59 Tm (societies: economic role, agents and market from 18th century to today, vol.) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 9474 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 70.00 764.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 764.59 Tm (B8, Proceedings of the twelfth international Economic History congress, Madrid, 1998.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 753.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 753.09 Tm (Brenner, Arthur \(1990\) \204Hirngespinste" oder moralische Pflicht?) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 741.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 741.59 Tm (Bustamante, Martha-Cecilia, Matthias Cl\351ry et Laurent Mazliak \(2015\) Le Trait\351 du calcul des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 730.09 Tm (probabilit\351s et de ses applications.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 718.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 718.59 Tm (Impossibles victimes, impossibles coupables, Presses universitaires de Rennes, 2009, 213-228.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 707.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 707.09 Tm (Cherfouh-Ba\357ch, Fatiha \(2016\) << Joseph Lefort, un Janus du droit des assurances >>, dans) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 695.59 Tm (Dartevelle, R. et Hissung-Convert, Nelly \(dir.\), Naissance d'une discipline : le droit des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 684.09 Tm (assurances, entre enseignement, pratique et expertise, 1884-1970.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 672.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 672.59 Tm (Actes de la journ\351e d'\351tudes organis\351e le 18 novembre 2016 \340 l'universit\351 Paris 1) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 661.09 Tm (Panth\351on-Sorbonne, Revue d'histoire des facult\351s de droit et de la pens\351e juridique, n\260 36,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 649.59 Tm (2016, p. 339-363.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 638.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 638.09 Tm (CRAG \(1907\) Compte-Rendu de l'A.G. du 17 janvier 1907, BIAF, 68, 1907, p. 6.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 626.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 626.59 Tm (Crinetz, Michel \(2000\) Histoire des commissaires-contr\364leurs des assurances.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 615.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 615.09 Tm (La jaune et la rouge, d\351cembre 2000, 9-13.Crochepeyre, Nathalie, Dubois, Bruno et Lek\351al, Farid) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 603.59 Tm (\(dir.\) \(2020\) La r\351ception des l\351gislations relatives aux accidents du travail, XIXe-XXe si\350cles) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 592.09 Tm (: France-Belgique, Revue du Nord, hors s\351rie, Collection Histoire n\260 40, 2020.Dell'Aglio, Luca) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 580.59 Tm (et Giorgio Israel \(2010\) Emmanuel-\311tienne Duvillard de Durand.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 569.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 569.09 Tm (Principes et formules de calcul des probabilit\351s pour assigner les limites des variations des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 557.59 Tm (\351v\351nements naturels \(1813\) \311dition critique comment\351e par Luca Dell'Aglio et Giorgio Israel,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 546.09 Tm (INED, 2010.Durand, Antonin et Laurent Mazliak \(2011\) Revisiting the sources of Borel's interest) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 534.59 Tm (in probability: continued fractions, social involvement, Volterra's Prolusione.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 523.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 523.09 Tm (Histoire de la recherche contemporaine, V-1, 2016, 21-30.Hautcoeur, Pierre-Cyrille \(2008\) << Pour) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 511.59 Tm (une approche quantitative des faillites >>, Histoire & Mesure, vol.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 500.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 500.09 Tm (XXIII, n\260 1, 2008, p. 3-17.Hautcoeur, Pierre-Cyrille et Verley, Patrick \(1998\) << Les placements) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 488.59 Tm (des compagnies fran\347aises d'assurances sur la vie : une perspective comparatiste >>, dans) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 477.09 Tm (Borscheid, Peter,Frax, Esperanza et Plessis, Alain \(dir.\), Insurance industrial societies:) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 465.59 Tm (economic role, agents and market from 18th century to today, vol.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 454.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 454.09 Tm (B8, Proceedings of the twelfth international Economic History congress, Madrid, 1998, p.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 442.59 Tm (159-176.Hertz, S\351bastien \(1997\) Emil Julius Gumbel \(1891-1966\) et la statistique des extr\352mes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 431.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 431.09 Tm (Pr\351c\351d\351 de l'avant-propos au Tome vii de l'Encyclop\351die fran\347aise de Lucien Febvre et suivi de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 419.59 Tm (trois articles de Maurice Halbwachs, \311dition critique sous la direction de M.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 408.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 408.09 Tm (Brian, Paris, \311ditions de l'Ined, collection Classiques de l'\351conomie et de la population,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 396.59 Tm (2005.Kinecke, Fr.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 385.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 385.09 Tm (D. \(1934\) << The progress of industrial insurance in the United States since the London congress) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 373.59 Tm (of 1927 >>, dans Transactions of the tenth international congress of actuaries, Rome, 4th to 10th) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 362.09 Tm (May 1934, vol.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 350.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 350.59 Tm (II : Reports on subjects VI, p. 487-504.Knetsch, Jonas \(2012\) << La loi du 9 avril 1898 sur les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 339.09 Tm (accidents du travail et le spectre de l'\311tat assureur >>, Revue historique de droit fran\347ais et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 327.59 Tm (\351tranger, vol. 90, n\260 4, octobre-d\351cembre 2012, p. 619-631.Laplace, Pierre Simon \(1812\) Th\351orie) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 316.09 Tm (analytique des probabilit\351s.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 304.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 304.59 Tm (Ve Courcier, 1812.Laurent, Hermann \(1905\) Note sur la m\351thode des moindres carr\351s et son) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 293.09 Tm (application \340 l'interpolation, Bulletin trimestriel de l'Institut des actuaires fran\347ais, 15) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 281.59 Tm (\(1905\), p. 81-92.Le Ferrand, Herv\351 \(2014\) Au sujet du math\351maticien Hermann Laurent \(1841-1908\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 270.09 Tm (2014. hal-01084722v1.Le Van-Lemesle, Lucette \(2004\) Le juste ou le riche.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 258.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 258.59 Tm (L'enseignement de l'\351conomie politique, 1815-1950, Paris, IGPDE/CHEFF, 2004.Marco, L. \(1997\) <<) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 247.09 Tm (Les faillites en France pendant la longue stagnation >>, dans Breton, Yves, Broder, Albert et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 235.59 Tm (Lutfalla, Michel \(dir.\), La longue stagnation en France.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 224.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 224.09 Tm (L'autre grande d\351pression, 1873-1897, Paris, Economica, 1997, p. 108-128.Mazliak, Laurent \(2015\)) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 212.59 Tm (Poincar\351's odds. in Duplantier, Bertrand \(ed.\) et al., Henri Poincar\351, 1912-2012.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 201.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 201.09 Tm (Musterle, Claude \(2016\) << Concerter >> l'\351conomie \340 la fran\347aise.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 189.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 189.59 Tm (Histoire de la r\351gulation de l'assurance vie, 1930-1950, m\351moire de master d'histoire, dir.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 178.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 178.09 Tm (Alain Chatriot et Nicolas Delalande, soutenu \340 Sciences Po le 3 juin 2016, IEP de Paris, chap. 1) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 166.59 Tm (: << L'av\350nement d'un nouvel ordre r\351gulateur, 1930-1940 >>, p. 25-70.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 155.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 155.09 Tm (Paulet, Georges \(1909\) Recueil de documents sur la pr\351voyance sociale.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 143.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 143.59 Tm (Rapports aux congr\350s internationaux des accidents du travail et des assurances sociales, Paris,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 132.09 Tm (Berger-Levrault, 1909.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 120.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 120.59 Tm (Petit, J. \(1934\) << L'assurance populaire en France >>, dans Transactions of the tenth) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 109.09 Tm (international congress of actuaries, Rome, 4th to 10th May 1934, vol.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 97.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 97.59 Tm (Pouillon, Fran\347ois \(2012\) Dictionnaire des orientalistes de langue fran\347aise, Karthala, 2012.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 86.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 86.09 Tm (Ritter, Jim \(2024\) Henri Eyraud, math\351maticien : une carri\350re forg\351e par la Grande Guerre.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 74.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 74.59 Tm (White, Eug\350ne \(1997\) << L'assurance vie am\351ricaine au XXe si\350cle >>, Risques.) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 9124 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 70.00 764.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 764.59 Tm (Les Cahiers de l'assurance, n\260 31, Assurances et soci\351t\351s industrielles, juillet-septembre 1997,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 753.09 Tm (p. 73-75.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 741.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 741.59 Tm (La compr\351hension de la faillite d'une compagnie d'assurance, ainsi que les solutions pour les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 730.09 Tm (\351viter, restent des ph\351nom\350nes peu compris.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 718.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 718.59 Tm (Dans le secteur priv\351, l'insolvabilit\351 peut \352tre due \340 une mauvaise gestion de l'entreprise, une) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 707.09 Tm (estimation erron\351e du risque, une conjoncture d\351favorable, ou bien \340 une \351volution de la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 695.59 Tm (l\351gislation et des proc\351dures.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 684.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 684.09 Tm (Dans l'Hexagone, ce n'est qu'au d\351but du XXe si\350cle qu'apparaissent les premiers) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 672.59 Tm (commissaires-contr\364leurs, fonctionnaires dont le r\364le est de contr\364ler et de surveiller les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 661.09 Tm (op\351rations d'assurance pour des risques identifi\351s par l'\311tat, principalement concernant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 649.59 Tm (l'assurance-vie \(Crinetz, 2000\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 638.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 638.09 Tm (Pour faire face au risque d'insolvabilit\351, Lundberg propose une approche diff\351rente du calcul) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 626.59 Tm (actuariel classique, reposant sur le principe de mutualisation.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 615.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 615.09 Tm (## 2 Le r\364le de l'ISFA dans les math\351matiques actuarielles en France ### La fondation de l'ISFA) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 603.59 Tm (\340 Lyon Au d\351but du XXe si\350cle, plusieurs personnalit\351s fran\347aises soulignent regarder) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 592.09 Tm (r\351guli\350rement la n\351cessit\351 de faire \351voluer les enseignements universitaires autour des sujets) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 580.59 Tm (d'assurances, faisant de ce sujet un d\351bat r\351current.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 569.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 569.09 Tm (Il faut dire qu'au d\351but du XXe si\350cle, la seule organisation habilit\351e \340 d\351cerner le titre) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 557.59 Tm (d'actuaire \351tait l'Institut des Actuaires Fran\347ais, cr\351\351 en 1890.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 546.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 546.09 Tm (Il est \340 noter que m\352me si Alfred Barriol professait un cours de calcul actuariel, ce dernier) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 534.59 Tm (n'\351tait pas sous la responsabilit\351 de l'institut.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 523.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 523.09 Tm (Maurice Bellom \(1865-1913\), polytechnicien \(X1884\), ing\351nieur des mines, et membre de l'IAF,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 511.59 Tm (consid\350re que ce compl\351ment institutionnel est indispensable.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 500.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 500.09 Tm (Puis, il serait une r\351ponse aux critiques qui ne manquent pas de se d\351velopper \340 l'encontre de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 488.59 Tm (l'institut, consid\351r\351 comme << scientiste >> et restrictif dans ses finalit\351s au sens o\371 elle ne) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 477.09 Tm (s'int\351resse pas aux enjeux sociaux et \351conomiques des assurances \(Bellom, 1906\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 465.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 465.59 Tm (La cr\351ation de l'ISFA fait face \340 de multiples critiques, quasi-corporatistes de membres de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 454.09 Tm (l'Institut des actuaires fran\347ais.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 442.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 442.59 Tm (En 1930, elle occupe une place centrale, voire h\351g\351monique dans la profession \(Armatte, 2016\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 431.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 431.09 Tm (Les critiques les plus fortes \340 l'\351gard de l'ISFA sont \351mises par Henri Auterbe \(1880-1969\),) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 419.59 Tm (secr\351taire g\351n\351ral de l'Institut des actuaires fran\347ais.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 408.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 408.09 Tm (Dans la parution du journal L'Argus du 8 juin 1930, il r\351pond \340 Anatole Weber, qui avait) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 396.59 Tm (lui-m\352me d\351fendu l'ISFA lors de L'Argus du 25 juin 1930, consid\351rant cette cr\351ation comme) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 385.09 Tm (regrettable \(Auterbe, 1930\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 373.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 373.59 Tm (Cette collection, distincte du Trait\351, est fond\351e par Borel en 1937 afin d'accueillir les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 362.09 Tm (travaux les plus novateurs consacr\351s aux math\351matiques du hasard \(comme ceux de Paul L\351vy\), l\340) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 350.59 Tm (o\371 le Trait\351 appara\356t d\351j\340 quelque peu d\351pass\351 \(L\351vy, 1970, Bustamante et al., 2015\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 339.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 339.09 Tm (\300 ma connaissance, il s'agit du premier ouvrage introduisant cette th\351orie en France, expliquant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 327.59 Tm (probablement le titre de l'ouvrage.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 316.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 316.09 Tm (Aux c\364t\351s de Jules Dubourdieu et de Maxime Malinski \(1907-1993\), il est aussi professeur) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 304.59 Tm (d'assurance \340 l'\311cole Nationale d'Assurances 2.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 293.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 293.09 Tm (Le lecteur int\351ress\351 pourra se faire un avis en examinant le tournant de Borel vers la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 281.59 Tm (probabilit\351s, qui avait eu une profonde influence sur Galbrun \(Callens, 1990\) ou \(Mazliak; Sage,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 270.09 Tm (2014\). \(ENA, rebaptis\351e ult\351rieurement ENAss\), \351cole cr\351\351e en 1946 afin de former des actuaires) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 258.59 Tm (par des enseignements dispens\351s au CNAM.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 247.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 247.09 Tm (N'ignorant pas les effets pervers de l'al\351a moral pouvant nuire \340 l'int\351r\352t collectif, il) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 235.59 Tm (propose le maintien d'une concurrence effective entre les compagnies, favorisant l'innovation et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 224.09 Tm (le d\351veloppement de techniques statistiques de plus en plus sophistiqu\351es.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 212.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 212.59 Tm (Il faut dire que les diff\351rences entre l'approche fran\347aise et anglo-saxonne des assurances sont) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 201.09 Tm (aussi marqu\351es, du c\364t\351 fran\347ais, par l'esprit de planification port\351 par les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 189.59 Tm (ing\351nieurs-\351conomistes issus du groupe X-Crise, qui domine la pens\351e de la reconstruction) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 178.09 Tm (d'apr\350s-guerre \(Dard, 1995\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 166.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 166.59 Tm (Du c\364t\351 des congr\350s internationaux des actuaires, les questions sont de plus en plus) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 155.09 Tm (monopolis\351es par l'assurance priv\351e.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 143.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 143.59 Tm (L'Institut des Actuaires Fran\347ais, s'alignant sur ce d\351veloppement, \351clipse l'aspect social des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 132.09 Tm (assurances.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 120.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 120.59 Tm (Ces d\351bats et enjeux sont plut\364t d\351battus du c\364t\351 de l'Organisation internationale du travail) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 109.09 Tm (\(OIT\) \(Armatte, 2024\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 97.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 97.59 Tm (Apr\350s la Seconde Guerre mondiale, la direction de la s\351curit\351 sociale est principalement tenue) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 86.09 Tm (par des communistes, maintenant une m\351fiance vis-\340-vis des travaux acad\351miques provenant de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 74.59 Tm (l'\351lite bourgeoise, tenant leurs distances avec l'am\351lioration des m\351canismes d'assurance) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 8878 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 80.00 764.59 Tm (publique \(Lengwiler, 2015\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 753.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 753.09 Tm (La carri\350re de Pierre Mass\351 refl\350te cette tension dans les diff\351rences d'approche des assurances) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 741.59 Tm (en France.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 730.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 730.09 Tm (Pourtant, Mass\351 anticipe certains concepts relevant du contr\364le optimal sous contrainte) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 718.59 Tm (al\351atoire, qui seront mobilis\351s en 3.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 707.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 707.09 Tm (Mentionnons aussi la cr\351ation du Centre d'\311tudes Sup\351rieures d'Assurances, en annexe de l'\311cole) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 695.59 Tm (libre des Sciences Politiques de Paris.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 684.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 684.09 Tm (Et est nomm\351 commissaire g\351n\351ral du Plan en 1959, et occupe cette fonction jusqu'en 1966.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 672.59 Tm (\351conomie math\351matique et en actuariat \340 partir des ann\351es 1950 \(Fleming et al., 2012\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 661.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 661.09 Tm (Face \340 ce contexte de reconstruction du pays, les \311tats-Unis observent une massification de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 649.59 Tm (l'assurance outre-Atlantique, notamment dans le cadre du d\351veloppement commercial.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 638.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 638.09 Tm (Ce d\351veloppement m\350ne \340 une forte \351l\351vation de leur niveau de vie, un fort dynamisme et une) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 626.59 Tm (consommation de masse cr\351ant une prosp\351rit\351 \351conomique sans pr\351c\351dent.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 615.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 615.09 Tm (La diffusion de ce mod\350le am\351ricain se propage jusque dans les sph\350res acad\351miques.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 603.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 603.59 Tm (Le colloque de Paris de 1952 illustre la mont\351e des id\351es de l'\351cole am\351ricaine face \340 l'\351cole) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 592.09 Tm (fran\347aise.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 580.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 580.59 Tm (Le CNRS lance aussi plusieurs programmes de colloques internationaux destin\351s \340 stimuler la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 569.09 Tm (recherche en France, le premier couvrant la p\351riode 1946-1949, un second la p\351riode 1950-1953.?) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 557.59 Tm (En 1952, Darmois organise \340 Paris le premier colloque international d'\351conom\351trie, s'appuyant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 546.09 Tm (sur le r\351seau du centre d'\351conom\351trie.? ; un second colloque suivra en 1955 \(Assous et al.,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 534.59 Tm (2024\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 523.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 523.09 Tm (Il est souvent consid\351r\351 comme un personnage visionnaire, en d'Allais >> \(Mongin, 2019\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 511.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 511.59 Tm (L'int\351r\352t de Mass\351 pour les travaux de Dubourdieu est attest\351 par une lettre adress\351e \340 Fr\351chet) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 500.09 Tm (le 27 novembre 1944, dans laquelle il indique avoir assist\351 \340 l'un de ses expos\351s consacr\351 \340 la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 488.59 Tm (th\351orie du risque.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 477.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 477.09 Tm (Ce travail marque un tournant de la discipline \351conomique \(Cot et al., avance sur son temps sur) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 465.59 Tm (le d\351veloppement de concepts \351conomiques.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 454.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 454.09 Tm (Reconnaissance tardive de l'importance de ses travaux, il re\347oit le prix de la Banque de Su\350de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 442.59 Tm (en m\351moire d'Alfred Nobel en 1988. 2006, D\374ppe, 2010\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 431.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 431.09 Tm (Mentionnons aussi le cas de l'actuaire Lucien F\351raud \(1899 - 1985\), entr\351 \340 l'\311cole Normale) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 419.59 Tm (Sup\351rieure en 1922, qui enseigna \340 l'ISFA entre 1941 et 1942, avant de poursuivre sa carri\350re \340) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 408.09 Tm (l'Universit\351 de Gen\350ve, o\371 il devient professeur ordinaire en 1955.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 396.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 396.59 Tm (F\351ron publie plusieurs articles dans le bulletin de l'ISFA en 1963 et 1964, consacr\351s \340) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 385.09 Tm (l'analyse de s\351ries temporelles \340 l'aide 12.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 373.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 373.59 Tm (Bien qu'il soit alors install\351 aux \311tats-Unis, cette contribution peut \352tre interpr\351t\351e comme un) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 362.09 Tm (geste de fid\351lit\351 envers l'ISFA. 14.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 350.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 350.59 Tm (Dans une lettre du 25 Septembre 1945, Choquet signale \340 Fr\351chet que les preuves d'Eyraud) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 339.09 Tm (concernant le th\351or\350me du continu sont erron\351es. de processus stochastiques ou \340 la production) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 327.59 Tm (optimale des entreprises en \351conomie stationnaire.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 316.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 316.09 Tm (Fonds d'archives Bernard Bru, IHP, Paris. le secteur de l'assurance automobile.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 304.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 304.59 Tm (Ainsi, en Italie, l'actuaire italien Bruno de Finetti, d\351j\340 intervenu lors du colloque de Paris) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 293.09 Tm (de 1952, adopte un crit\350re fond\351 sur la maximisation du capital de l'entreprise, ce qui conduit) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 281.59 Tm (\340 la d\351termination d'une politique optimale de versement de dividendes sous contrainte de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 270.09 Tm (contr\364le du risque de faillite \(De Finetti, 1957\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 258.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 258.59 Tm (Actuaires, statisticiens, \351conomistes face \340 l'assurance \(1870-1930\), logiques savantes et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 247.09 Tm (logiques professionnelles.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 235.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 235.59 Tm (Revue d'histoire des facult\351s de droit et de la science juridique.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 224.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 224.09 Tm (Ren\351 Risser \(1869-1958\) et Paul Razous \(1870-1961\), deux actuaires au service des lois sociales) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 212.59 Tm (traversent la Grande Guerre.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 201.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 201.09 Tm (\300 propos de la cr\351ation d'un Institut de science financi\350re et d'assurances par l'Universit\351 de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 189.59 Tm (Lyon.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 178.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 178.09 Tm (Aussi disponible \340 l'adresse : https://gallica.bnf.fr/ark:/12148/bpt6k6113574p/f37.item.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 166.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 166.59 Tm (Lettre au directeur de L'Argus, 8 juin 1930.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 155.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 155.09 Tm (Histoire des commissaires contr\364leurs des assurances.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 143.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 143.59 Tm (Dossier << Les assurances >>.DARD, Olivier, 1995.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 132.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 132.09 Tm (Publisher : Econometric Society.DEPOID, P., 1959.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 120.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 120.59 Tm (T. 36, p. 489-498.LENGWILER, Martin, 2015.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 109.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 109.09 Tm (Competing Globalizations : Controversies between Private and Social Insurance at International) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 97.59 Tm (Organizations, 1900-60.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 86.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 86.09 Tm (In : The Development of International Insurance.) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 8913 >>
+stream
+BT /F2 12.50 Tf 1 0 0 1 68.00 757.39 Tm (Annexe B - Retraits bruts d\351tect\351s \(extraits complets, non filtr\351s\)) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 740.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 740.59 Tm (Cette compagnie ayant \351t\351 supprim\351e en 1793, de m\352me que l'ensemble des \351tablissements) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 729.09 Tm (financiers, il fallut attendre 1819 IDHE.S, Universit\351 Paris 8. caroline.ehrhardt@univ-paris8.fr) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 717.59 Tm (La question de l'absence de circulation entre les savoirs probabilistes issus des milieux) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 706.09 Tm (savants et les pratiques des actuaires est ainsi soulign\351e par Lorraine DASTON, << Fitting) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 694.59 Tm (Numbers to the World : The Case of Probability Theory >>, dans William ASPRAY & Philip KITCHER) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 683.09 Tm (\(eds.\), History and Philosophy of Modern Mathematics, Minneapolis, University of Minnesota) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 671.59 Tm (Press, p. 221-237 et Lorraine DASTON, Classical Probability in the Enlightenment, Princeton,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 660.09 Tm (Princeton University Press, 1988.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 648.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 648.59 Tm (BELLHOUSE David R. \(2017\), Leases for Lives.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 637.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 637.09 Tm (La Statistique de la population, des origines \340 1914, Paris, Perrin, 1985, chap. 6\). pour que) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 625.59 Tm (renaissse le secteur, dans le sillage de l'autorisation accord\351e par Louis XVIII aux soci\351t\351s) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 614.09 Tm (anonymes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 602.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 602.59 Tm (En pratique, les demandes re\347ues \351taient consign\351es dans un << livre de propositions >> avant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 591.09 Tm (d'\352tre soumises \340 Duvillard, lequel transmettait le r\351sultat des calculs personnalis\351s et pr\351cis) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 579.59 Tm (\340 Compagnie royale d'assurances, Prospectus de l'\351tablissement des assurances sur la vie, Paris,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 568.09 Tm (impr. de Lottin l'a\356n\351 & Lottin de St Germain, 1788, p. 5.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 556.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 556.59 Tm (La table de mortalit\351 de Northampton, construite \340 partir des registres de bapt\352mes et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 545.09 Tm (d'enterrements d'une paroisse de cette ville, de m\352me que celle \351tablie par Richard Price) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 533.59 Tm (NICOLLET, Lettre \340 M.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 522.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 522.09 Tm (William MORGAN, The Doctrine of Annuities and Assurances on Lives and Survivorships stated and) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 510.59 Tm (explained, Londres, Cadell 1779 ; Abraham DE MOIVRE, Annuities on Lives: Second Edition,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 499.09 Tm (Plainer, Fuller, and More Correct than the Former.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 487.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 487.59 Tm (London: Woodfall, 1743. \(1723-1791\) en agr\351geant des donn\351es locales diverses, constituaient) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 476.09 Tm (ainsi des r\351f\351rence pour le calcul des tarifs des compagnies d'assurances du Royaume-Uni \340 la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 464.59 Tm (fin du XVIII$^{e}$ si\350cle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 453.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 453.09 Tm (En revanche, la mise en place des compagnies reposait de facto sur un travail de nature) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 441.59 Tm (math\351matique effectu\351 \340 partir des tables de mortalit\351, que ce soit par l'utilisation d'ouvrages) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 430.09 Tm (sp\351cialis\351s, par la mise en pratique de m\351thodes de calcul, ou par l'\351tablissement des calculs) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 418.59 Tm (eux-m\352mes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 407.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 407.09 Tm (Dans sa version initiale, le premier projet d'assurance sur la vie envisag\351 en France, r\351dig\351 en) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 395.59 Tm (1787 par Louis Francia de Beaufleury \(1746-1817\), \351tait ainsi fond\351 sur une table de << Buffon et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 384.09 Tm (Richard PRICE, Observations on Reversionary Payments, Londres, Cadell, 2\350me \351d. 1783.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 372.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 372.59 Tm (Compagnie royale d'assurance, op. cit., p. 11.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 361.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 361.09 Tm (S'agissant des tables de mortalit\351, Duvillard expliquait ainsi dans un document pr\351paratoire : <<) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 349.59 Tm (Il y a deux partis \340 prendre.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 338.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 338.09 Tm (Archives nationales, Administration du commerce et de l'industrie, F/12/798/C, << Observations) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 326.59 Tm (relatives au Bureau d'assurances sur la vie des hommes >>, p. 1.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 315.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 315.09 Tm (Ceci ne manqua pas d'inqui\351ter la Compagnie d'assurances g\351n\351rales, qui demanda \340 Nicollet, Maas) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 303.59 Tm (et Rodrigues de r\351aliser une \351tude d\351taill\351e des tarifs de la concurrence, afin de comprendre) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 292.09 Tm (les Voir par exemple \340 ce sujet l'ouvrage classique d'Alain DESROSIERES, La politique des grands) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 280.59 Tm (nombres.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 269.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 269.09 Tm (Ibid., p. 101. param\350tres et les hypoth\350ses sur lesquels reposaient les calculs.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 257.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 257.59 Tm (En janvier 1819, Joseph Fourier lut ainsi \340 l'Acad\351mie des Sciences un M\351moire sur la th\351orie) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 246.09 Tm (analytique des assurances, o\371 il s'int\351ressait aux conditions math\351matiques Archives Nationales) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 234.59 Tm (du monde du Travail, Compagnie d'assurances g\351n\351rales sur la vie des hommes, Proc\350s-verbaux du) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 223.09 Tm (conseil d'administration, 1996 96 M1, s\351ance 2 mars 1820.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 211.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 211.59 Tm (Archives parlementaires de 1800 \340 1860, recueil complet des d\351bats l\351gislatifs et politiques des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 200.09 Tm (chambres fran\347aises, 2$^{\350me}$ s\351rie, t. 25, p. 684. de l'assurance mutuelle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 188.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 188.59 Tm (De m\352me, au second semestre 1819, \340 la suite de la lecture de son travail sur les assurances,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 177.09 Tm (Fourier r\351digea deux notes sur le sujet \340 la demande du minist\350re de l'Int\351rieur, quelques mois,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 165.59 Tm (donc, apr\350s que ce dernier ait autoris\351 la mise en place des compagnies d'assurances sur la vie.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 154.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 154.09 Tm (Ce rapport, tr\350s critique, fut \351galement publi\351 dans le Moniteur universel - signe que) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 142.59 Tm (l'Acad\351mie, au-del\340 de son avis scientifique, entendait jouer un r\364le dans la modification de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 131.09 Tm (l'opinion publique sur les questions de pr\351voyance et Joseph FOURIER, << Extrait d'un m\351moire sur) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 119.59 Tm (la th\351orie analytique des assurances >>, Annales de Physiques et de Chimie, t. 10, 1819, p.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 108.09 Tm (177-189.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 96.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 96.59 Tm (IV, 1808-1811, p. 102 \(s\351ance du 12 septembre 1808\) et p. 447 \(s\351ance du 11 f\351vrier 1811\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 85.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 85.09 Tm (Ces deux notes sont conserv\351es dans les manuscrits de Fourier cit\351s pr\351c\351demment.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 73.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 73.59 Tm (VI, 1816-1819, p. 506\). notamment pr\351venir celle-ci des risques que faisaient courir \340 leurs) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 9160 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 80.00 764.59 Tm (souscripteurs des entreprises reposant sur des bases math\351matiques douteuses.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 753.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 753.09 Tm (Il ne semble pas que le projet ait \351t\351 suivi des faits cependant.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 741.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 741.59 Tm (Plusieurs math\351maticiens influents manifestaient un r\351el int\351r\352t pour le sujet, et des premiers) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 730.09 Tm (enseignements en la mati\350re \351taient lanc\351s dans des institutions de premier plan.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 718.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 718.59 Tm (Plus encore, apr\350s la controverse suscit\351e Comptes rendus hebdomadaires des s\351ances de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 707.09 Tm (l'Acad\351mie des sciences, t. 5, 1837, p. 276.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 695.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 695.59 Tm (D\351bats sur la statistique de population au xixe si\350cle en France et en Angleterre >>, Enqu\352te,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 684.09 Tm (vol. 5, 1997, p. 83-108. en 1836 \340 l'Acad\351mie des sciences par un m\351moire de Poisson sur la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 672.59 Tm (probabilit\351 des jugements, et qui rejaillit sur le calcul des probabilit\351s dans son ensemble,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 661.09 Tm (les recherches en probabilit\351s et statistiques ne firent clairement plus partie de celles par) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 649.59 Tm (lesquelles un math\351maticien pouvait esp\351rer lancer sa carri\350re savante.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 638.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 638.09 Tm (Sur ce point, on pourra consulter : Evelyne BARBIN, Yannick MAREC, << Les recherches sur la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 626.59 Tm (probabilit\351 des jugements de Simon-Denis Poisson >>, Histoire & Mesure, vol. 2, n\260 2, 1987, p.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 615.09 Tm (39-58.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 603.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 603.59 Tm (JONCKHEERE, Werner G., << La table de mortalit\351 de Duvillard >>, Population, vol. 20, n\260 5, 1965,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 592.09 Tm (p. 865-874.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 580.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 580.59 Tm (Les questions d'assurance, et notamment d'assurances sur la vie, prenaient une importance) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 569.09 Tm (croissante dans une soci\351t\351 en voie d'industrialisation et de financiarisation rapide, m\352me si) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 557.59 Tm (elle fut plus tardive en France qu'en Grande-Bretagne.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 546.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 546.09 Tm (En premier lieu, un d\351veloppement spectaculaire de la pr\351sence des probabilit\351s dans le champ) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 534.59 Tm (scientifique qui se traduisait par une approche \340 nouveaux frais de la question de la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 523.09 Tm (quantification scientifique du risque en soci\351t\351.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 511.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 511.59 Tm (Georges Paulet, cr\351ateur et premier directeur du service du Contr\364le, de 1899 \340 1911, sut, en) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 500.09 Tm (tant que directeur de l'assurance et de la pr\351voyance sociales "avec tact et mesure" \(pour) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 488.59 Tm (reprendre l'expression d'un assureur de l'\351poque\), donner \340 ce contr\364le un maximum) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 477.09 Tm (d'efficacit\351." Le texte l\351gislatif sur les assurances sur la vie de mars 1905 \351tait le premier) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 465.59 Tm (d'une s\351rie \(12 mai, 9 juin 1905, 22 et 25 juin 1906\) qui en deux ans installait une r\351gulation) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 454.09 Tm (de ces activit\351s.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 442.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 442.59 Tm (Armatte, Michel 2024\) << Ren\351 Risser \(1869-1958\) et Paul Razous \(1870-1961\), deux actuaires au) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 431.09 Tm (service des lois sociales traversent la Grande Guerre >>, Statistique et soci\351t\351, 12 | 1 | 2024) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 419.59 Tm (Bellom, Maurice \(1906\) L'assurance fran\347aise et son avenir. "Moniteur des Assurances" du 15) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 408.09 Tm (d\351cembre 1906 Brenner, Arthur \(1990\) \204Hirngespinste" oder moralische Pflicht?) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 396.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 396.59 Tm (Impossibles victimes, impossibles coupables, Presses universitaires de Rennes, 2009. 213-228) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 385.09 Tm (CRAG \(1907\) Compte-Rendu de l'A.G. du 17 janvier 1907, BIAF, 68, 1907, p.6 Crinetz, Michel) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 373.59 Tm (\(2000\) Histoire des commissaires-contr\364leurs des assurances.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 362.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 362.09 Tm (La jaune et la rouge, d\351cembre 2000. 9-13 Dell'Aglio, Luca et Giorgio Israel \(2010\)) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 350.59 Tm (Emmanuel-\311tienne Duvillard de Durand.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 339.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 339.09 Tm (Principes et formules de calcul des probabilit\351s pour assigner les limites des variations des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 327.59 Tm (\351v\351nements naturels \(1813\) \311dition critique comment\351e par Luca Dell'Aglio et Giorgio Israel,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 316.09 Tm (INED, 2010.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 304.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 304.59 Tm (Durand Antonin et Laurent Mazliak \(2011\) Revisiting the sources of Borel's interest in) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 293.09 Tm (probability: continued fractions, social involvement, Volterra's Prolusione.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 281.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 281.59 Tm (Histoire de la recherche contemporaine, V -1, 2016, 21-30.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 270.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 270.09 Tm (Hertz, S\351bastien \(1997\) Emil Julius Gumbel \(1891-1966\) et la statistique des extr\352mes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 258.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 258.59 Tm (Pr\351c\351d\351 de l'avant-propos au Tome vii de l'Encyclop\351die fran\347aise de Lucien Febvre et suivi de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 247.09 Tm (trois articles de Maurice Halbwachs, \311dition critique sous la direction de M.Jaisson et \311.Brian,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 235.59 Tm (Paris, \311ditions de l'Ined, collection Classiques de l'\351conomie et de la population, 2005,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 224.09 Tm (Laplace, Pierre Simon \(1812\) Th\351orie analytique des probabilit\351s.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 212.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 212.59 Tm (Au sujet du math\351maticien Hermann Laurent \(1841-1908\). 2014. hal-01084722v1 Mazliak, Laurent) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 201.09 Tm (\(2015\) Poincar\351's odds. in Duplantier, Bertrand \(ed.\) et al., Henri Poincar\351, 1912-2012.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 189.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 189.59 Tm (Pouillon, Fran\347ois \(2012\) Dictionnaire des orientalistes de langue fran\347aise, Karthala, 2012) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 178.09 Tm (Ritter, Jim \(2024\) Henri Eyraud, math\351maticien : une carri\350re forg\351e par la Grande Guerre.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 166.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 166.59 Tm (## 2 Le r\364le de l'ISFA dans les math\351matiques actuarielles en France ### La fondation de l'ISFA) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 155.09 Tm (\340 Lyon D\350s le d\351but du XXe si\350cle, plusieurs personnalit\351s fran\347aises avaient soulign\351 la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 143.59 Tm (n\351cessit\351 de faire \351voluer les enseignements universitaires autour des sujets d'assurances - la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 132.09 Tm (seule organisation habilit\351e \340 d\351cerner le titre d'actuaire \351tant l'Institut des Actuaires) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 120.59 Tm (Fran\347ais, cr\351\351 en 1890.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 109.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 109.09 Tm (Cette collection, distincte du Trait\351, est fond\351e par Borel en 1937 afin d'accueillir les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 97.59 Tm (travaux les plus novateurs consacr\351s 1.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 86.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 86.09 Tm (Disponible dans le Fonds Fr\351chet. aux math\351matiques du hasard \(comme ceux de Paul L\351vy\), l\340 o\371) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 74.59 Tm (le Trait\351 appara\356t d\351j\340 en voie d'\352tre d\351pass\351 \(L\351vy, 1970, Bustamante et al., 2015\).) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 8782 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 70.00 764.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 764.59 Tm ([...] je ne saurais en effet apporter \340 ce sujet plus de pr\351cision et de clart\351 que ne l'a fait) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 753.09 Tm (M.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 741.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 741.59 Tm (Le lecteur int\351ress\351 pourra se faire un avis en examinant le tournant de Borel vers la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 730.09 Tm (probabilit\351s, qui avait eu une profonde influence sur Galbrun \(Callens, 1990\) ou \(Mazliak; Sage,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 718.59 Tm (2014\). du premier ouvrage introduisant cette th\351orie en France, expliquant probablement le titre) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 707.09 Tm (de l'ouvrage.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 695.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 695.59 Tm (En vertu de la loi du 25 avril 1946 est cr\351\351e l'\311cole Nationale d'Assurances \(ENA, rebaptis\351e) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 684.09 Tm (ult\351rieurement ENAss\), destin\351e \340 former des actuaires par des enseignements dispens\351s au CNAM.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 672.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 672.59 Tm (Trois personnages assurent l'enseignement des assurances : Jules Dubourdieu et Jean Fourasti\351) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 661.09 Tm (\(ainsi que Maxime Malinski \(1907-1993\), dont le travail ne sera pas discut\351 ici\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 649.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 649.59 Tm (Fourasti\351 n'ignore cependant pas les effets pervers li\351s \340 l'al\351a moral, susceptibles de nuire \340) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 638.09 Tm (l'int\351r\352t collectif.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 626.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 626.59 Tm (Il met \351galement en garde contre le risque de n\351gliger la qualit\351 des services statistiques,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 615.09 Tm (condition indispensable 3.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 603.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 603.59 Tm (Mentionnons aussi la cr\351ation du Centre d'\311tudes Sup\351rieures d'Assurances, en annexe de l'\311cole) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 592.09 Tm (libre des Sciences Politiques de Paris. \340 l'\351tablissement d'une tarification aussi \351quitable que) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 580.59 Tm (possible.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 569.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 569.09 Tm (Des erreurs statistiques peuvent en effet conduire \340 des primes excessives, insuffisantes ou) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 557.59 Tm (instables.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 546.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 546.09 Tm (Pour l'\351conomiste, un des moyens de corriger ces d\351rives r\351side dans le maintien d'une) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 534.59 Tm (concurrence effective entre les compagnies, favorisant l'innovation et le d\351veloppement de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 523.09 Tm (techniques statistiques de plus en plus sophistiqu\351es.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 511.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 511.59 Tm (Si Fourasti\351 parle d'un retard fran\347ais, celui-ci peut toutefois \352tre interpr\351t\351 comme le) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 500.09 Tm (r\351sultat d'une opposition plus profonde entre le mod\350le anglo-saxon - auquel Fourasti\351 se) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 488.59 Tm (rattache largement - et le mod\350le fran\347ais, marqu\351 par l'esprit de planification port\351 par les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 477.09 Tm (ing\351nieurs-\351conomistes issus du groupe X-Crise, qui domine la pens\351e de la reconstruction) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 465.59 Tm (d'apr\350s-guerre \(Dard, 1995\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 454.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 454.09 Tm (Pourtant, Mass\351 anticipe certains concepts relevant du contr\364le optimal sous contraintes) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 442.59 Tm (al\351atoires, qui seront mobilis\351s, comme on le verra plus loin, en \351conomie math\351matique et en) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 431.09 Tm (actuariat \340 partir des ann\351es 1950 \(Fleming et al., 2012\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 419.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 419.59 Tm (Le CNRS lance aussi plusieurs programmes de colloques internationaux destin\351s \340 stimuler la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 408.09 Tm (recherche en France, le premier couvrant la p\351riode 1946-1949, un second la p\351riode 1950-1953.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 396.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 396.59 Tm (En 1952, Darmois organise \340 Paris le premier colloque international d'\351conom\351trie, s'appuyant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 385.09 Tm (sur le r\351seau 4.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 373.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 373.59 Tm (Et est nomm\351 commissaire g\351n\351ral du Plan en 1959, et occupe cette fonction jusqu'en 1966. 5.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 362.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 362.09 Tm (L'int\351r\352t de Mass\351 pour les travaux de Dubourdieu est attest\351 par une lettre adress\351e 7.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 350.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 350.59 Tm (Il est souvent consid\351r\351 comme un personnage visionnaire, en avance sur son temps sur le) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 339.09 Tm (d\351veloppement de concepts \351conomiques.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 327.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 327.59 Tm (Reconnaissance tardive de l'importance de ses travaux, il re\347oit le prix de la Banque de Su\350de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 316.09 Tm (en m\351moire d'Alfred Nobel en 1988. \340 Fr\351chet le 27 novembre 1944, dans laquelle il indique avoir) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 304.59 Tm (assist\351 \340 l'un de ses expos\351s consacr\351 \340 la th\351orie du risque.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 293.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 293.09 Tm (Ce travail marque un tournant de la discipline \351conomique \(Cot et al., 2006, D\374ppe, 2010\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 281.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 281.59 Tm (## 4 L'ISFA et l'\351conomie math\351matique ### Le colloque de Lyon de 1948 Nombre de travaux en) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 270.09 Tm (\351conomie \351mergent en France apr\350s la guerre, prenant ainsi le relais des recherches) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 258.59 Tm (outre-Atlantique.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 247.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 247.09 Tm (Archives Nationales, Site Pierrefite-sur-Seine, carton 19800284/101-102.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 235.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 235.59 Tm (Mentionnons aussi le cas de l'actuaire Lucien F\351raud \(1899 - 1985\), entr\351 \340 l'\311cole Normale) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 224.09 Tm (Sup\351rieure en 1922, qui enseigna \340 l'ISFA entre 1941 et 11.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 212.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 212.59 Tm (Bien qu'il soit alors install\351 aux \311tats-Unis, cette contribution peut \352tre interpr\351t\351e comme un) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 201.09 Tm (geste de fid\351lit\351 envers l'ISFA. 1942, avant de poursuivre sa carri\350re \340 l'Universit\351 de Gen\350ve,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 189.59 Tm (o\371 il devient professeur ordinaire en 1955.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 178.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 178.09 Tm (F\351ron publie plusieurs articles dans le bulletin de l'ISFA en 1963 et 1964, consacr\351s \340) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 166.59 Tm (l'analyse de s\351ries temporelles \340 l'aide de processus stochastiques ou \340 la production optimale) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 155.09 Tm (des entreprises en \351conomie stationnaire.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 143.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 143.59 Tm (Ce programme s'\351tend sur deux ann\351es : la premi\350re est consacr\351e au calcul des probabilit\351s et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 132.09 Tm (aux 13.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 120.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 120.59 Tm (Dans une lettre du 25 Septembre 1945, Choquet signale \340 Fr\351chet que les preuves d'Eyraud) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 109.09 Tm (concernant le th\351or\350me du continu sont erron\351es. 15.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 97.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 97.59 Tm (Flammarion.BELTRAN, Alain ; BUNGENER, Martine, 1987.) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 32 0 R >>
+endobj
+32 0 obj
+<< /Length 7923 >>
+stream
+BT /F2 12.50 Tf 1 0 0 1 68.00 757.39 Tm (Annexe C - Paires de phrases modifi\351es \(v1 -> v2\)) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 740.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 740.59 Tm (V1 : Quelques tentatives avaient \351t\351 faites en ce sens, la plus c\351l\350bre \351tant celle de la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 729.09 Tm (formule \351tablie par Abraham de Moivre \(1667-1754\) et reprise par William Morgan \(1750-1833\) pour) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 717.59 Tm (le calcul des rentes viag\350res.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 703.09 Tm (V2 : Quelques tentatives avaient \351t\351 faites en ce sens, la plus c\351l\350bre \351tant celle de la formule) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 691.59 Tm (\351tablie par Abraham de Moivre \(1667-1754\) et reprise NICOLLET, Lettre \340 M.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 677.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 677.09 Tm (V1 : \311dition scientifique par Nathalie Le Bouteillec et Jean-Marc Rohrbasser, Paris, INED,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 665.59 Tm (2017\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 651.09 Tm (V2 : \311dition scientifique par Nathalie Le Bouteillec et Jean-Marc Rohrbasser, Paris, INED, 2017\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 639.59 Tm (par William Morgan \(1750-1833\) pour le calcul des rentes viag\350res.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 625.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 625.09 Tm (V1 : Laplace d\351fendit \351galement les bienfaits des \351tablissements de pr\351voyance \340 la Chambre des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 613.59 Tm (pairs o\371 il si\351geait, en y r\351p\351tant exactement les m\352mes propos dans un discours destin\351 \340 faire) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 602.09 Tm (supprimer la loterie en 1819.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 587.59 Tm (V2 : Chambre des pairs o\371 il si\351geait, en y r\351p\351tant exactement les m\352mes propos dans un discours) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 576.09 Tm (destin\351 \340 faire supprimer la loterie en 1819.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 561.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 561.59 Tm (V1 : Voir \351galement Norbert MEUSNIER, << Sur l'enseignement des probabilit\351s et des statistiques) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 550.09 Tm (>>, Journal \351lectronique d'histoire des probabilit\351s et des statistiques, vol. 2, n\260 2, 2006) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 538.59 Tm (Oscar B.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 524.09 Tm (V2 : Voir \351galement Norbert MEUSNIER, << Sur l'enseignement des probabilit\351s et des statistiques >>,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 512.59 Tm (Journal \351lectronique d'histoire des probabilit\351s et des statistiques, vol. 2, n\260 2, 2006.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 498.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 498.09 Tm (V1 : La raison en \351tait quelque peu paradoxale : Joseph FOURIER, << Rapport sur les tontines >>,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 486.59 Tm (Proc\350s verbaux des s\351ances de l'Acad\351mie des sciences, t.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 472.09 Tm (V2 : Joseph FOURIER, << Rapport sur les tontines >>, Proc\350s verbaux des s\351ances de l'Acad\351mie des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 460.59 Tm (sciences, t.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 446.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 446.09 Tm (V1 : << Si des tables \351taient admises comme pr\351sentant avec un grand degr\351 de probabilit\351 les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 434.59 Tm (lois de la mortalit\351 en France, elles deviendraient bient\364t les bases d'une grande partie des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 423.09 Tm (sp\351culations fond\351es sur la dur\351e de la vie humaine; la masse d'int\351r\352ts qui s'engageraient sur) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 411.59 Tm (la foi de ces tables pourrait devenir immense, et dans cette masse se trouverait le patrimoine) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 400.09 Tm (de veuves et d'orphelins au moment o\371 le chef de la famille qui leur donnait, avec la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 388.59 Tm (subsistance, l'exemple du travail et de l'\351conomie, vient de leur \352tre enlev\351 par la mort: or,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 377.09 Tm (si la pratique venait \340 faire conna\356tre que ces tables manquent d'exactitude, l'autorit\351 qui les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 365.59 Tm (aurait recommand\351es, serait expos\351e au bl\342me et aux reproches de tous ceux qui auraient \351t\351) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 354.09 Tm (l\351s\351s par leur usage >>) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 339.59 Tm (V2 : La raison en \351tait quelque peu paradoxale: << Si des tables \351taient admises comme pr\351sentant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 328.09 Tm (avec un grand degr\351 de probabilit\351 les lois de la mortalit\351 en France, elles deviendraient bient\364t) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 316.59 Tm (les bases d'une grande partie des sp\351culations fond\351es sur la dur\351e de la vie humaine; la masse) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 305.09 Tm (d'int\351r\352ts qui s'engageraient sur la foi de ces tables pourrait devenir immense, et dans cette) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 293.59 Tm (masse se trouverait le patrimoine de veuves et d'orphelins au moment o\371 le chef de la famille qui) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 282.09 Tm (leur donnait, avec la subsistance, l'exemple du travail et de l'\351conomie, vient de leur \352tre) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 270.59 Tm (enlev\351 par la mort: or, si la pratique venait \340 faire conna\356tre que ces tables manquent) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 259.09 Tm (d'exactitude, l'autorit\351 qui les aurait recommand\351es, serait expos\351e au bl\342me et aux reproches de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 247.59 Tm (tous ceux qui auraient \351t\351 l\351s\351s par leur usage >>) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 233.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 233.09 Tm (V1 : L'\311tat et le public y voyaient un gage indispensable de succ\350s.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 218.59 Tm (V2 : L'\311tat et le public int\351ress\351 par les assurances y voyaient un gage indispensable de succ\350s.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 204.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 204.09 Tm (V1 : Archives nationales du monde du travail, Roubaix. - Compagnie d'assurances g\351n\351rales sur la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 192.59 Tm (vie des hommes - 1996 96 M1 : Proc\350s-verbaux du conseil d'administration, 20 juillet 1818-25) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 181.09 Tm (juin 1831. - 47 AQ 51: Rapports imprim\351s aux Assembl\351es g\351n\351rales des actionnaires, 1819-1832. -) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 169.59 Tm (Compagnie Royale d'assurances sur la vie des hommes - 1996 89 M1: Proc\350s-verbaux du conseil) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 158.09 Tm (d'administration, 7 juin 1830-18 janvier 1853.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 143.59 Tm (V2 : Archives nationales du monde du travail, Roubaix. - Compagnie d'assurances g\351n\351rales sur la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 132.09 Tm (vie des hommes - 1996 96 M1 : Proc\350s-verbaux du conseil d'administration, 20 juillet 1818-25 juin) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 120.59 Tm (1831. - 47 AQ 51: Rapports imprim\351s aux Assembl\351es g\351n\351rales des actionnaires, 1819-1832.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 106.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 106.09 Tm (V1 : Courtin \(dir.\), Encyclop\351die moderne, ou Dictionnaire abr\351g\351 des sciences, des lettres et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 94.59 Tm (des arts, t. 3, Paris, Bureau de l'encyclop\351die, 1824, p. 501-515 OLIVIER, Juste Paris en 1830.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 80.09 Tm (V2 : Courtin \(dir.\), Encyclop\351die moderne, ou Dictionnaire abr\351g\351 des sciences, des lettres et des) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 34 0 R >>
+endobj
+34 0 obj
+<< /Length 7860 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 68.00 764.59 Tm (arts, t. 3, Paris, Bureau de l'encyclop\351die, 1824, p. 501-515.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 750.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 750.09 Tm (V1 : Les combats d'Henri Galbrun \(1879-1940\) Laurent Mazliak) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 738.59 Tm (laurent.mazliak@sorbonne-universit\351.fr ## Introduction : Depuis longtemps, la formation des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 727.09 Tm (administrateurs en France \351tait centr\351e avant tout sur des \351tudes de droit et non sur des \351tudes) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 715.59 Tm (scientifiques.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 701.09 Tm (V2 : Les combats d'Henri Galbrun \(1879-1940\) Laurent Mazliak Sorbonne Universit\351, LPSM) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 689.59 Tm (laurent.mazliak@sorbonne-universit\351.fr ## Introduction : Depuis longtemps, la formation des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 678.09 Tm (administrateurs en France \351tait centr\351e avant tout sur des \351tudes de droit et non sur des \351tudes) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 666.59 Tm (scientifiques.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 652.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 652.09 Tm (V1 : Une conjonction de plusieurs facteurs allait justifier d'une \351volution rapide au d\351but du) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 640.59 Tm (20\350me si\350cle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 626.09 Tm (V2 : Une conjonction de plusieurs facteurs allait cependant justifier d'une \351volution rapide au) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 614.59 Tm (d\351but du 20\350me si\350cle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 600.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 600.09 Tm (V1 : On note que ce fut d'ailleurs moins pour des apports fondamentaux nouveaux que pour le fait) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 588.59 Tm (d'avoir amen\351 au premier plan cette mesure du risque comme un \351l\351ment central de la soci\351t\351) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 577.09 Tm (moderne et industrielle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 562.59 Tm (V2 : Ce qui s'av\351ra d\351cisif fut le fait d'avoir amen\351 au premier plan cette mesure du risque comme) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 551.09 Tm (un \351l\351ment central de la soci\351t\351 moderne et industrielle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 536.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 536.59 Tm (V1 : Quasiment au m\352me moment, le gouvernement fran\347ais lan\347ait une politique volontariste afin) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 525.09 Tm (de permettre un contr\364le plus strict des compagnies d'assurance.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 510.59 Tm (V2 : Quasiment au m\352me moment, bien que de fa\347on ind\351pendante, le gouvernement fran\347ais lan\347ait) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 499.09 Tm (une politique volontariste afin de permettre un contr\364le plus strict des compagnies d'assurance.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 484.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 484.59 Tm (V1 : Dans le collimateur du pouvoir se trouvaient sp\351cifiquement les compagnies d'assurance-vie) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 473.09 Tm (dont le fonctionnement opaque avait donn\351 lieu dans un pass\351 r\351cent \340 des escroqueries) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 461.59 Tm (gigantesques touchant les personnes \351conomiquement les plus modestes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 447.09 Tm (V2 : Dans le collimateur du pouvoir se trouvaient sp\351cifiquement les compagnies d'assurance-vie) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 435.59 Tm (dont le fonctionnement opaque avait donn\351 lieu dans un pass\351 r\351cent \340 des faillites et m\352me \340) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 424.09 Tm (quelques escroqueries retentissantes touchant les personnes \351conomiquement les plus modestes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 409.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 409.59 Tm (V1 : Une cons\351quence en \351tait l'absence quasiment compl\350te de lieux d'enseignement d'une) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 398.09 Tm (statistique math\351matique comme Borel la concevait, c'est-\340-dire appuy\351e sur des consid\351rations) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 386.59 Tm (probabilistes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 372.09 Tm (V2 : On note donc au d\351but du 20\350me si\350cle l'absence quasiment compl\350te de lieux d'enseignement) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 360.59 Tm (d'une statistique math\351matique comme Borel la concevait, c'est-\340-dire appuy\351e sur des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 349.09 Tm (consid\351rations probabilistes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 334.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 334.59 Tm (V1 : Le recrutement des commissaires contr\364leurs devait avoir lieu par concours mais pour) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 323.09 Tm (pouvoir d\351marrer imm\351diatement le service les premiers commissaires contr\364leurs furent nomm\351s) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 311.59 Tm (sur titres.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 297.09 Tm (V2 : Tenue \340 la Banque de France avec la collaboration du Comit\351 d'histoire de la Banque de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 285.59 Tm (France, sous la pr\351sidence de Fran\347ois Le recrutement des commissaires contr\364leurs devait avoir) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 274.09 Tm (lieu par concours mais pour pouvoir d\351marrer imm\351diatement le service les premiers commissaires) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 262.59 Tm (contr\364leurs furent nomm\351s sur titres.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 248.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 248.09 Tm (V1 : Il apparaissait en effet que depuis des d\351cennies des op\351rations d'assurances sur la vie) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 236.59 Tm (sans contr\364le avaient \351t\351 \340 l'origine d'une s\351rie d'escroqueries retentissantes. "L'\351chec d'une) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 225.09 Tm (Compagnie qui avait su attirer l'\351pargne la plus modeste, la Rente viag\350re, m\352l\351e \340 une affaire) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 213.59 Tm (financi\350re tr\350s connue, causa une vive inqui\351tude au sein de l'opinion publique; on se demandait) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 202.09 Tm (comment une Soci\351t\351 avait pu se cr\351er dans des conditions telles qu'aucune garantie n'existait) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 190.59 Tm (et fonctionner durant plusieurs ann\351es, sans mettre en \351veil l'autorit\351 charg\351e de parer aux) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 179.09 Tm (abus; on affirmait que la catastrophe qui ruinait d'humbles contractants n'aurait pu se) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 167.59 Tm (produire, si des mesures de contr\364le avaient pu \352tre mises en pratique" \(ibid\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 153.09 Tm (V2 : En plus des faillites proprement dites, il y eut aussi quelques escroqueries retentissantes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 141.59 Tm ("L'\351chec d'une Compagnie qui avait su attirer l'\351pargne la plus modeste, la Rente viag\350re, m\352l\351e \340) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 130.09 Tm (une affaire financi\350re tr\350s connue, causa une vive inqui\351tude au sein de l'opinion publique; on se) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 118.59 Tm (demandait comment une Soci\351t\351 avait pu se cr\351er dans des conditions telles qu'aucune garantie) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 107.09 Tm (n'existait et fonctionner durant plusieurs ann\351es, sans mettre en \351veil l'autorit\351 charg\351e de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 95.59 Tm (parer aux abus; on affirmait que la catastrophe qui ruinait d'humbles contractants n'aurait pu se) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 84.09 Tm (produire, si des mesures de contr\364le avaient pu \352tre mises en pratique" \(Lefort, p.12\).) Tj ET
+endstream
+endobj
+35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 36 0 R >>
+endobj
+36 0 obj
+<< /Length 8395 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 70.00 764.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 764.59 Tm (V1 : En fait, certaines compagnies \351trang\350res firent m\352me mine de se r\351jouir : ainsi la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 753.09 Tm (compagnie am\351ricaine "L'\311quitable" faisait remarquer dans ses observations qu'elle savait "ce) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 741.59 Tm (qu'on entend par contr\364le rigoureux [...] soumise depuis 43 ans d\351j\340 \340 la surveillance la plus) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 730.09 Tm (\351troite qui existe : celle exerc\351e par l'\311tat de New-York, son pays d'origine. \(...\) Le contr\364le) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 718.59 Tm (que se propos[ait] d'organiser la l\351gislation fran\347aise se juxtapos[ait] donc aux nombreux) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 707.09 Tm (contr\364les auxquels l'\311quitable [\351tait] soumise dans son pays d'origine." Apr\350s ces assauts de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 695.59 Tm (bonne volont\351, l'\311quitable avait tout de m\352me une requ\352te \340 faire passer : qu'on n'oblige pas) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 684.09 Tm (les compagnies \340 distribuer trop t\364t des dividendes...) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 669.59 Tm (V2 : En fait, certaines compagnies \351trang\350res firent m\352me mine de se r\351jouir : ainsi la compagnie) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 658.09 Tm (am\351ricaine "L'\311quitable" faisait remarquer dans ses observations \263) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 646.59 Tm (AN_C//7280_Projet_loi_1903_Surveillance_assurances_vie qu'elle savait "ce qu'on entend par) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 635.09 Tm (contr\364le rigoureux [...] soumise depuis 43 ans d\351j\340 \340 la surveillance la plus \351troite qui existe :) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 623.59 Tm (celle exerc\351e par l'\311tat de New-York, son pays d'origine. \(...\) Le contr\364le que se propos[ait]) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 612.09 Tm (d'organiser la l\351gislation fran\347aise se juxtapos[ait] donc aux nombreux contr\364les auxquels) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 600.59 Tm (l'\311quitable [\351tait] soumise dans son pays d'origine." Apr\350s ces assauts de bonne volont\351,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 589.09 Tm (l'\311quitable avait tout de m\352me une requ\352te \340 faire passer : qu'on n'oblige pas les compagnies \340) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 577.59 Tm (distribuer trop t\364t des dividendes...) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 563.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 563.09 Tm (V1 : Dans ce m\352me compte-rendu \(p.9\), le rapport moral pour l'ann\351e 1906 signale qu''un agr\351g\351) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 551.59 Tm (de math\351matiques, M.Galbrun, a bien voulu nous communiquer, et nous l'avons ins\351r\351 sans) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 540.09 Tm (h\351sitation [dans le bulletin], une \351tude sur "l'application de la m\351thode des moindres) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 528.59 Tm (carr\351s..." \300 la s\351ance suivante \(21 f\351vrier\), on annonce qu'un prix de 100 francs \340 \351t\351 attribu\351) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 517.09 Tm (\340 Galbrun pour sa remarquable "note sur l'ajustement de la table de mortalit\351".) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 502.59 Tm (V2 : Dans ce m\352me compte-rendu \(p.9\), le rapport moral pour l'ann\351e 1906 signale qu''un agr\351g\351 de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 491.09 Tm (math\351matiques, M.Galbrun, a bien voulu nous communiquer, et nous l'avons ins\351r\351 sans h\351sitation) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 479.59 Tm ([dans le bulletin], une \351tude sur "l'application de la m\351thode des moindres carr\351s..." \300 la s\351ance) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 468.09 Tm (suivante \(21 f\351vrier\), on annonce qu'un prix de 100 francs a \351t\351 attribu\351 \340 Galbrun pour sa) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 456.59 Tm (remarquable "note sur l'ajustement de la table de mortalit\351".) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 442.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 442.09 Tm (V1 : Il publia dans le bulletin des actuaires en 1910 un autre article \(Galbrun, 1910a\) assez) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 430.59 Tm (volumineux et technique concernant des estimations des probabilit\351s d'\351carts dans la loi des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 419.09 Tm (grands nombres.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 404.59 Tm (V2 : Il publia dans le bulletin des actuaires en 1910 un nouvel article \(Galbrun, 1910a\) assez) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 393.09 Tm (volumineux et technique concernant des estimations des probabilit\351s d'\351carts dans la loi des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 381.59 Tm (grands nombres.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 367.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 367.09 Tm (V1 : Galbrun fait le choix dans ses fascicules d'imposer d'embl\351e un jargon technique, mais) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 355.59 Tm (surtout les r\351sultats th\351oriques obtenus sont syst\351matiquement discut\351s au regard des conditions) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 344.09 Tm (pratiques ; en fournissant en outre des \351l\351ments tr\350s concrets sur les tables num\351riques) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 332.59 Tm (utilis\351es dans diff\351rents pays ou sur les l\351gislations en vigueur en France ou \340 l'\351tranger.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 318.09 Tm (V2 : Galbrun fait le choix dans ses fascicules d'imposer d'embl\351e un jargon technique, mais) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 306.59 Tm (surtout les r\351sultats th\351oriques obtenus sont syst\351matiquement discut\351s au regard des conditions) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 295.09 Tm (pratiques ; en fournissant en outre des \351l\351ments tr\350s concrets sur les tables Sur ces sujets voir) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 283.59 Tm (\(Musterle, 2016\), notamment le chapitre 1, " L'av\350nement d'un nouvel ordre r\351gulateur, 1930-1940',) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 272.09 Tm (p. 25-70. num\351riques utilis\351es dans diff\351rents pays ou sur les l\351gislations en vigueur en France) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 260.59 Tm (ou \340 l'\351tranger.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 246.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 246.09 Tm (V1 : Bd. 8/1990, 128-141 Bru, Bernard \(1994\) Dubourdieu, Jules \(1903-1986\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 231.59 Tm (V2 : Bru, Bernard \(1994\) Dubourdieu, Jules \(1903-1986\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 217.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 217.09 Tm (V1 : Bussi\350re, \311ric \(2015\) << Paribas ou l'impact de la guerre sur la strat\351gie d'une banque) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 205.59 Tm (d'affaires >>, Les banques fran\347aises et la Grande Guerre, Comit\351 pour l'histoire \351conomique et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 194.09 Tm (financi\350re de la France, 2015, p. 102-103 Bustamante, Martha-Cecilia, Matthias Cl\351ry et Laurent) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 182.59 Tm (Mazliak \(2015\) Le Trait\351 du calcul des probabilit\351s et de ses applications.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 168.09 Tm (V2 : Bussi\350re, \311ric \(2015\) << Paribas ou l'impact de la guerre sur la strat\351gie d'une banque) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 156.59 Tm (d'affaires >>, Les banques fran\347aises et la Grande Guerre, Comit\351 pour l'histoire \351conomique et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 145.09 Tm (financi\350re de la France, 2015, p. 102-103.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 130.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 130.59 Tm (V1 : \311tendue et limites d'un projet bor\351lien de grande envergure \(1921-1939\).\) North-West.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 116.09 Tm (V2 : \311tendue et limites d'un projet bor\351lien de grande envergure \(1921-1939\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 101.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 101.59 Tm (V1 : Ehrhardt, Caroline \(2022\) Ce que les math\351maticiens font aux assurances : le conseil des) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 90.09 Tm (math\351maticiens de la Compagnie d'assurances g\351n\351rales sur la vie des hommes \(1818-1823\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 75.59 Tm (V2 : Centaurus 53, No. 4, 306-332 \(2011\).Ehrhardt, Caroline \(2022\) Ce que les math\351maticiens font) Tj ET
+endstream
+endobj
+37 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 38 0 R >>
+endobj
+38 0 obj
+<< /Length 7613 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 68.00 764.59 Tm (aux assurances : le conseil des math\351maticiens de la Compagnie d'assurances g\351n\351rales sur la vie) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 753.09 Tm (des hommes \(1818-1823\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 738.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 738.59 Tm (V1 : # Le d\351veloppement des math\351matiques actuarielles en France au milieu du XX$^{e}$ si\350cle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 724.09 Tm (V2 : # Le d\351veloppement des math\351matiques actuarielles en France au milieu du XX$^{e}$ si\350cle :) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 712.59 Tm (entre tradition, innovation et dynamique internationale.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 698.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 698.09 Tm (V1 : Tout au long de l'article, j'ai propos\351 des cl\351s de compr\351hension pour \351clairer ce constat,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 686.59 Tm (qui renvoie de mani\350re r\351currente, \340 des degr\351s divers, aux r\351serves exprim\351es par les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 675.09 Tm (praticiens et les universitaires face \340 l'appropriation de nouveaux outils math\351matiques, per\347us) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 663.59 Tm (comme plus abstraits et plus complexes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 649.09 Tm (V2 : Tout au long de l'article, je propose des cl\351s de compr\351hension pour \351clairer ce constat, qui) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 637.59 Tm (renvoie de mani\350re r\351currente, \340 des degr\351s divers, aux r\351serves exprim\351es par les praticiens et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 626.09 Tm (les universitaires face \340 l'appropriation de nouveaux outils math\351matiques, per\347us comme plus) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 614.59 Tm (abstraits et plus complexes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 600.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 600.09 Tm (V1 : L'histoire de l'ISFA constitue ainsi un observatoire privil\351gi\351 pour analyser les relations) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 588.59 Tm (entre le monde acad\351mique, les entreprises d'assurance et l'\351volution de la th\351orie actuarielle) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 577.09 Tm (en France.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 562.59 Tm (V2 : L'histoire de l'institut constitue ainsi un observatoire privil\351gi\351 pour analyser les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 551.09 Tm (relations entre le monde acad\351mique, les entreprises d'assurance et l'\351volution de la th\351orie) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 539.59 Tm (actuarielle en France.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 525.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 525.09 Tm (V1 : Parmi les figures importantes de cette histoire, je m'attarde sur le parcours de l'actuaire) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 513.59 Tm (Jules Dubourdieu \(1903-1986\), h\351ritier du travail d'Henri Galbrun, que Mazliak a analys\351 dans le) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 502.09 Tm (chapitre pr\351c\351dent.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 487.59 Tm (V2 : Parmi les figures importantes de cette histoire, je m'attarde sur le parcours de l'actuaire) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 476.09 Tm (Jules Dubourdieu \(1903-1986\), h\351ritier du travail d'Henri Galbrun, que Laurent Mazliak a analys\351) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 464.59 Tm (dans le chapitre pr\351c\351dent.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 450.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 450.09 Tm (V1 : Toutefois, il cherche \340 proposer une << cartographie >> d'acteurs et de lieux de ce dialogue) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 438.59 Tm (entre math\351maticiens, actuaires et \351conomistes, mettant en \351vidence leurs liens personnels,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 427.09 Tm (intellectuels et institutionnels au milieu du XX$^{e}$ si\350cle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 412.59 Tm (V2 : Ce chapitre ne se veut pas exhaustif, mais cherche plut\364t \340 proposer une << cartographie >>) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 401.09 Tm (d'acteurs et de lieux de ce dialogue entre math\351maticiens, actuaires et \351conomistes, mettant en) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 389.59 Tm (\351vidence leurs liens personnels, intellectuels et institutionnels au milieu du XX$^{e}$ si\350cle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 375.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 375.09 Tm (V1 : Mazliak souligne le r\364le pris par Fr\351chet dans les questions d'assurance.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 360.59 Tm (V2 : Laurent Mazliak souligne le r\364le pris par Fr\351chet dans les questions d'assurance.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 346.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 346.09 Tm (V1 : On note comment les conceptions de Galbrun dans le Trait\351 de Borel \340 cet \351gard sont plus) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 334.59 Tm (sophistiqu\351es.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 320.09 Tm (V2 : On note comment les conceptions de Galbrun, dans le Trait\351 de Borel, sont \340 cet \351gard plus) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 308.59 Tm (sophistiqu\351es.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 294.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 294.09 Tm (V1 : Contrairement au calcul actuariel classique, l'approche d\351velopp\351e par Lundberg repose sur) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 282.59 Tm (le principe de mutualisation, qui consiste \340 << diluer >> le risque individuel d'un assur\351 dans) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 271.09 Tm (les r\351serves de l'entreprise, constitu\351es \340 partir de l'ensemble de la population assur\351e, dont) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 259.59 Tm (les membres subissent les risques \340 des moments diff\351rents.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 245.09 Tm (V2 : Ceci consiste \340 << diluer >> le risque individuel d'un assur\351 dans les r\351serves de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 233.59 Tm (l'entreprise, constitu\351es \340 partir de l'ensemble de la population assur\351e, dont les membres) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 222.09 Tm (subissent les risques \340 des moments diff\351rents.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 207.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 207.59 Tm (V1 : En avance sur son temps, la th\351orie de Lundberg demeure n\351anmoins marginale, en partie en) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 196.09 Tm (raison d'un manque de formalisation math\351matique.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 181.59 Tm (V2 : En avance sur son temps, la th\351orie de Lundberg demeure marginale en partie en raison d'un) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 170.09 Tm (manque de formalisation math\351matique.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 155.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 155.59 Tm (V1 : Le montant de chaque sinistre est mod\351lis\351 par une variable al\351atoire Xi, les Xi \351tant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 144.09 Tm (ind\351pendantes et identiquement distribu\351es, leur loi pouvant \352tre estim\351e \340 partir de donn\351es) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 132.59 Tm (statistiques.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 118.09 Tm (V2 : Le montant de chaque sinistre est mod\351lis\351 par une variable al\351atoire Xi - les Xi \351tant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 106.59 Tm (ind\351pendantes et identiquement distribu\351es - dont la loi peut \352tre estim\351e \340 partir de donn\351es) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 95.09 Tm (statistiques.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 80.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 80.59 Tm (V1 : Cram\351r montre alors que, sous certaines conditions, cette probabilit\351 admet une) Tj ET
+endstream
+endobj
+39 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 40 0 R >>
+endobj
+40 0 obj
+<< /Length 7900 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 80.00 764.59 Tm (approximation asymptotique de la forme ?\(u\) ~ e???, o\371 R, appel\351 coefficient d'ajustement, est) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 753.09 Tm (solution de l'\351quation $$\\mathbb{E}\(e^{RX}\) = 1 + \\frac{c}{\\lambda}$$ Malgr\351 la simplicit\351 du) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 741.59 Tm (mod\350le, ses conclusions correspondent \340 l'intuition : une compagnie d'assurances est d'autant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 730.09 Tm (moins expos\351e au risque de faillite qu'elle dispose d'un niveau de r\351serves initiales \351lev\351 u,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 718.59 Tm (que le montant des primes c est important, ou que la fr\351quence des sinistres 1/? est faible.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 704.09 Tm (V2 : Cram\351r montre alors que, sous certaines conditions, cette probabilit\351 admet une approximation) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 692.59 Tm (asymptotique de la forme $\\psi\(u\) \\approx e^{-Ru}$, o\371 $R$, appel\351 coefficient d'ajustement, est) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 681.09 Tm (solution de l'\351quation $$\\mathbb{E}\(e^{RX}\) = 1 + \\frac{c}{\\lambda}$$ Malgr\351 la simplicit\351 du) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 669.59 Tm (mod\350le, ses conclusions correspondent \340 l'intuition : une compagnie d'assurances est d'autant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 658.09 Tm (moins expos\351e au risque de faillite qu'elle dispose d'un niveau de r\351serves initiales \351lev\351 $u$,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 646.59 Tm (que le montant des primes $c$ est important, ou que la fr\351quence des sinistres $1/\\lambda$ est) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 635.09 Tm (faible.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 620.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 620.59 Tm (V1 : Les assur\351s ne subissant pas les sinistres simultan\351ment, le principe de mutualit\351 permet,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 609.09 Tm (en th\351orie, de r\351duire le montant des primes, sugg\351rant ainsi l'abandon d'une tarification) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 597.59 Tm (strictement proportionnelle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 583.09 Tm (V2 : Les assur\351s ne subissant pas les sinistres simultan\351ment, le principe de mutualit\351 permet, en) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 571.59 Tm (th\351orie, de r\351duire le montant des primes, sugg\351rant ainsi l'abandon de la m\351thode de tarification) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 560.09 Tm (\340 la proportionnelle.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 545.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 545.59 Tm (V1 : Par exemple, le math\351maticien Henri Poincar\351 \(1854-1912\) sugg\350re en 1906 la cr\351ation d'un) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 534.09 Tm (cours d'\351conomie politique math\351matique et d'application du calcul des probabilit\351s \340 la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 522.59 Tm (circulation des richesses \340 la facult\351 des sciences de Paris.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 508.09 Tm (V2 : Le math\351maticien Henri Poincar\351 \(1854-1912\) sugg\350re en 1906 la cr\351ation d'un cours d'\351conomie) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 496.59 Tm (politique math\351matique et d'application du calcul des probabilit\351s \340 la circulation des richesses) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 485.09 Tm (\340 la facult\351 des sciences de Paris.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 470.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 470.59 Tm (V1 : Il faut attendre les ann\351es 1920 pour que la situation change.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 456.09 Tm (V2 : Il faut attendre l'apr\350s-guerre pour que la situation change.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 441.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 441.59 Tm (V1 : L'institut repose sur une fondation financ\351e par 406 compagnies d'assurances, t\351moignant) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 430.09 Tm (d'un int\351r\352t marqu\351 du secteur - probablement port\351 par la r\351putation de Galbrun -, baptis\351e) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 418.59 Tm (fondation Augustin Cournot.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 404.09 Tm (V2 : Pourtant, l'institut repose sur une fondation financ\351e par 406 compagnies d'assurances,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 392.59 Tm (t\351moignant d'un int\351r\352t marqu\351 du secteur - probablement port\351 par la r\351putation de Galbrun -,) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 381.09 Tm (baptis\351e fondation Augustin Cournot.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 366.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 366.59 Tm (V1 : \300 partir de 1936, la plupart des articles des Annales portent sur l'actuariat et la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 355.09 Tm (statistique \(Hertz, 1997, p.122\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 340.59 Tm (V2 : Disponible dans le Fonds Fr\351chet. partir de 1936, la plupart des articles des Annales portent) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 329.09 Tm (sur l'actuariat et la statistique \(Hertz, 1997, p.122\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 314.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 314.59 Tm (V1 : Ce dernier, auteur de la pr\351face, reconna\356t d'ailleurs \340 demi-mot que la r\351ussite de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 303.09 Tm (l'ouvrage tient \340 l'usage de ces nouvelles techniques probabilistes.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 288.59 Tm (V2 : Ce dernier, auteur de la pr\351face, reconna\356t d'ailleurs \340 demi-mot que la r\351ussite de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 277.09 Tm (l'ouvrage tient \340 l'usage de ces nouvelles techniques probabilistes. [...] je ne saurais en effet) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 265.59 Tm (apporter \340 ce sujet plus de pr\351cision et de clart\351 que ne l'a fait M.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 251.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 251.09 Tm (V1 : L'analyse propos\351e par l'\351conomiste fran\347ais Jean Fourasti\351 \(1907-1990\), permet toutefois) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 239.59 Tm (d'\351clairer les raisons de cette situation sp\351cifique.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 225.09 Tm (V2 : L'analyse propos\351e par l'\351conomiste fran\347ais Jean Fourasti\351 \(1907-1990\), permet d'\351clairer) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 213.59 Tm (les raisons de cette situation sp\351cifique.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 199.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 199.09 Tm (V1 : Cette opposition appara\356t clairement \340 travers l'exemple de Pierre Mass\351, ancien \351l\350ve de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 187.59 Tm (l'\311cole polytechnique \(promotion 1916\), qui publie en 1946, la m\352me ann\351e que Fourasti\351, << Les) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 176.09 Tm (R\351serves et la r\351gulation de l'avenir dans la vie \351conomique >>.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 161.59 Tm (V2 : Ancien \351l\350ve de l'\311cole polytechnique \(promotion 1916\), qui publie en 1946, la m\352me ann\351e que) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 150.09 Tm (Fourasti\351, << Les R\351serves et la r\351gulation de l'avenir dans la vie \351conomique >>.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 135.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 135.59 Tm (V1 : Dans cet ouvrage, Fourasti\351 \351tablit un parall\350le entre les fluctuations de la production de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 124.09 Tm (richesses et le probl\350me du stockage optimal de r\351serves hydrauliques soumises \340 des al\351as) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 112.59 Tm (\351nerg\351tiques.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 98.09 Tm (V2 : Dans son ouvrage, Mass\351 \351tablit un parall\350le entre les fluctuations de la production de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 86.59 Tm (richesses et le probl\350me du stockage optimal de r\351serves hydrauliques soumises \340 des al\351as) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 75.09 Tm (\351nerg\351tiques.) Tj ET
+endstream
+endobj
+41 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 43 0 R /F2 44 0 R /F3 45 0 R >> >> /Contents 42 0 R >>
+endobj
+42 0 obj
+<< /Length 6954 >>
+stream
+BT /F1 9.30 Tf 1 0 0 1 70.00 764.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 764.59 Tm (V1 : C'est \340 cette occasion que Maurice Allais \(1911-2010\) formule sa critique d\351sormais c\351l\350bre) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 753.09 Tm (de l'utilit\351 esp\351r\351e, connue sous le nom de << paradoxe d'Allais >> \(Mongin, 2019\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 738.59 Tm (V2 : C'est \340 cette occasion que Maurice Allais \(1911-2010\)? formule sa critique d\351sormais c\351l\350bre) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 727.09 Tm (de l'utilit\351 esp\351r\351e, connue sous le nom de << paradoxe 6.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 712.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 712.59 Tm (V1 : Ing\351nieur-\351conomiste lui aussi, Pierre Mass\351 a l'occasion de pr\351senter une communication au) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 701.09 Tm (colloque de 1952, consacr\351e \340 la tarification optimale en situation de demande al\351atoire.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 686.59 Tm (V2 : Pierre Mass\351 a l'occasion de pr\351senter une communication au colloque de 1952, consacr\351e \340 la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 675.09 Tm (tarification optimale en situation de demande al\351atoire.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 660.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 660.59 Tm (V1 : Arrow et Debreu prouvent l'existence d'un 9.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 649.09 Tm (<https://www.nobelprize.org/prizes/economic-sciences/1983/debreu/biographical/> \351quilibre) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 637.59 Tm (concurrentiel, obtenu par un syst\350me de prix des titres financiers.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 623.09 Tm (V2 : Arrow et Debreu prouvent l'existence d'un \351quilibre concurrentiel, obtenu par un syst\350me de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 611.59 Tm (prix des titres financiers.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 597.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 597.09 Tm (V1 : Comme le montreront des d\351veloppements futurs, ce mod\350le constitue une \351tape majeure dans) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 585.59 Tm (l'int\351gration de la fonction sociale de l'assurance au coeur de l'\351conomie math\351matique et peut) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 574.09 Tm (\352tre vu comme un jalon conceptuel important - bien que rarement expliqu\351 en ces termes - dans la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 562.59 Tm (gen\350se des analyses ult\351rieures de la soci\351t\351 du risque \(Beck, 2001\).) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 548.09 Tm (V2 : Comme le montreront des d\351veloppements futurs, ce mod\350le constitue une \351tape majeure dans) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 536.59 Tm (l'int\351gration de la fonction sociale de l'assurance au coeur de l'\351conomie math\351matique et peut) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 525.09 Tm (\352tre vu comme un jalon conceptuel important - bien que rarement expliqu\351 en ces termes - dans la) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 513.59 Tm (gen\350se des analyses ult\351rieures de la soci\351t\351 du risque \(Beck, 2001\). 10.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 502.09 Tm (https://www.nobelprize.org/prizes/economic-sciences/1983/debreu/biographical/ # 4 L'ISFA et) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 490.59 Tm (l'\351conomie math\351matique ## Le colloque de Lyon de 1948 Nombre de travaux en \351conomie \351mergent en) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 479.09 Tm (France apr\350s la guerre, prenant ainsi le relais des recherches outre-Atlantique.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 464.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 464.59 Tm (V1 : Toutefois, comme il le reconna\356t lui-m\352me \340 la fin de sa communication au colloque de Lyon) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 453.09 Tm (de 1948,\271\271 ses recherches apparaissent d\351j\340 d\351pass\351es, les questions abord\351es ayant d\351j\340 \351t\351) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 441.59 Tm (trait\351es de mani\350re plus aboutie par d'autres \351conomistes, en particulier Allais.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 427.09 Tm (V2 : Archives Nationales, Site Pierrefite-sur-Seine, carton 19800284/101-102. comme il le) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 415.59 Tm (reconna\356t lui-m\352me \340 la fin de sa communication au colloque de Lyon de 1948, ses recherches) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 404.09 Tm (apparaissent d\351j\340 d\351pass\351es, les questions abord\351es ayant d\351j\340 \351t\351 trait\351es de mani\350re plus) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 392.59 Tm (aboutie par d'autres \351conomistes, en particulier Allais.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 378.09 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 378.09 Tm (V1 : Fonds d'archives Bernard Bru, IHP, Paris. principes fondamentaux des assurances, tandis que) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 366.59 Tm (la seconde porte sur les techniques de calcul des primes et des r\351serves.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 352.09 Tm (V2 : Ce programme s'\351tend sur deux ann\351es : la premi\350re est consacr\351e au calcul des probabilit\351s) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 340.59 Tm (et aux principes fondamentaux des assurances, tandis que la seconde porte sur les techniques de) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 329.09 Tm (calcul des primes et des r\351serves.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 314.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 314.59 Tm (V1 : Il m\350ne des travaux sur l'analyse multi-factorielle, qu'il mobilise pour r\351pondre au) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 303.09 Tm (probl\350me de tarification \340 la moyenne dans le secteur de l'assurance automobile.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 288.59 Tm (V2 : Il m\350ne des travaux sur l'analyse multi-factorielle, qu'il mobilise pour r\351pondre au probl\350me) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 277.09 Tm (de tarification \340 la moyenne dans 16.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 262.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 262.59 Tm (V1 : Springer International Publishing.DARD, Olivier, 1995.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 248.09 Tm (V2 : Springer International Publishing.CRINETZ, Michel, 2000.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 233.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 233.59 Tm (V1 : Publisher : International Statistical Institute \(ISI\), Wiley.DEPOID, Pierre, 1950.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 219.09 Tm (V2 : Publisher : International Statistical Institute \(ISI\), Wiley.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 204.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 204.59 Tm (V1 : T. 56, n\260 1, p. 89-97.LEBOISNE, Nicolas; EYRAUD-LOISEL, Anne, 2016.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 190.09 Tm (V2 : LEBOISNE, Nicolas; EYRAUD-LOISEL, Anne, 2016.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 70.00 175.59 Tm (-) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 80.00 175.59 Tm (V1 : Publisher : Springer.LOU\307\300, Francisco, 2007.) Tj ET
+BT /F1 9.30 Tf 1 0 0 1 68.00 161.09 Tm (V2 : Publisher : Springer.LOU\307\302, Francisco, 2007.) Tj ET
+endstream
+endobj
+43 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+44 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+45 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 46
+0000000000 65535 f 
+0000000026 00000 n 
+0000000075 00000 n 
+0000000264 00000 n 
+0000000419 00000 n 
+0000006769 00000 n 
+0000006924 00000 n 
+0000016041 00000 n 
+0000016196 00000 n 
+0000024466 00000 n 
+0000024622 00000 n 
+0000032697 00000 n 
+0000032854 00000 n 
+0000041988 00000 n 
+0000042145 00000 n 
+0000051364 00000 n 
+0000051521 00000 n 
+0000060687 00000 n 
+0000060844 00000 n 
+0000069975 00000 n 
+0000070132 00000 n 
+0000079659 00000 n 
+0000079816 00000 n 
+0000088993 00000 n 
+0000089150 00000 n 
+0000098081 00000 n 
+0000098238 00000 n 
+0000107204 00000 n 
+0000107361 00000 n 
+0000116574 00000 n 
+0000116731 00000 n 
+0000125566 00000 n 
+0000125723 00000 n 
+0000133699 00000 n 
+0000133856 00000 n 
+0000141769 00000 n 
+0000141926 00000 n 
+0000150374 00000 n 
+0000150531 00000 n 
+0000158197 00000 n 
+0000158354 00000 n 
+0000166307 00000 n 
+0000166464 00000 n 
+0000173471 00000 n 
+0000173569 00000 n 
+0000173672 00000 n 
+trailer
+<< /Size 46 /Root 1 0 R >>
+startxref
+173778
+%%EOF
