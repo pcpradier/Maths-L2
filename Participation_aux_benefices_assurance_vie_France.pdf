@@ -4,22 +4,22 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 6 >>
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R] /Count 7 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 15 0 R /F2 16 0 R /F3 17 0 R >> >> /Contents 4 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 17 0 R /F2 18 0 R /F3 19 0 R >> >> /Contents 4 0 R >>
 endobj
 4 0 obj
-<< /Length 11102 >>
+<< /Length 12067 >>
 stream
 BT /F2 14.50 Tf 1 0 0 1 56.00 771.39 Tm (Participation aux b\351n\351fices dans les contrats d'assurance-vie en France) Tj ET
-BT /F2 11.50 Tf 1 0 0 1 56.00 746.39 Tm (Base de donn\351es des politiques contractuelles - version 2) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 730.09 Tm (Date de constitution de la base : 7 d\351cembre 2026 \(rapport version 2, enrichie le 7 d\351cembre 2026\) Objet :) Tj ET
+BT /F2 11.50 Tf 1 0 0 1 56.00 746.39 Tm (Base de donn\351es des politiques contractuelles - version 3) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 730.09 Tm (Date de constitution de la base : 7 d\351cembre 2026 \(version 3, enrichie le 7 d\351cembre 2026\) Objet :) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 56.00 719.09 Tm (collationner, \340 partir des conditions g\351n\351rales \(CG\), notes d'information \(NI\) et documents d'information) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 56.00 708.09 Tm (\(DIC/DIS\) disponibles en ligne, les politiques de participation aux b\351n\351fices \(P&B\) des assureurs vie) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 56.00 697.09 Tm (exer\347ant en France. Corpus : 19 contrats ou supports de 17 entit\351s d'assurance. Champs de chaque fiche :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 686.09 Tm (document et sa date ; mode de calcul du montant global de la P&B ; crit\350res de r\351partition de la P&B entre) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 675.09 Tm (les assur\351s d'un m\352me contrat.) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 686.09 Tm (ann\351e de la police \(version du document\) ; mode de calcul du montant global de la P&B ; crit\350res de) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 675.09 Tm (r\351partition de la P&B entre les assur\351s d'un m\352me contrat.) Tj ET
 56.00 665.89 m 539.28 665.89 l 0.6 w S
 BT /F2 11.50 Tf 1 0 0 1 56.00 640.39 Tm (1. Cadre r\351glementaire) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 56.00 624.09 Tm (La participation aux b\351n\351fices des contrats en euros est encadr\351e par le Code des assurances :) Tj ET
@@ -40,223 +40,247 @@ BT /F1 8.80 Tf 1 0 0 1 67.00 511.09 Tm (Certains contrats vont au-del\340 du r\3
 BT /F1 8.80 Tf 1 0 0 1 67.00 500.09 Tm (redistribution \(90 %, 95 %, 100 %\), taux garanti plancher \(taux servi, taux technique\).) Tj ET
 56.00 490.89 m 539.28 490.89 l 0.6 w S
 BT /F2 11.50 Tf 1 0 0 1 56.00 465.39 Tm (2. Tableau comparatif synth\351tique) Tj ET
-BT /F2 7.30 Tf 1 0 0 1 58.00 450.59 Tm (Assureur) Tj ET
-BT /F2 7.30 Tf 1 0 0 1 151.54 450.59 Tm (Contrat / support) Tj ET
-BT /F2 7.30 Tf 1 0 0 1 281.45 450.59 Tm (Calcul du montant global) Tj ET
-BT /F2 7.30 Tf 1 0 0 1 411.37 450.59 Tm (R\351partition entre les assur\351s) Tj ET
-0.9 g 56.00 448.09 483.28 10.80 re f 0 g
-BT /F1 7.30 Tf 1 0 0 1 58.00 439.79 Tm (Abeille Vie \(contrat) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 430.99 Tm (AFER\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 439.79 Tm (AFER, Fonds Garanti euros cantonn\351) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 439.79 Tm (100 % des b\351n\351fices financiers) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 430.99 Tm (nets du canton, apr\350s) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 422.19 Tm (dotation/reprise PPB) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 439.79 Tm (Via taux servi sur le fonds ;) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 430.99 Tm (crit\350res au chap. 10 C de la) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 422.19 Tm (Notice) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 411.39 Tm (Allianz Vie) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 411.39 Tm (Retraite Invest4Life) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 411.39 Tm (Aucune P&B contractuelle \(contrat) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 402.59 Tm (UC\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 411.39 Tm (Sans objet) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 391.79 Tm (AXA France Vie) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 391.79 Tm (Coralis S\351lection \(Coralis Euro) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 382.99 Tm (Patrimoine\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 391.79 Tm (P&B avec revalorisation minimale) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 382.99 Tm (d\351finie annuellement) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 391.79 Tm (Via taux servi du support ;) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 382.99 Tm (articles d\351di\351s de la notice) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 372.19 Tm (Cardif \(BNP Paribas\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 372.19 Tm (Lucya Cardif) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 372.19 Tm (Fonds g\351n\351ral : pas de P&B) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 363.39 Tm (contractuelle ; UC : 100 % des) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 354.59 Tm (revenus distribu\351s) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 372.19 Tm (Art. 7.1 de la Notice \(non) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 363.39 Tm (chiffr\351\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 343.79 Tm (CNP Assurances \(La) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 334.99 Tm (Banque Postale\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 343.79 Tm (CNP One / CNP Patrimoine) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 343.79 Tm (Taux de P&B brut attribu\351 au 31/12) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 334.99 Tm (par CNP Assurances) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 343.79 Tm (Taux servi uniforme sur les) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 334.99 Tm (supports euros) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 324.19 Tm (Cr\351dit Agricole -) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 315.39 Tm (Predica) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 324.19 Tm (support euros \(DIS EuroCA2\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 324.19 Tm (P&B d\351termin\351e au 31/12 ;) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 315.39 Tm (r\351mun\351ration imm\351diate + PPB) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 324.19 Tm (Taux servi uniforme ; taux) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 315.39 Tm (interm\351diaire au prorata en cas de) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 306.59 Tm (sortie) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 295.79 Tm (Cr\351dit Mutuel - Ar\351as) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 286.99 Tm (Vie) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 295.79 Tm (Multisupport 3 \(CG\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 295.79 Tm (Minimaux r\351glementaires : >= 85 %) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 286.99 Tm (financier, >= 90 % technique \(art.) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 278.19 Tm (8-a\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 295.79 Tm (Art. 8-a du contrat \(r\351partition) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 286.99 Tm (au support euro\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 267.39 Tm (Generali France) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 267.39 Tm (Bourso Vie \(CG\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 267.39 Tm (Eurossima / Euro Exclusif : pas de) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 258.59 Tm (P&B contractuelle) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 267.39 Tm (Art. 16 << Attribution des) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 258.59 Tm (b\351n\351fices >> \(part redistribu\351e \340) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 249.79 Tm (l'Adh\351rent au titre de l'adh\351sion\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 238.99 Tm (GMF Vie) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 238.99 Tm (Altin\351o) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 238.99 Tm (100 % du solde du compte de) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 230.19 Tm (r\351sultats apr\350s >= 90 % du compte) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 221.39 Tm (financier) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 238.99 Tm (Int\351r\352ts suppl\351mentaires aux) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 230.19 Tm (adh\351sions en cours au 31/12 ;) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 221.39 Tm (int\351r\352ts garantis servis tous les) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 212.59 Tm (15 jours) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 201.79 Tm (Groupama Gan Vie) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 201.79 Tm (Groupama Modulation \(NI\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 201.79 Tm (Au moins la r\351glementation \(art.) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 192.99 Tm (6.2.2\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 201.79 Tm (Art. 6.2.2 de la notice) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 182.19 Tm (Harmonie Mutuelle) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 182.19 Tm (\311pargne Vie \(CG\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 182.19 Tm (P&B r\351glementaire, actif g\351n\351ral) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 173.39 Tm (\(art. 8\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 182.19 Tm (Art. 8.1 << Valorisation de) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 173.39 Tm (l'\351pargne en euros >>) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 162.59 Tm (Spirica \(Cr\351dit) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 153.79 Tm (Agricole\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 162.59 Tm (Linxea Spirit \(CG\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 162.59 Tm (>= 90 % du rendement net de la) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 153.79 Tm (gestion financi\350re et technique) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 162.59 Tm (Art. 12 des CG) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 142.99 Tm (Spirica) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 142.99 Tm (PER Eres \(CG\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 142.99 Tm (Fonds euros : pas de P&B) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 134.19 Tm (contractuelle \(art. 5.2.1\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 142.99 Tm (Art. 5.2.1 des CG) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 123.39 Tm (Macif Vie) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 123.39 Tm (Multi Vie \(NI juin 2026\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 123.39 Tm (>= 95 % des produits financiers) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 114.59 Tm (nets du canton << Euro principal) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 105.79 Tm (>>) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 123.39 Tm (Int\351r\352ts minima garantis servis) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 114.59 Tm (chaque jour ; int\351r\352ts) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 105.79 Tm (compl\351mentaires en fin d'ann\351e ;) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 96.99 Tm (PPB redistribu\351e aux contrats du) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 88.19 Tm (canton) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 77.39 Tm (Macif Vie) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 77.39 Tm (Macif \311pargne Vie \(NI juin 2026\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 77.39 Tm (>= 90 % des produits financiers) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 68.59 Tm (nets) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 77.39 Tm (R\351mun\351ration de l'\351pargne des) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 68.59 Tm (adh\351rents \(art. 11\)) Tj ET
+BT /F2 7.20 Tf 1 0 0 1 58.00 450.69 Tm (Assureur) Tj ET
+BT /F2 7.20 Tf 1 0 0 1 152.55 450.69 Tm (Ann\351e) Tj ET
+BT /F2 7.20 Tf 1 0 0 1 178.84 450.69 Tm (Contrat / support) Tj ET
+BT /F2 7.20 Tf 1 0 0 1 299.65 450.69 Tm (Calcul du montant global) Tj ET
+BT /F2 7.20 Tf 1 0 0 1 420.47 450.69 Tm (R\351partition entre les assur\351s) Tj ET
+0.9 g 56.00 448.19 483.28 10.70 re f 0 g
+BT /F1 7.20 Tf 1 0 0 1 58.00 439.99 Tm (Abeille Vie \(contrat) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 431.29 Tm (AFER\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 439.99 Tm (2024) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 439.99 Tm (AFER, Fonds Garanti euros) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 431.29 Tm (cantonn\351) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 439.99 Tm (100 % des b\351n\351fices financiers) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 431.29 Tm (nets du canton, apr\350s) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 422.59 Tm (dotation/reprise PPB) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 439.99 Tm (Via taux servi sur le fonds ;) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 431.29 Tm (crit\350res au chap. 10 C de la) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 422.59 Tm (Notice) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 411.89 Tm (Allianz Vie) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 411.89 Tm (2012) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 411.89 Tm (Retraite Invest4Life) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 411.89 Tm (Aucune P&B contractuelle) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 403.19 Tm (\(contrat UC\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 411.89 Tm (Sans objet) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 392.49 Tm (AXA France Vie) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 392.49 Tm (2025) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 392.49 Tm (Coralis S\351lection \(Coralis Euro) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 383.79 Tm (Patrimoine\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 392.49 Tm (P&B avec revalorisation minimale) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 383.79 Tm (d\351finie annuellement) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 392.49 Tm (Via taux servi du support ;) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 383.79 Tm (articles d\351di\351s de la notice) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 373.09 Tm (Cardif \(BNP Paribas\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 373.09 Tm (2025) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 373.09 Tm (Lucya Cardif) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 373.09 Tm (Fonds g\351n\351ral : pas de P&B) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 364.39 Tm (contractuelle ; UC : 100 % des) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 355.69 Tm (revenus distribu\351s) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 373.09 Tm (Art. 7.1 de la Notice \(non) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 364.39 Tm (chiffr\351\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 344.99 Tm (CNP Assurances \(La) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 336.29 Tm (Banque Postale\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 344.99 Tm (2026) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 344.99 Tm (CNP One / CNP Patrimoine) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 344.99 Tm (Taux de P&B brut attribu\351 au) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 336.29 Tm (31/12 par CNP Assurances) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 344.99 Tm (Taux servi uniforme sur les) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 336.29 Tm (supports euros) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 325.59 Tm (Cr\351dit Agricole -) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 316.89 Tm (Predica) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 325.59 Tm (2025) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 325.59 Tm (Support euros EuroCA2 \(DIS\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 325.59 Tm (P&B d\351termin\351e au 31/12 ;) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 316.89 Tm (r\351mun\351ration imm\351diate + PPB) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 325.59 Tm (Taux servi uniforme ; taux) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 316.89 Tm (interm\351diaire au prorata en cas) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 308.19 Tm (de sortie) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 297.49 Tm (Cr\351dit Mutuel - Ar\351as) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 288.79 Tm (Vie) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 297.49 Tm (s.d.) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 297.49 Tm (Multisupport 3 \(CG\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 297.49 Tm (Minimaux r\351glementaires : >= 85) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 288.79 Tm (% financier, >= 90 % technique) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 280.09 Tm (\(art. 8-a\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 297.49 Tm (Art. 8-a du contrat \(r\351partition) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 288.79 Tm (au support euro\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 269.39 Tm (Generali France) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 269.39 Tm (2025) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 269.39 Tm (Bourso Vie \(CG\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 269.39 Tm (Eurossima / Euro Exclusif : pas) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 260.69 Tm (de P&B contractuelle) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 269.39 Tm (Art. 16 << Attribution des) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 260.69 Tm (b\351n\351fices >> \(part redistribu\351e) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 251.99 Tm (\340 l'Adh\351rent au titre de) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 243.29 Tm (l'adh\351sion\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 232.59 Tm (GMF Vie) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 232.59 Tm (s.d.) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 232.59 Tm (Altin\351o) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 232.59 Tm (100 % du solde du compte de) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 223.89 Tm (r\351sultats apr\350s >= 90 % du) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 215.19 Tm (compte financier) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 232.59 Tm (Int\351r\352ts suppl\351mentaires aux) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 223.89 Tm (adh\351sions en cours au 31/12 ;) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 215.19 Tm (int\351r\352ts garantis servis tous) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 206.49 Tm (les 15 jours) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 195.79 Tm (Groupama Gan Vie) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 195.79 Tm (2024) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 195.79 Tm (Groupama Modulation \(NI\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 195.79 Tm (Au moins la r\351glementation \(art.) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 187.09 Tm (6.2.2\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 195.79 Tm (Art. 6.2.2 de la notice) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 176.39 Tm (Harmonie Mutuelle) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 176.39 Tm (s.d.) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 176.39 Tm (\311pargne Vie \(CG\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 176.39 Tm (P&B r\351glementaire, actif g\351n\351ral) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 167.69 Tm (\(art. 8\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 176.39 Tm (Art. 8.1 << Valorisation de) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 167.69 Tm (l'\351pargne en euros >>) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 156.99 Tm (Spirica \(Cr\351dit) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 148.29 Tm (Agricole\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 156.99 Tm (2018) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 156.99 Tm (Linxea Spirit \(CG\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 156.99 Tm (>= 90 % du rendement net de la) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 148.29 Tm (gestion financi\350re et technique) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 156.99 Tm (Art. 12 des CG) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 137.59 Tm (Spirica) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 137.59 Tm (2022) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 137.59 Tm (PER Eres \(CG\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 137.59 Tm (Fonds euros : pas de P&B) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 128.89 Tm (contractuelle \(art. 5.2.1\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 137.59 Tm (Art. 5.2.1 des CG) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 118.19 Tm (Macif Vie) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 118.19 Tm (2026) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 118.19 Tm (Multi Vie \(NI juin 2026\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 118.19 Tm (>= 95 % des produits financiers) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 109.49 Tm (nets du canton << Euro principal) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 100.79 Tm (>>) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 118.19 Tm (Int\351r\352ts minima garantis servis) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 109.49 Tm (chaque jour ; int\351r\352ts) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 100.79 Tm (compl\351mentaires en fin d'ann\351e ;) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 92.09 Tm (PPB redistribu\351e aux contrats du) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 83.39 Tm (canton) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 72.69 Tm (Macif Vie) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 72.69 Tm (2026) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 72.69 Tm (Macif \311pargne Vie \(NI juin 2026\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 72.69 Tm (>= 90 % des produits financiers) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 63.99 Tm (nets) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 72.69 Tm (R\351mun\351ration de l'\351pargne des) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 63.99 Tm (adh\351rents \(art. 11\)) Tj ET
 endstream
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 15 0 R /F2 16 0 R /F3 17 0 R >> >> /Contents 6 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 17 0 R /F2 18 0 R /F3 19 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 8532 >>
+<< /Length 9248 >>
 stream
-BT /F1 7.30 Tf 1 0 0 1 58.00 778.59 Tm (MAIF Vie) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 778.59 Tm (Assurance vie Responsable et) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 769.79 Tm (Solidaire \(NI\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 778.59 Tm (P&B sur compartiment euros \(art.) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 769.79 Tm (4\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 778.59 Tm (Art. 4 << La valorisation de votre) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 769.79 Tm (\351pargne >> \(p. 22\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 758.99 Tm (Matmut) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 758.99 Tm (Complice Vie) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 758.99 Tm (100 % du solde du compte de) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 750.19 Tm (participation aux r\351sultats) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 741.39 Tm (\(cr\351dit >= 90 % des r\351sultats) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 732.59 Tm (financiers\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 758.99 Tm (Distribution au sein de la) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 750.19 Tm (cat\351gorie de contrats du Fonds) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 741.39 Tm (G\351n\351ral) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 721.79 Tm (Suravenir \(Ark\351a\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 721.79 Tm (MonFinancier Retraite Vie \(CG\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 721.79 Tm (>= 90 % du solde cr\351diteur du) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 712.99 Tm (compte de r\351sultat, apr\350s taux) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 704.19 Tm (technique \(0,60 % max\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 721.79 Tm (Individuelle : prorata de la) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 712.99 Tm (provision math\351matique au 31/12 ;) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 704.19 Tm (collective : PPB ; prorata) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 695.39 Tm (temporis en sortie) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 58.00 684.59 Tm (Swiss Life France) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 684.59 Tm (SwissLife Strat\351gic Vie G\351n\351ration) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 151.54 675.79 Tm (\(DG\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 684.59 Tm (Aucune P&B contractuelle \(contrat) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 281.45 675.79 Tm (adoss\351 \340 des UC\)) Tj ET
-BT /F1 7.30 Tf 1 0 0 1 411.37 684.59 Tm (Sans objet) Tj ET
-56.00 664.29 m 539.28 664.29 l 0.6 w S
-BT /F2 11.50 Tf 1 0 0 1 56.00 638.79 Tm (3. Fiches d\351taill\351es par assureur) Tj ET
-BT /F2 10.00 Tf 1 0 0 1 56.00 621.29 Tm (3.1 Abeille Vie - contrat AFER) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 606.49 Tm (Document : documentation contractuelle du contrat AFER, \351dition novembre 2024 \(afer.fr\). Calcul du montant) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 595.49 Tm (global :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 581.49 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 581.49 Tm (<< Pour les droits exprim\351s en euros : le contrat pr\351voit une participation aux b\351n\351fices \351gale \340 100 % des) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 570.49 Tm (b\351n\351fices financiers nets du Fonds Garanti en euros cantonn\351, distribu\351e apr\350s dotation ou reprise) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 559.49 Tm (\351ventuelle \340 la provision pour participation aux b\351n\351fices. >>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 548.49 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 548.49 Tm (<< Pour les engagements donnant lieu \340 constitution d'une provision de diversification : le contrat pr\351voit) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 537.49 Tm (une affectation des r\351sultats \351gale \340 100 % du solde du compte de participation aux r\351sultats. >>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 526.49 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 526.49 Tm (Frais de gestion sur le Fonds Garanti : 0,475 %/an << de l'\351pargne constitu\351e apr\350s affectation de la) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 515.49 Tm (participation aux b\351n\351fices >>.) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 501.49 Tm (R\351partition entre les assur\351s :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 487.49 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 487.49 Tm (La P&B est distribu\351e par revalorisation du Fonds Garanti \(taux servi sur l'ann\351e\), donc au prorata de) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 476.49 Tm (l'\351pargne de chaque adh\351rent investi sur le fonds euros.) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 465.49 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 465.49 Tm (Les crit\350res de r\351partition d\351taill\351s figurent au chapitre 10 C de la Notice \(dotation/reprise de PPB ; <<) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 454.49 Tm (Fonds Garanti en euros cantonn\351 >> : << le principe du cantonnement [...] interdit tout transfert de) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 443.49 Tm (produits financiers vers les fonds propres de l'assureur >>\).) Tj ET
-BT /F2 10.00 Tf 1 0 0 1 56.00 428.29 Tm (3.2 Allianz Vie - Retraite Invest4Life) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 413.49 Tm (Document : dispositions g\351n\351rales valant note d'information, r\351f\351rence DPP 12-048, d\351cembre 2012) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 402.49 Tm (\(espaceclient.allianz.fr\). Calcul du montant global :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 388.49 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 388.49 Tm (<< S'agissant d'un contrat dont les droits sont exprim\351s en unit\351s de compte, il n'y a pas de participation) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 377.49 Tm (aux b\351n\351fices contractuelle pr\351vue. En cas de versement d'une rente viag\350re, celle-ci ne b\351n\351ficiera pas) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 366.49 Tm (d'une participation aux b\351n\351fices. >>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 352.49 Tm (R\351partition entre les assur\351s : sans objet \(contrat 100 % UC, aucune P&B\).) Tj ET
-BT /F2 10.00 Tf 1 0 0 1 56.00 337.29 Tm (3.3 AXA France Vie - Coralis S\351lection) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 322.49 Tm (Document : notice d'information du contrat Coralis S\351lection \(version en vigueur 2025 ; le site de) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 311.49 Tm (distribution AXA Thema bloque l'acc\350s automatis\351, extrait via miroir de distribution\). Calcul du montant) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 300.49 Tm (global :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 286.49 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 286.49 Tm (<< Le support en euros Coralis Euro Patrimoine b\351n\351ficiant d'une participation aux b\351n\351fices incluant une) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 275.49 Tm (revalorisation minimale d\351finie annuellement. >>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 261.49 Tm (R\351partition entre les assur\351s :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 247.49 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 247.49 Tm (La P&B est servie via le taux du support euros \(revalorisation minimale annuelle puis taux servi\), appliqu\351) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 236.49 Tm (uniform\351ment \340 l'\351pargne investie sur Coralis Euro Patrimoine ; les crit\350res d'affectation figurent aux) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 225.49 Tm (articles de la notice consacr\351s \340 la valorisation du support \(non reproduits dans l'extrait\).) Tj ET
-BT /F2 10.00 Tf 1 0 0 1 56.00 210.29 Tm (3.4 Cardif - Lucya Cardif) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 195.49 Tm (Document : notice du contrat Lucya Cardif, r\351f\351rence V.970-01, version publi\351e 2025-2026 \(lucya.com\). Calcul) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 184.49 Tm (du montant global :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 170.49 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 170.49 Tm (<< Pour le Fonds g\351n\351ral et les autres fonds en euros, le contrat ne pr\351voit pas de participation aux) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 159.49 Tm (b\351n\351fices contractuelle \(article 7.1.a de la Notice\). >>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 148.49 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 148.49 Tm (<< Pour les garanties exprim\351es en nombre d'unit\351s de compte, le contrat pr\351voit l'affectation aux contrats) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 137.49 Tm (de 100 % des revenus nets de frais distribu\351s par les actifs correspondants \(article 7.2.b\). >>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 123.49 Tm (R\351partition entre les assur\351s :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 109.49 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 109.49 Tm (Fonds euros : affectation d\351crite \340 l'article 7.1 de la Notice \(non reproduite dans l'extrait\) ; UC :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 98.49 Tm (affectation directe \340 chaque contrat des revenus distribu\351s par les actifs correspondants, au nombre) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 87.49 Tm (d'unit\351s d\351tenues.) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 778.69 Tm (MAIF Vie) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 778.69 Tm (2022) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 778.69 Tm (Assurance vie Responsable et) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 769.99 Tm (Solidaire \(NI\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 778.69 Tm (P&B sur compartiment euros \(art.) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 769.99 Tm (4\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 778.69 Tm (Art. 4 << La valorisation de) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 769.99 Tm (votre \351pargne >> \(p. 22\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 759.29 Tm (Matmut) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 759.29 Tm (s.d.) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 759.29 Tm (Complice Vie) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 759.29 Tm (100 % du solde du compte de) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 750.59 Tm (participation aux r\351sultats) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 741.89 Tm (\(cr\351dit >= 90 % des r\351sultats) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 733.19 Tm (financiers\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 759.29 Tm (Distribution au sein de la) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 750.59 Tm (cat\351gorie de contrats du Fonds) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 741.89 Tm (G\351n\351ral) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 722.49 Tm (Suravenir \(Ark\351a\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 722.49 Tm (s.d.) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 722.49 Tm (MonFinancier Retraite Vie \(CG\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 722.49 Tm (>= 90 % du solde cr\351diteur du) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 713.79 Tm (compte de r\351sultat, apr\350s taux) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 705.09 Tm (technique \(0,60 % max\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 722.49 Tm (Individuelle : prorata de la) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 713.79 Tm (provision math\351matique au 31/12) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 705.09 Tm (; collective : PPB ; prorata) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 696.39 Tm (temporis en sortie) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 58.00 685.69 Tm (Swiss Life France) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 152.55 685.69 Tm (2025) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 685.69 Tm (SwissLife Strat\351gic Vie) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 178.84 676.99 Tm (G\351n\351ration \(DG\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 685.69 Tm (Aucune P&B contractuelle) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 299.65 676.99 Tm (\(contrat adoss\351 \340 des UC\)) Tj ET
+BT /F1 7.20 Tf 1 0 0 1 420.47 685.69 Tm (Sans objet) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 660.69 Tm (L\351gende : << s.d. >> = document non dat\351 \(version en ligne au 7 d\351cembre 2026\). L'ann\351e indiqu\351e est celle de) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 649.69 Tm (la version de la police \(CG/NI/DIS\) consult\351e, pas n\351cessairement l'ann\351e de cr\351ation du contrat.) Tj ET
+56.00 640.49 m 539.28 640.49 l 0.6 w S
+BT /F2 11.50 Tf 1 0 0 1 56.00 614.99 Tm (3. Fiches d\351taill\351es par assureur) Tj ET
+BT /F2 10.00 Tf 1 0 0 1 56.00 597.49 Tm (3.1 Abeille Vie - contrat AFER) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 582.69 Tm (Ann\351e de la police \(version du document\) : 2024 \(\351dition novembre 2024\). Document : documentation) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 571.69 Tm (contractuelle du contrat AFER \(afer.fr\). Calcul du montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 557.69 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 557.69 Tm (<< Pour les droits exprim\351s en euros : le contrat pr\351voit une participation aux b\351n\351fices \351gale \340 100 % des) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 546.69 Tm (b\351n\351fices financiers nets du Fonds Garanti en euros cantonn\351, distribu\351e apr\350s dotation ou reprise) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 535.69 Tm (\351ventuelle \340 la provision pour participation aux b\351n\351fices. >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 524.69 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 524.69 Tm (<< Pour les engagements donnant lieu \340 constitution d'une provision de diversification : le contrat pr\351voit) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 513.69 Tm (une affectation des r\351sultats \351gale \340 100 % du solde du compte de participation aux r\351sultats. >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 502.69 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 502.69 Tm (Frais de gestion sur le Fonds Garanti : 0,475 %/an << de l'\351pargne constitu\351e apr\350s affectation de la) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 491.69 Tm (participation aux b\351n\351fices >>.) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 477.69 Tm (R\351partition entre les assur\351s :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 463.69 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 463.69 Tm (La P&B est distribu\351e par revalorisation du Fonds Garanti \(taux servi sur l'ann\351e\), donc au prorata de) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 452.69 Tm (l'\351pargne de chaque adh\351rent investi sur le fonds euros.) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 441.69 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 441.69 Tm (Les crit\350res de r\351partition d\351taill\351s figurent au chapitre 10 C de la Notice \(dotation/reprise de PPB ; <<) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 430.69 Tm (Fonds Garanti en euros cantonn\351 >> : << le principe du cantonnement [...] interdit tout transfert de) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 419.69 Tm (produits financiers vers les fonds propres de l'assureur >>\).) Tj ET
+BT /F2 10.00 Tf 1 0 0 1 56.00 404.49 Tm (3.2 Allianz Vie - Retraite Invest4Life) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 389.69 Tm (Ann\351e de la police : 2012 \(dispositions g\351n\351rales de d\351cembre 2012, r\351f. DPP 12-048\). Document : dispositions) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 378.69 Tm (g\351n\351rales valant note d'information \(espaceclient.allianz.fr\). Calcul du montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 364.69 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 364.69 Tm (<< S'agissant d'un contrat dont les droits sont exprim\351s en unit\351s de compte, il n'y a pas de participation) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 353.69 Tm (aux b\351n\351fices contractuelle pr\351vue. En cas de versement d'une rente viag\350re, celle-ci ne b\351n\351ficiera pas) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 342.69 Tm (d'une participation aux b\351n\351fices. >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 328.69 Tm (R\351partition entre les assur\351s : sans objet \(contrat 100 % UC, aucune P&B\).) Tj ET
+BT /F2 10.00 Tf 1 0 0 1 56.00 313.49 Tm (3.3 AXA France Vie - Coralis S\351lection) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 298.69 Tm (Ann\351e de la police : 2025 \(notice en vigueur 2025\). Document : notice d'information du contrat Coralis) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 287.69 Tm (S\351lection \(le site de distribution AXA Thema bloque l'acc\350s automatis\351, extrait via miroir de distribution\).) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 276.69 Tm (Calcul du montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 262.69 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 262.69 Tm (<< Le support en euros Coralis Euro Patrimoine b\351n\351ficiant d'une participation aux b\351n\351fices incluant une) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 251.69 Tm (revalorisation minimale d\351finie annuellement. >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 237.69 Tm (R\351partition entre les assur\351s :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 223.69 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 223.69 Tm (La P&B est servie via le taux du support euros \(revalorisation minimale annuelle puis taux servi\), appliqu\351) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 212.69 Tm (uniform\351ment \340 l'\351pargne investie sur Coralis Euro Patrimoine ; les crit\350res d'affectation figurent aux) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 201.69 Tm (articles de la notice consacr\351s \340 la valorisation du support \(non reproduits dans l'extrait\).) Tj ET
+BT /F2 10.00 Tf 1 0 0 1 56.00 186.49 Tm (3.4 Cardif - Lucya Cardif) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 171.69 Tm (Ann\351e de la police : 2025-2026 \(notice V.970-01, version publi\351e 2025-2026\). Document : notice du contrat) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 160.69 Tm (Lucya Cardif \(lucya.com\). Calcul du montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 146.69 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 146.69 Tm (<< Pour le Fonds g\351n\351ral et les autres fonds en euros, le contrat ne pr\351voit pas de participation aux) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 135.69 Tm (b\351n\351fices contractuelle \(article 7.1.a de la Notice\). >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 124.69 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 124.69 Tm (<< Pour les garanties exprim\351es en nombre d'unit\351s de compte, le contrat pr\351voit l'affectation aux contrats) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 113.69 Tm (de 100 % des revenus nets de frais distribu\351s par les actifs correspondants \(article 7.2.b\). >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 99.69 Tm (R\351partition entre les assur\351s :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 85.69 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 85.69 Tm (Fonds euros : affectation d\351crite \340 l'article 7.1 de la Notice \(non reproduite dans l'extrait\) ; UC :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 74.69 Tm (affectation directe \340 chaque contrat des revenus distribu\351s par les actifs correspondants, au nombre) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 63.69 Tm (d'unit\351s d\351tenues.) Tj ET
 endstream
 endobj
 7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 15 0 R /F2 16 0 R /F3 17 0 R >> >> /Contents 8 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 17 0 R /F2 18 0 R /F3 19 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 8157 >>
+<< /Length 8371 >>
 stream
 BT /F2 10.00 Tf 1 0 0 1 56.00 775.89 Tm (3.5 CNP Assurances - CNP One / CNP Patrimoine \(La Banque Postale\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 761.09 Tm (Document : document d'information cl\351, produit C7B, dat\351 du 16/09/2026 \(dic.cnp.fr\). Calcul du montant global) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 750.09 Tm (:) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 761.09 Tm (Ann\351e de la police : 2026 \(DIC du 16/09/2026\). Document : document d'information cl\351, produit C7B) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 750.09 Tm (\(dic.cnp.fr\). Calcul du montant global :) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 58.00 736.09 Tm (-) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 736.09 Tm (<< Le rendement du capital investi sur les supports en euros d\351pendra du taux de participation aux) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 725.09 Tm (b\351n\351fices brut qui pourra \352tre attribu\351 au 31 d\351cembre de chaque ann\351e par CNP Assurances, des frais sur) Tj ET
@@ -266,8 +290,8 @@ BT /F1 8.80 Tf 1 0 0 1 58.00 686.09 Tm (-) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 686.09 Tm (La P&B est attribu\351e annuellement au 31 d\351cembre sous forme d'un taux servi sur les supports euros \(CNP ONE) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 675.09 Tm (EUROS BPE, EUROS ENGAGEMENTS DURABLES\), appliqu\351 uniform\351ment \340 l'\351pargne investie sur chaque support.) Tj ET
 BT /F2 10.00 Tf 1 0 0 1 56.00 659.89 Tm (3.6 Cr\351dit Agricole Assurances - Predica) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 645.09 Tm (Document : document d'information sur le support en euros << EuroCA2 >>, dat\351 du 30/12/2025) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 634.09 Tm (\(priips.predica.com\). Calcul du montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 645.09 Tm (Ann\351e de la police : 2025 \(DIS du 30/12/2025\). Document : document d'information sur le support en euros <<) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 634.09 Tm (EuroCA2 >> \(priips.predica.com\). Calcul du montant global :) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 58.00 620.09 Tm (-) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 620.09 Tm (<< Le support en euros pr\351voit une distribution de la participation aux b\351n\351fices techniques et financiers) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 609.09 Tm (d\351termin\351e au 31 d\351cembre de chaque ann\351e. Celle-ci est affect\351e \340 la r\351mun\351ration imm\351diate des contrats) Tj ET
@@ -280,8 +304,8 @@ BT /F1 8.80 Tf 1 0 0 1 67.00 548.09 Tm (pleine qui est vers\351e au 31 d\351cemb
 BT /F1 8.80 Tf 1 0 0 1 67.00 537.09 Tm (d\351sinvestissement, Predica fixe un taux de r\351mun\351ration du support en euros au titre de la fraction d'ann\351e) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 526.09 Tm (>> \(prorata temporis en cas de sortie anticip\351e\).) Tj ET
 BT /F2 10.00 Tf 1 0 0 1 56.00 510.89 Tm (3.7 Cr\351dit Mutuel - Ar\351as Vie, contrat Multisupport 3) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 496.09 Tm (Document : conditions g\351n\351rales multisupport 3, r\351f\351rence V 025 BA 826, non dat\351e \(version en ligne,) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 485.09 Tm (areas.fr\). Calcul du montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 496.09 Tm (Ann\351e de la police : s.d. \(CG r\351f. V 025 BA 826, non dat\351e, version en ligne 2026\). Document : conditions) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 485.09 Tm (g\351n\351rales multisupport 3 \(areas.fr\). Calcul du montant global :) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 58.00 471.09 Tm (-) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 471.09 Tm (<< La participation aux b\351n\351fices pour une ann\351e ne peut \352tre inf\351rieure \340 85 % des r\351sultats financiers et) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 460.09 Tm (\340 90 % des r\351sultats techniques de cette m\352me ann\351e \(article 8-a\). >>) Tj ET
@@ -293,8 +317,8 @@ BT /F1 8.80 Tf 1 0 0 1 67.00 421.09 Tm (Les crit\350res d'affectation figurent \
 BT /F1 8.80 Tf 1 0 0 1 67.00 410.09 Tm (minimales des 8 premi\350res ann\351es y sont consultables\) ; la P&B porte sur le support euro et r\351mun\350re) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 399.09 Tm (l'\351pargne d\351tenue sur ce support \(partie de l'article non reproduite dans l'extrait\).) Tj ET
 BT /F2 10.00 Tf 1 0 0 1 56.00 383.89 Tm (3.8 Generali France - Bourso Vie) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 369.09 Tm (Document : notice d'information valant conditions g\351n\351rales, version 2025 \(generali.fr / boursorama.com\).) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 358.09 Tm (Calcul du montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 369.09 Tm (Ann\351e de la police : 2025 \(notice valant CG, version 2025\). Document : notice d'information valant conditions) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 358.09 Tm (g\351n\351rales \(generali.fr / boursorama.com\). Calcul du montant global :) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 58.00 344.09 Tm (-) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 344.09 Tm (<< Pour la partie des droits exprim\351s en euros, sur les fonds en euros Eurossima et Euro Exclusif, il n'est) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 333.09 Tm (pas pr\351vu de participation aux b\351n\351fices contractuelle. Les conditions d'affectation des b\351n\351fices) Tj ET
@@ -306,8 +330,8 @@ BT /F1 8.80 Tf 1 0 0 1 67.00 283.09 Tm (Glossaire du contrat : << Attribution de
 BT /F1 8.80 Tf 1 0 0 1 67.00 272.09 Tm (de l'adh\351sion. >> L'article 16 << Attribution des b\351n\351fices >> \(p. 28 de la notice\) d\351taille les crit\350res) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 261.09 Tm (\(non reproduit dans l'extrait\).) Tj ET
 BT /F2 10.00 Tf 1 0 0 1 56.00 245.89 Tm (3.9 GMF Vie - Altin\351o) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 231.09 Tm (Document : encadr\351 d'information et notice du contrat Altin\351o \(version en ligne, non dat\351e ; GMF Vie\). Calcul) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 220.09 Tm (du montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 231.09 Tm (Ann\351e de la police : s.d. \(encadr\351 d'information et notice non dat\351s, version en ligne 2026\). Document :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 220.09 Tm (encadr\351 d'information et notice du contrat Altin\351o \(GMF Vie\). Calcul du montant global :) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 58.00 206.09 Tm (-) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 206.09 Tm (<< Chaque 31 d\351cembre, la GMF Vie d\351termine le montant de la participation aux b\351n\351fices, \351gal \340 100 % du) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 195.09 Tm (solde du compte de r\351sultats \351tabli annuellement, apr\350s affectation de 90 %, au moins, du solde du compte) Tj ET
@@ -327,14 +351,14 @@ BT /F1 8.80 Tf 1 0 0 1 67.00 79.09 Tm (solde \(int\351r\352ts suppl\351mentaires
 endstream
 endobj
 9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 15 0 R /F2 16 0 R /F3 17 0 R >> >> /Contents 10 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 17 0 R /F2 18 0 R /F3 19 0 R >> >> /Contents 10 0 R >>
 endobj
 10 0 obj
-<< /Length 8370 >>
+<< /Length 8354 >>
 stream
 BT /F2 10.00 Tf 1 0 0 1 56.00 775.89 Tm (3.10 Groupama Gan Vie - Groupama Modulation) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 761.09 Tm (Document : note d'information Groupama Modulation, janvier 2024 \(groupama-fonds.webfg.net\). Calcul du montant) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 750.09 Tm (global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 761.09 Tm (Ann\351e de la police : 2024 \(note d'information de janvier 2024\). Document : note d'information Groupama) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 750.09 Tm (Modulation \(groupama-fonds.webfg.net\). Calcul du montant global :) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 58.00 736.09 Tm (-) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 736.09 Tm (<< Le contrat Groupama Modulation ne comporte pas de taux minimum garanti ni de garantie de fid\351lit\351. Il) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 725.09 Tm (n'est pas pr\351vu de participation aux b\351n\351fices contractuelle. La participation aux b\351n\351fices sera au moins) Tj ET
@@ -347,8 +371,8 @@ BT /F1 8.80 Tf 1 0 0 1 58.00 664.09 Tm (-) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 664.09 Tm (Les crit\350res d'affectation de la P&B \(r\351glementaire\) sont indiqu\351s \340 l'article 6.2.2 de la notice \(non) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 653.09 Tm (reproduit dans l'extrait\).) Tj ET
 BT /F2 10.00 Tf 1 0 0 1 56.00 637.89 Tm (3.11 Harmonie Mutuelle - \311pargne Vie) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 623.09 Tm (Document : conditions g\351n\351rales \311pargne Vie, non dat\351es \(version en ligne, harmonie-mutuelle.fr\). Calcul du) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 612.09 Tm (montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 623.09 Tm (Ann\351e de la police : s.d. \(CG non dat\351es, version en ligne 2026\). Document : conditions g\351n\351rales \311pargne Vie) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 612.09 Tm (\(harmonie-mutuelle.fr\). Calcul du montant global :) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 58.00 598.09 Tm (-) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 598.09 Tm (<< Pour la garantie exprim\351e en euros, le contrat pr\351voit l'application de la participation aux b\351n\351fices) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 587.09 Tm (r\351glementaire. Les conditions d'affectation des b\351n\351fices techniques et financiers de l'actif g\351n\351ral de) Tj ET
@@ -359,8 +383,8 @@ BT /F1 8.80 Tf 1 0 0 1 67.00 548.09 Tm (Article 8.1 << Valorisation de l'\351par
 BT /F1 8.80 Tf 1 0 0 1 67.00 537.09 Tm (dynamisation des plus-values : transfert automatique de la participation aux b\351n\351fices distribu\351e du) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 526.09 Tm (support en euros vers un ou des supports en unit\351s de compte >>.) Tj ET
 BT /F2 10.00 Tf 1 0 0 1 56.00 510.89 Tm (3.12 Spirica \(Cr\351dit Agricole Assurances\) - Linxea Spirit) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 496.09 Tm (Document : conditions g\351n\351rales LINXEA Spirit, r\351f\351rence CG1145 du 01/09/2018 \(d\351p\364t linxea.com, mis \340 jour) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 485.09 Tm (avril 2024\). Calcul du montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 496.09 Tm (Ann\351e de la police : 2018 \(CG1145 du 01/09/2018, d\351p\364t mis \340 jour avril 2024\). Document : conditions) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 485.09 Tm (g\351n\351rales LINXEA Spirit \(linxea.com\). Calcul du montant global :) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 58.00 471.09 Tm (-) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 471.09 Tm (<< Pour la part des garanties exprim\351e en euros, l'adh\351sion pr\351voit une participation aux b\351n\351fices au) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 460.09 Tm (moins \351gale \340 90 % du rendement net r\351alis\351 par la gestion financi\350re et technique. >>) Tj ET
@@ -370,240 +394,245 @@ BT /F1 8.80 Tf 1 0 0 1 67.00 432.09 Tm (Les conditions d'affectation sont pr\351
 BT /F1 8.80 Tf 1 0 0 1 67.00 421.09 Tm (b\351n\351fices >> des Conditions G\351n\351rales \(non reproduit dans l'extrait\) ; la P&B r\351mun\350re la part des) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 67.00 410.09 Tm (garanties exprim\351e en euros de chaque adh\351sion.) Tj ET
 BT /F2 10.00 Tf 1 0 0 1 56.00 394.89 Tm (3.13 Spirica - PER Eres) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 380.09 Tm (Document : conditions g\351n\351rales du PER Eres, du 01/10/2022 \(gpm.fr\). Calcul du montant global :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 366.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 366.09 Tm (<< Pour la part des garanties exprim\351e en euros, le Contrat ne pr\351voit pas de Participation aux b\351n\351fices) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 355.09 Tm (contractuelle. Les conditions d'affectation des b\351n\351fices techniques et financiers sont pr\351cis\351es \340) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 344.09 Tm (l'article 5.2.1 des Conditions G\351n\351rales. >>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 333.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 333.09 Tm (<< Pour la part des garanties exprim\351e en unit\351s de compte, il n'y a pas de Participation aux b\351n\351fices) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 322.09 Tm (contractuelle sauf pour les Supports \340 distribution de dividendes, pour lesquels en principe 100 % des) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 311.09 Tm (dividendes sont vers\351s sur votre Adh\351sion \(article 5.2.2\). >>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 297.09 Tm (R\351partition entre les assur\351s :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 283.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 283.09 Tm (Article 5.2.1 << Le Fonds en euros >> \(non reproduit dans l'extrait\) ; supports \340 dividendes : affectation) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 272.09 Tm (directe de 100 % des dividendes \340 l'adh\351sion.) Tj ET
-BT /F2 10.00 Tf 1 0 0 1 56.00 256.89 Tm (3.14 Macif Vie - Multi Vie) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 242.09 Tm (Document : note d'information du contrat Multi Vie, juin 2026 \(macif.fr\). Calcul du montant global :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 228.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 228.09 Tm (<< Le contrat pr\351voit une participation aux b\351n\351fices. En phase d'\351pargne, Macif Vie s'engage \340 distribuer) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 217.09 Tm (annuellement au moins 95 % des produits financiers nets du support en euros avant pr\351l\350vement du) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 206.09 Tm (financement de la garantie d\351c\350s au contrat Multi Vie et aux autres contrats du canton "Euro principal". >>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 195.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 195.09 Tm (<< Macif Vie s'engage \340 redistribuer chaque ann\351e aux adh\351rents au moins 95 % des r\351sultats financiers nets) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 184.09 Tm (engendr\351s dans l'exercice par les actifs. >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 380.09 Tm (Ann\351e de la police : 2022 \(CG du 01/10/2022\). Document : conditions g\351n\351rales du PER Eres \(gpm.fr\). Calcul du) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 369.09 Tm (montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 355.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 355.09 Tm (<< Pour la part des garanties exprim\351e en euros, le Contrat ne pr\351voit pas de Participation aux b\351n\351fices) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 344.09 Tm (contractuelle. Les conditions d'affectation des b\351n\351fices techniques et financiers sont pr\351cis\351es \340) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 333.09 Tm (l'article 5.2.1 des Conditions G\351n\351rales. >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 322.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 322.09 Tm (<< Pour la part des garanties exprim\351e en unit\351s de compte, il n'y a pas de Participation aux b\351n\351fices) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 311.09 Tm (contractuelle sauf pour les Supports \340 distribution de dividendes, pour lesquels en principe 100 % des) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 300.09 Tm (dividendes sont vers\351s sur votre Adh\351sion \(article 5.2.2\). >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 286.09 Tm (R\351partition entre les assur\351s :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 272.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 272.09 Tm (Article 5.2.1 << Le Fonds en euros >> \(non reproduit dans l'extrait\) ; supports \340 dividendes : affectation) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 261.09 Tm (directe de 100 % des dividendes \340 l'adh\351sion.) Tj ET
+BT /F2 10.00 Tf 1 0 0 1 56.00 245.89 Tm (3.14 Macif Vie - Multi Vie) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 231.09 Tm (Ann\351e de la police : 2026 \(note d'information de juin 2026\). Document : note d'information du contrat Multi) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 220.09 Tm (Vie \(macif.fr\). Calcul du montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 206.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 206.09 Tm (<< Le contrat pr\351voit une participation aux b\351n\351fices. En phase d'\351pargne, Macif Vie s'engage \340 distribuer) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 195.09 Tm (annuellement au moins 95 % des produits financiers nets du support en euros avant pr\351l\350vement du) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 184.09 Tm (financement de la garantie d\351c\350s au contrat Multi Vie et aux autres contrats du canton "Euro principal". >>) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 58.00 173.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 173.09 Tm (<< Le principe du cantonnement des actifs interdit tout transfert de produits financiers vers les fonds) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 162.09 Tm (propres de l'assureur ou vers d'autres actifs cantonn\351s >> ; gestion paritaire avec les repr\351sentants des) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 151.09 Tm (adh\351rents.) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 137.09 Tm (R\351partition entre les assur\351s \(article 11.1\) :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 123.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 123.09 Tm (<< Ces r\351sultats financiers sont affect\351s : \340 la r\351mun\351ration de l'\351pargne des adh\351rents : par les) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 112.09 Tm (\351ventuels int\351r\352ts minimums garantis servis chaque jour, \351ventuellement par les int\351r\352ts compl\351mentaires) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 101.09 Tm (servis en fin d'ann\351e ou en cas de cl\364ture du contrat ou du support en euros ; \340 la garantie d\351c\350s vers\351e) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 90.09 Tm (au\(x\) b\351n\351ficiaire\(s\) ; \340 la provision pour participation aux b\351n\351fices afin d'\352tre redistribu\351s) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 79.09 Tm (ult\351rieurement aux contrats du canton "Euro principal". >>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 68.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 68.09 Tm (Concr\350tement : capitalisation journali\350re au taux minimum garanti \(prorata temporis de fait pour toute) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 173.09 Tm (<< Macif Vie s'engage \340 redistribuer chaque ann\351e aux adh\351rents au moins 95 % des r\351sultats financiers nets) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 162.09 Tm (engendr\351s dans l'exercice par les actifs. >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 151.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 151.09 Tm (<< Le principe du cantonnement des actifs interdit tout transfert de produits financiers vers les fonds) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 140.09 Tm (propres de l'assureur ou vers d'autres actifs cantonn\351s >> ; gestion paritaire avec les repr\351sentants des) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 129.09 Tm (adh\351rents.) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 115.09 Tm (R\351partition entre les assur\351s \(article 11.1\) :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 101.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 101.09 Tm (<< Ces r\351sultats financiers sont affect\351s : \340 la r\351mun\351ration de l'\351pargne des adh\351rents : par les) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 90.09 Tm (\351ventuels int\351r\352ts minimums garantis servis chaque jour, \351ventuellement par les int\351r\352ts compl\351mentaires) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 79.09 Tm (servis en fin d'ann\351e ou en cas de cl\364ture du contrat ou du support en euros ; \340 la garantie d\351c\350s vers\351e) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 68.09 Tm (au\(x\) b\351n\351ficiaire\(s\) ; \340 la provision pour participation aux b\351n\351fices afin d'\352tre redistribu\351s) Tj ET
 endstream
 endobj
 11 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 15 0 R /F2 16 0 R /F3 17 0 R >> >> /Contents 12 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 17 0 R /F2 18 0 R /F3 19 0 R >> >> /Contents 12 0 R >>
 endobj
 12 0 obj
-<< /Length 8540 >>
+<< /Length 8333 >>
 stream
-BT /F1 8.80 Tf 1 0 0 1 67.00 777.09 Tm (entr\351e/sortie en cours d'ann\351e\), puis int\351r\352ts compl\351mentaires uniformes en fin d'ann\351e, la PPB \351tant) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 766.09 Tm (mutualis\351e au niveau du canton.) Tj ET
-BT /F2 10.00 Tf 1 0 0 1 56.00 750.89 Tm (3.15 Macif Vie - Macif \311pargne Vie) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 736.09 Tm (Document : note d'information du contrat Macif \311pargne Vie, juin 2026 \(macif.fr\). Calcul du montant global :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 722.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 722.09 Tm (<< Le contrat pr\351voit une participation aux b\351n\351fices. En phase d'\351pargne, Macif Vie s'engage \340 distribuer) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 711.09 Tm (annuellement au moins 90 % des produits financiers nets du support en euros au contrat Macif \311pargne Vie et) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 700.09 Tm (aux autres contrats du canton "Euro principal". >>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 686.09 Tm (R\351partition entre les assur\351s :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 672.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 672.09 Tm (Les conditions d'affectation de ces b\351n\351fices sont pr\351cis\351es \340 l'article 11 de la note \(<< Valeur de) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 661.09 Tm (l'\351pargne >>\) : r\351mun\351ration de l'\351pargne des adh\351rents du canton << Euro principal >>, selon les m\352mes) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 650.09 Tm (principes de capitalisation et de distribution que le contrat Multi Vie.) Tj ET
-BT /F2 10.00 Tf 1 0 0 1 56.00 634.89 Tm (3.16 MAIF Vie - Assurance vie Responsable et Solidaire) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 620.09 Tm (Document : notice d'information du contrat, \351dition 2022 \(dispositions fiscales et sociales au 01/09/2022 ;) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 609.09 Tm (version en ligne\). Calcul du montant global :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 595.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 595.09 Tm (<< Le contrat Assurance vie Responsable et Solidaire pr\351voit, sur le compartiment en euros, une) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 584.09 Tm (participation aux b\351n\351fices dont les modalit\351s de calcul et d'attribution sont pr\351cis\351es \340 l'article 4 "La) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 573.09 Tm (valorisation de votre \351pargne" \(page 22\). >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 777.09 Tm (ult\351rieurement aux contrats du canton "Euro principal". >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 766.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 766.09 Tm (Concr\350tement : capitalisation journali\350re au taux minimum garanti \(prorata temporis de fait pour toute) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 755.09 Tm (entr\351e/sortie en cours d'ann\351e\), puis int\351r\352ts compl\351mentaires uniformes en fin d'ann\351e, la PPB \351tant) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 744.09 Tm (mutualis\351e au niveau du canton.) Tj ET
+BT /F2 10.00 Tf 1 0 0 1 56.00 728.89 Tm (3.15 Macif Vie - Macif \311pargne Vie) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 714.09 Tm (Ann\351e de la police : 2026 \(note d'information de juin 2026\). Document : note d'information du contrat Macif) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 703.09 Tm (\311pargne Vie \(macif.fr\). Calcul du montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 689.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 689.09 Tm (<< Le contrat pr\351voit une participation aux b\351n\351fices. En phase d'\351pargne, Macif Vie s'engage \340 distribuer) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 678.09 Tm (annuellement au moins 90 % des produits financiers nets du support en euros au contrat Macif \311pargne Vie et) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 667.09 Tm (aux autres contrats du canton "Euro principal". >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 653.09 Tm (R\351partition entre les assur\351s :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 639.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 639.09 Tm (Les conditions d'affectation de ces b\351n\351fices sont pr\351cis\351es \340 l'article 11 de la note \(<< Valeur de) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 628.09 Tm (l'\351pargne >>\) : r\351mun\351ration de l'\351pargne des adh\351rents du canton << Euro principal >>, selon les m\352mes) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 617.09 Tm (principes de capitalisation et de distribution que le contrat Multi Vie.) Tj ET
+BT /F2 10.00 Tf 1 0 0 1 56.00 601.89 Tm (3.16 MAIF Vie - Assurance vie Responsable et Solidaire) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 587.09 Tm (Ann\351e de la police : 2022 \(notice \351dition 2022, fiscalit\351 au 01/09/2022\). Document : notice d'information du) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 576.09 Tm (contrat \(MAIF Vie\). Calcul du montant global :) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 58.00 562.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 562.09 Tm (Frais sur le compartiment euros : 0,60 %/an << calcul\351s prorata temporis sur une base journali\350re >> ; <<) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 551.09 Tm (effet de cliquet >> : l'\351pargne du compartiment euros ne peut jamais diminuer.) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 537.09 Tm (R\351partition entre les assur\351s :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 523.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 523.09 Tm (Modalit\351s d\351taill\351es \340 l'article 4 p. 22 \(non reproduit dans l'extrait\) : revalorisation annuelle du) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 512.09 Tm (compartiment euros avec cliquet, appliqu\351e \340 l'\351pargne de chaque adh\351rent au prorata de sa pr\351sence \(frais) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 501.09 Tm (prorata temporis journalier\).) Tj ET
-BT /F2 10.00 Tf 1 0 0 1 56.00 485.89 Tm (3.17 Matmut - Complice Vie) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 471.09 Tm (Document : conditions g\351n\351rales du contrat Complice Vie, r\351f\351rence v. 532-01, non dat\351e \(version en ligne,) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 460.09 Tm (matmut.fr\). Calcul du montant global :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 446.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 446.09 Tm (<< Pour le Fonds G\351n\351ral, le contrat pr\351voit une participation aux b\351n\351fices \351gale \340 100 % du solde du) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 435.09 Tm (compte de participation aux r\351sultats. Ce compte comporte notamment au cr\351dit un montant d'au moins 90 %) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 424.09 Tm (des r\351sultats financiers obtenus au cours de l'exercice au titre du Fonds G\351n\351ral de la cat\351gorie de) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 413.09 Tm (contrats \340 laquelle COMPLICE VIE est rattach\351, et au d\351bit le montant des frais de gestion administrative) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 402.09 Tm (et le montant des dotations [aux provisions]. >>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 388.09 Tm (R\351partition entre les assur\351s :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 374.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 374.09 Tm (La P&B est calcul\351e au niveau du Fonds G\351n\351ral << de la cat\351gorie de contrats >> \340 laquelle Complice Vie) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 363.09 Tm (est rattach\351e : la r\351partition s'op\350re au sein de cette cat\351gorie de contrats, la fraction distribu\351e \340) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 352.09 Tm (chaque adh\351sion \351tant servie via la revalorisation du fonds \(les crit\350res pr\351cis figurent dans les articles) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 341.09 Tm (du contrat non reproduits dans l'extrait\).) Tj ET
-BT /F2 10.00 Tf 1 0 0 1 56.00 325.89 Tm (3.18 Suravenir \(Cr\351dit Mutuel Ark\351a\) - MonFinancier Retraite Vie) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 311.09 Tm (Document : conditions g\351n\351rales valant note d'information, contrat individuel n\260 2173, non dat\351es \(version en) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 300.09 Tm (ligne, suravenir.fr\). Calcul du montant global :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 286.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 286.09 Tm (<< Pour chaque support libell\351 en euros, il existe une participation aux b\351n\351fices, \351gale \340 90 % au moins) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 275.09 Tm (du solde cr\351diteur du compte de r\351sultat, diminu\351e des int\351r\352ts calcul\351s au taux technique de 0,60 %) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 264.09 Tm (maximum et cr\351dit\351s aux provisions math\351matiques. >>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 250.09 Tm (R\351partition entre les assur\351s \(la plus explicite du corpus\) :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 236.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 236.09 Tm (<< La participation aux b\351n\351fices peut \352tre attribu\351e aux souscripteurs sous deux formes :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 225.09 Tm (individuellement, par affectation imm\351diate au prorata de la provision math\351matique au 31 d\351cembre et,) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 214.09 Tm (collectivement, par affectation partielle \340 la provision pour participation aux b\351n\351fices. >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 562.09 Tm (<< Le contrat Assurance vie Responsable et Solidaire pr\351voit, sur le compartiment en euros, une) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 551.09 Tm (participation aux b\351n\351fices dont les modalit\351s de calcul et d'attribution sont pr\351cis\351es \340 l'article 4 "La) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 540.09 Tm (valorisation de votre \351pargne" \(page 22\). >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 529.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 529.09 Tm (Frais sur le compartiment euros : 0,60 %/an << calcul\351s prorata temporis sur une base journali\350re >> ; <<) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 518.09 Tm (effet de cliquet >> : l'\351pargne du compartiment euros ne peut jamais diminuer.) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 504.09 Tm (R\351partition entre les assur\351s :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 490.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 490.09 Tm (Modalit\351s d\351taill\351es \340 l'article 4 p. 22 \(non reproduit dans l'extrait\) : revalorisation annuelle du) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 479.09 Tm (compartiment euros avec cliquet, appliqu\351e \340 l'\351pargne de chaque adh\351rent au prorata de sa pr\351sence \(frais) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 468.09 Tm (prorata temporis journalier\).) Tj ET
+BT /F2 10.00 Tf 1 0 0 1 56.00 452.89 Tm (3.17 Matmut - Complice Vie) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 438.09 Tm (Ann\351e de la police : s.d. \(CG r\351f. v. 532-01, non dat\351e, version en ligne 2026\). Document : conditions) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 427.09 Tm (g\351n\351rales du contrat Complice Vie \(matmut.fr\). Calcul du montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 413.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 413.09 Tm (<< Pour le Fonds G\351n\351ral, le contrat pr\351voit une participation aux b\351n\351fices \351gale \340 100 % du solde du) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 402.09 Tm (compte de participation aux r\351sultats. Ce compte comporte notamment au cr\351dit un montant d'au moins 90 %) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 391.09 Tm (des r\351sultats financiers obtenus au cours de l'exercice au titre du Fonds G\351n\351ral de la cat\351gorie de) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 380.09 Tm (contrats \340 laquelle COMPLICE VIE est rattach\351, et au d\351bit le montant des frais de gestion administrative) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 369.09 Tm (et le montant des dotations [aux provisions]. >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 355.09 Tm (R\351partition entre les assur\351s :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 341.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 341.09 Tm (La P&B est calcul\351e au niveau du Fonds G\351n\351ral << de la cat\351gorie de contrats >> \340 laquelle Complice Vie) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 330.09 Tm (est rattach\351e : la r\351partition s'op\350re au sein de cette cat\351gorie de contrats, la fraction distribu\351e \340) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 319.09 Tm (chaque adh\351sion \351tant servie via la revalorisation du fonds \(les crit\350res pr\351cis figurent dans les articles) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 308.09 Tm (du contrat non reproduits dans l'extrait\).) Tj ET
+BT /F2 10.00 Tf 1 0 0 1 56.00 292.89 Tm (3.18 Suravenir \(Cr\351dit Mutuel Ark\351a\) - MonFinancier Retraite Vie) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 278.09 Tm (Ann\351e de la police : s.d. \(CG non dat\351es, version en ligne 2026\). Document : conditions g\351n\351rales valant note) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 267.09 Tm (d'information, contrat individuel n\260 2173 \(suravenir.fr\). Calcul du montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 253.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 253.09 Tm (<< Pour chaque support libell\351 en euros, il existe une participation aux b\351n\351fices, \351gale \340 90 % au moins) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 242.09 Tm (du solde cr\351diteur du compte de r\351sultat, diminu\351e des int\351r\352ts calcul\351s au taux technique de 0,60 %) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 231.09 Tm (maximum et cr\351dit\351s aux provisions math\351matiques. >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 217.09 Tm (R\351partition entre les assur\351s \(la plus explicite du corpus\) :) Tj ET
 BT /F1 8.80 Tf 1 0 0 1 58.00 203.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 203.09 Tm (<< La revalorisation, pour l'ann\351e, est constitu\351e des int\351r\352ts calcul\351s au taux technique et de la) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 192.09 Tm (participation aux b\351n\351fices affect\351e directement aux provisions math\351matiques, augment\351e le cas \351ch\351ant) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 181.09 Tm (d'une reprise sur la provision pour participation aux b\351n\351fices et diminu\351e des frais annuels de gestion.) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 170.09 Tm (>>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 159.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 159.09 Tm (Sorties anticip\351es : valorisation << sur la base de 80 % du dernier taux annuel servi du fonds concern\351) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 148.09 Tm ([...] au prorata de la dur\351e \351coul\351e depuis la derni\350re date de r\351partition des b\351n\351fices >> ; rachat en) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 137.09 Tm (cours d'ann\351e : << au prorata temporis de la dur\351e \351coul\351e entre le 1er janvier de l'ann\351e du rachat et la) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 126.09 Tm (date de rachat >>.) Tj ET
-BT /F2 10.00 Tf 1 0 0 1 56.00 110.89 Tm (3.19 Swiss Life France - SwissLife Strat\351gic Vie G\351n\351ration) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 96.09 Tm (Document : dispositions g\351n\351rales valant note d'information, \351dition 2025 \(swisslife.fr\). Calcul du montant) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 85.09 Tm (global :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 71.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 71.09 Tm (<< Le contrat \351tant exclusivement adoss\351 \340 des unit\351s de compte \(contrat \340 capital variable vis\351 \340) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 60.09 Tm (l'article A. 331-3 du Code des assurances\), le contrat ne comporte pas de participation aux b\351n\351fices) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 203.09 Tm (<< La participation aux b\351n\351fices peut \352tre attribu\351e aux souscripteurs sous deux formes :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 192.09 Tm (individuellement, par affectation imm\351diate au prorata de la provision math\351matique au 31 d\351cembre et,) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 181.09 Tm (collectivement, par affectation partielle \340 la provision pour participation aux b\351n\351fices. >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 170.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 170.09 Tm (<< La revalorisation, pour l'ann\351e, est constitu\351e des int\351r\352ts calcul\351s au taux technique et de la) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 159.09 Tm (participation aux b\351n\351fices affect\351e directement aux provisions math\351matiques, augment\351e le cas \351ch\351ant) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 148.09 Tm (d'une reprise sur la provision pour participation aux b\351n\351fices et diminu\351e des frais annuels de gestion.) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 137.09 Tm (>>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 126.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 126.09 Tm (Sorties anticip\351es : valorisation << sur la base de 80 % du dernier taux annuel servi du fonds concern\351) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 115.09 Tm ([...] au prorata de la dur\351e \351coul\351e depuis la derni\350re date de r\351partition des b\351n\351fices >> ; rachat en) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 104.09 Tm (cours d'ann\351e : << au prorata temporis de la dur\351e \351coul\351e entre le 1er janvier de l'ann\351e du rachat et la) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 93.09 Tm (date de rachat >>.) Tj ET
 endstream
 endobj
 13 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 15 0 R /F2 16 0 R /F3 17 0 R >> >> /Contents 14 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 17 0 R /F2 18 0 R /F3 19 0 R >> >> /Contents 14 0 R >>
 endobj
 14 0 obj
-<< /Length 8887 >>
+<< /Length 9063 >>
 stream
-BT /F1 8.80 Tf 1 0 0 1 67.00 777.09 Tm (contractuelle \(voir article 3.3 \247 valorisation\). >>) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 763.09 Tm (R\351partition entre les assur\351s : sans objet \(contrat 100 % UC\).) Tj ET
-56.00 753.89 m 539.28 753.89 l 0.6 w S
-BT /F2 11.50 Tf 1 0 0 1 56.00 728.39 Tm (4. Premiers enseignements) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 712.09 Tm (1. Trois familles de politiques de calcul. \(a\) Engagements contractuels sup\351rieurs au r\351glementaire avec) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 701.09 Tm (cantonnement : AFER/Abeille Vie \(100 % des b\351n\351fices nets du canton\), Macif Vie \(95 %/90 % du canton Euro) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 690.09 Tm (principal\), GMF Vie \(100 % du solde apr\350s >= 90 % du compte financier\), Matmut \(100 % du compte de) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 679.09 Tm (participation aux r\351sultats, >= 90 % des r\351sultats financiers\), Suravenir \(>= 90 % du solde cr\351diteur\),) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 668.09 Tm (Spirica/Linxea \(>= 90 % du rendement net\). \(b\) Minimaux r\351glementaires \(85 % financier / 90 % technique\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 657.09 Tm (contractuels : Ar\351as Vie. \(c\) Absence d'engagement chiffr\351 : Generali \(Bourso Vie\), Cardif \(Lucya\), Groupama) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 646.09 Tm (\(Modulation\), Spirica \(PER Eres\), Predica et CNP \(taux d\351termin\351 chaque ann\351e\). 2. R\351partition entre assur\351s) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 635.09 Tm (: deux grands mod\350les. Le mod\350le le plus explicite \(Suravenir\) combine une distribution individuelle au) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 624.09 Tm (prorata de la provision math\351matique au 31/12 et une distribution collective via la PPB ; le mod\350le Macif) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 613.09 Tm (combine capitalisation journali\350re au taux minimum garanti \(prorata temporis\) et int\351r\352ts compl\351mentaires) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 602.09 Tm (uniformes de fin d'ann\351e ; GMF sert des int\351r\352ts tous les 15 jours puis le solde aux adh\351sions en cours au) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 591.09 Tm (31/12. Dans tous les cas, la cl\351 de r\351partition entre assur\351s d'un m\352me contrat/support est le montant) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 580.09 Tm (d'\351pargne \(provision math\351matique\) d\351tenu, avec prorata temporis pour les mouvements en cours d'ann\351e et un) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 569.09 Tm (lissage par la PPB mutualis\351e au niveau du canton ou de la cat\351gorie de contrats. 3. Le cantonnement change) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 558.09 Tm (la nature de l'engagement \(Macif, Abeille Vie\) : le canton interdit contractuellement tout transfert de) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 547.09 Tm (produits financiers vers les fonds propres ; les PPB des cantons sont redistribu\351es << aux contrats du canton) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 536.09 Tm (>>. 4. Les taux planchers sont rares \(GMF : >= 60 % du taux servi moyen des 2 derniers exercices ; Suravenir) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 525.09 Tm (: taux technique <= 0,60 %\) ; la plupart des contrats r\351cents ne comportent plus de taux minimum garanti) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 514.09 Tm (\(Groupama Modulation, Macif : taux minimum r\351glementaire\). 5. Contrats 100 % UC \(Allianz ARI4L, SwissLife) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 503.09 Tm (Strat\351gic Vie G\351n\351ration\) : aucune P&B ; seuls les supports \340 dividendes reversent en principe 100 % des) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 492.09 Tm (revenus distribu\351s \(Cardif, Spirica, Groupama\).) Tj ET
-56.00 482.89 m 539.28 482.89 l 0.6 w S
-BT /F2 11.50 Tf 1 0 0 1 56.00 457.39 Tm (5. Sources, dates et limites) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 441.09 Tm (Documents sources et dates :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 427.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 427.09 Tm (AFER : documentation contractuelle du contrat AFER, \351dition novembre 2024 \(afer.fr\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 416.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 416.09 Tm (Allianz : dispositions g\351n\351rales Retraite Invest4Life, r\351f. DPP 12-048, d\351cembre 2012) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 405.09 Tm (\(espaceclient.allianz.fr\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 394.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 394.09 Tm (AXA : notice Coralis S\351lection, version en vigueur 2025 \(miroir de distribution ; axathema.fr bloque) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 383.09 Tm (l'acc\350s automatis\351\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 372.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 372.09 Tm (Cardif : notice Lucya Cardif, r\351f. V.970-01, version publi\351e 2025-2026 \(lucya.com\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 361.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 361.09 Tm (CNP : DIC CNP One / CNP Patrimoine, produit C7B, 16/09/2026 \(dic.cnp.fr\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 350.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 350.09 Tm (Predica : DIS support euros EuroCA2, 30/12/2025 \(priips.predica.com\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 339.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 339.09 Tm (Ar\351as Vie : CG multisupport 3, r\351f. V 025 BA 826, non dat\351e \(areas.fr\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 328.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 328.09 Tm (Generali : notice valant CG Bourso Vie, version 2025 \(generali.fr / boursorama.com\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 317.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 317.09 Tm (GMF : encadr\351 d'information et notice Altin\351o, non dat\351s \(version en ligne\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 306.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 306.09 Tm (Groupama Gan Vie : note d'information Groupama Modulation, janvier 2024 \(groupama-fonds.webfg.net\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 295.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 295.09 Tm (Harmonie Mutuelle : CG \311pargne Vie, non dat\351es \(harmonie-mutuelle.fr\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 284.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 284.09 Tm (Spirica : CG LINXEA Spirit, r\351f. CG1145 du 01/09/2018 \(linxea.com\) ; CG PER Eres du 01/10/2022 \(gpm.fr\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 273.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 273.09 Tm (Macif Vie : notes d'information Multi Vie et Macif \311pargne Vie, juin 2026 \(macif.fr\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 262.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 262.09 Tm (MAIF : notice Assurance vie Responsable et Solidaire, \351dition 2022 \(fiscalit\351 au 01/09/2022\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 251.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 251.09 Tm (Matmut : CG Complice Vie, r\351f. v. 532-01, non dat\351e \(matmut.fr\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 240.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 240.09 Tm (Suravenir : CG MonFinancier Retraite Vie, contrat n\260 2173, non dat\351es \(suravenir.fr\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 229.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 229.09 Tm (Swiss Life : dispositions g\351n\351rales SwissLife Strat\351gic Vie G\351n\351ration, \351dition 2025 \(swisslife.fr\)) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 56.00 215.09 Tm (Limites :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 201.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 201.09 Tm (Les textes ont \351t\351 extraits par lecture automatis\351e, tronqu\351e aux premiers caract\350res de chaque document :) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 190.09 Tm (lorsque l'article d\351taill\351 de r\351partition \(souvent en milieu ou fin de document\) n'a pas pu \352tre reproduit,) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 179.09 Tm (la fiche indique la r\351f\351rence exacte de l'article et les \351l\351ments disponibles.) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 168.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 168.09 Tm (Pour AXA France Vie et Cardif, les sites des assureurs bloquent l'acc\350s automatis\351 : les extraits) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 157.09 Tm (proviennent de miroirs de distribution, \340 croiser avec les versions officielles en vigueur.) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 146.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 146.09 Tm (Les dates des documents sont celles affich\351es par les documents eux-m\352mes ou leurs portails ; << non dat\351e) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 135.09 Tm (>> signifie que la version en ligne consult\351e le 7 d\351cembre 2026 ne portait pas de date d'\351dition lisible) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 124.09 Tm (dans l'extrait.) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 58.00 113.09 Tm (-) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 113.09 Tm (Absents de cette vague \(documents non localis\351s en lecture automatis\351e\) : Soci\351t\351 G\351n\351rale \(Sogecap\), CNP) Tj ET
-BT /F1 8.80 Tf 1 0 0 1 67.00 102.09 Tm (au-del\340 du DIC, etc., \340 compl\351ter dans une vague 2.) Tj ET
+BT /F2 10.00 Tf 1 0 0 1 56.00 775.89 Tm (3.19 Swiss Life France - SwissLife Strat\351gic Vie G\351n\351ration) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 761.09 Tm (Ann\351e de la police : 2025 \(dispositions g\351n\351rales, \351dition 2025\). Document : dispositions g\351n\351rales valant) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 750.09 Tm (note d'information \(swisslife.fr\). Calcul du montant global :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 736.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 736.09 Tm (<< Le contrat \351tant exclusivement adoss\351 \340 des unit\351s de compte \(contrat \340 capital variable vis\351 \340) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 725.09 Tm (l'article A. 331-3 du Code des assurances\), le contrat ne comporte pas de participation aux b\351n\351fices) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 714.09 Tm (contractuelle \(voir article 3.3 \247 valorisation\). >>) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 700.09 Tm (R\351partition entre les assur\351s : sans objet \(contrat 100 % UC\).) Tj ET
+56.00 690.89 m 539.28 690.89 l 0.6 w S
+BT /F2 11.50 Tf 1 0 0 1 56.00 665.39 Tm (4. Premiers enseignements) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 649.09 Tm (1. Trois familles de politiques de calcul. \(a\) Engagements contractuels sup\351rieurs au r\351glementaire avec) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 638.09 Tm (cantonnement : AFER/Abeille Vie \(100 % des b\351n\351fices nets du canton\), Macif Vie \(95 %/90 % du canton Euro) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 627.09 Tm (principal\), GMF Vie \(100 % du solde apr\350s >= 90 % du compte financier\), Matmut \(100 % du compte de) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 616.09 Tm (participation aux r\351sultats, >= 90 % des r\351sultats financiers\), Suravenir \(>= 90 % du solde cr\351diteur\),) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 605.09 Tm (Spirica/Linxea \(>= 90 % du rendement net\). \(b\) Minimaux r\351glementaires \(85 % financier / 90 % technique\)) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 594.09 Tm (contractuels : Ar\351as Vie. \(c\) Absence d'engagement chiffr\351 : Generali \(Bourso Vie\), Cardif \(Lucya\), Groupama) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 583.09 Tm (\(Modulation\), Spirica \(PER Eres\), Predica et CNP \(taux d\351termin\351 chaque ann\351e\). 2. R\351partition entre assur\351s) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 572.09 Tm (: deux grands mod\350les. Le mod\350le le plus explicite \(Suravenir\) combine une distribution individuelle au) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 561.09 Tm (prorata de la provision math\351matique au 31/12 et une distribution collective via la PPB ; le mod\350le Macif) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 550.09 Tm (combine capitalisation journali\350re au taux minimum garanti \(prorata temporis\) et int\351r\352ts compl\351mentaires) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 539.09 Tm (uniformes de fin d'ann\351e ; GMF sert des int\351r\352ts tous les 15 jours puis le solde aux adh\351sions en cours au) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 528.09 Tm (31/12. Dans tous les cas, la cl\351 de r\351partition entre assur\351s d'un m\352me contrat/support est le montant) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 517.09 Tm (d'\351pargne \(provision math\351matique\) d\351tenu, avec prorata temporis pour les mouvements en cours d'ann\351e et un) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 506.09 Tm (lissage par la PPB mutualis\351e au niveau du canton ou de la cat\351gorie de contrats. 3. Le cantonnement change) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 495.09 Tm (la nature de l'engagement \(Macif, Abeille Vie\) : le canton interdit contractuellement tout transfert de) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 484.09 Tm (produits financiers vers les fonds propres ; les PPB des cantons sont redistribu\351es << aux contrats du canton) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 473.09 Tm (>>. 4. Les taux planchers sont rares \(GMF : >= 60 % du taux servi moyen des 2 derniers exercices ; Suravenir) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 462.09 Tm (: taux technique <= 0,60 %\) ; la plupart des contrats r\351cents ne comportent plus de taux minimum garanti) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 451.09 Tm (\(Groupama Modulation, Macif : taux minimum r\351glementaire\). 5. Contrats 100 % UC \(Allianz ARI4L, SwissLife) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 440.09 Tm (Strat\351gic Vie G\351n\351ration\) : aucune P&B ; seuls les supports \340 dividendes reversent en principe 100 % des) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 429.09 Tm (revenus distribu\351s \(Cardif, Spirica, Groupama\). 6. Anciennet\351 des polices. Les versions consult\351es) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 418.09 Tm (s'\351chelonnent de 2012 \(Allianz ARI4L\) \340 2026 \(Macif, CNP\) ; les engagements les plus favorables \(Macif 95 %) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 407.09 Tm (avec cantonnement\) figurent dans les polices les plus r\351centes, ce qui invite \340 dater syst\351matiquement chaque) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 396.09 Tm (clause lors des mises \340 jour r\351glementaires du corpus.) Tj ET
+56.00 386.89 m 539.28 386.89 l 0.6 w S
+BT /F2 11.50 Tf 1 0 0 1 56.00 361.39 Tm (5. Sources, dates et limites) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 345.09 Tm (Documents sources, par ann\351e de police :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 331.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 331.09 Tm (2012 : Allianz, dispositions g\351n\351rales Retraite Invest4Life, r\351f. DPP 12-048, d\351cembre 2012) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 320.09 Tm (\(espaceclient.allianz.fr\)) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 309.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 309.09 Tm (2018 : Spirica, CG LINXEA Spirit, r\351f. CG1145 du 01/09/2018 \(linxea.com\)) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 298.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 298.09 Tm (2022 : Spirica, CG PER Eres du 01/10/2022 \(gpm.fr\) ; MAIF Vie, notice Assurance vie Responsable et) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 287.09 Tm (Solidaire, \351dition 2022 \(fiscalit\351 au 01/09/2022\)) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 276.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 276.09 Tm (2024 : Abeille Vie, documentation contractuelle du contrat AFER, \351dition novembre 2024 \(afer.fr\) ; Groupama) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 265.09 Tm (Gan Vie, note d'information Groupama Modulation, janvier 2024 \(groupama-fonds.webfg.net\)) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 254.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 254.09 Tm (2025 : AXA France Vie, notice Coralis S\351lection, version en vigueur 2025 \(miroir de distribution ;) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 243.09 Tm (axathema.fr bloque l'acc\350s automatis\351\) ; Cardif, notice Lucya Cardif, r\351f. V.970-01 \(lucya.com\) ; Predica,) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 232.09 Tm (DIS support euros EuroCA2, 30/12/2025 \(priips.predica.com\) ; Generali, notice valant CG Bourso Vie, version) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 221.09 Tm (2025 \(generali.fr / boursorama.com\) ; Swiss Life, dispositions g\351n\351rales SwissLife Strat\351gic Vie) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 210.09 Tm (G\351n\351ration, \351dition 2025 \(swisslife.fr\)) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 199.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 199.09 Tm (2026 : CNP, DIC CNP One / CNP Patrimoine, produit C7B, 16/09/2026 \(dic.cnp.fr\) ; Macif Vie, notes) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 188.09 Tm (d'information Multi Vie et Macif \311pargne Vie, juin 2026 \(macif.fr\)) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 177.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 177.09 Tm (s.d. \(version en ligne au 7/12/2026\) : Ar\351as Vie, CG multisupport 3, r\351f. V 025 BA 826 \(areas.fr\) ; GMF) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 166.09 Tm (Vie, encadr\351 et notice Altin\351o ; Harmonie Mutuelle, CG \311pargne Vie \(harmonie-mutuelle.fr\) ; Matmut, CG) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 155.09 Tm (Complice Vie, r\351f. v. 532-01 \(matmut.fr\) ; Suravenir, CG MonFinancier Retraite Vie, contrat n\260 2173) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 144.09 Tm (\(suravenir.fr\)) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 56.00 130.09 Tm (Limites :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 116.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 116.09 Tm (Les textes ont \351t\351 extraits par lecture automatis\351e, tronqu\351e aux premiers caract\350res de chaque document :) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 105.09 Tm (lorsque l'article d\351taill\351 de r\351partition \(souvent en milieu ou fin de document\) n'a pas pu \352tre reproduit,) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 94.09 Tm (la fiche indique la r\351f\351rence exacte de l'article et les \351l\351ments disponibles.) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 83.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 83.09 Tm (Pour AXA France Vie et Cardif, les sites des assureurs bloquent l'acc\350s automatis\351 : les extraits) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 72.09 Tm (proviennent de miroirs de distribution, \340 croiser avec les versions officielles en vigueur.) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 61.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 61.09 Tm (L'ann\351e de police indiqu\351e est celle de la version du document consult\351e en ligne le 7 d\351cembre 2026 ; elle) Tj ET
 endstream
 endobj
 15 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 17 0 R /F2 18 0 R /F3 19 0 R >> >> /Contents 16 0 R >>
 endobj
 16 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+<< /Length 598 >>
+stream
+BT /F1 8.80 Tf 1 0 0 1 67.00 777.09 Tm (peut diff\351rer de l'ann\351e de cr\351ation du contrat \(ex. AFER cr\351\351 en 1976, version 2024 consult\351e ; Linxea) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 766.09 Tm (Spirit lanc\351 en 2015, CG 2018 consult\351es\).) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 58.00 755.09 Tm (-) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 755.09 Tm (Absents de cette vague \(documents non localis\351s en lecture automatis\351e\) : Soci\351t\351 G\351n\351rale \(Sogecap\), CNP) Tj ET
+BT /F1 8.80 Tf 1 0 0 1 67.00 744.09 Tm (au-del\340 du DIC, etc., \340 compl\351ter dans une vague 2.) Tj ET
+endstream
 endobj
 17 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+18 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+19 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
 endobj
 xref
-0 18
+0 20
 0000000000 65535 f 
 0000000026 00000 n 
 0000000075 00000 n 
-0000000164 00000 n 
-0000000319 00000 n 
-0000011474 00000 n 
-0000011629 00000 n 
-0000020213 00000 n 
-0000020368 00000 n 
-0000028577 00000 n 
-0000028733 00000 n 
-0000037156 00000 n 
-0000037313 00000 n 
-0000045906 00000 n 
-0000046063 00000 n 
-0000055003 00000 n 
-0000055101 00000 n 
-0000055204 00000 n 
+0000000171 00000 n 
+0000000326 00000 n 
+0000012446 00000 n 
+0000012601 00000 n 
+0000021901 00000 n 
+0000022056 00000 n 
+0000030479 00000 n 
+0000030635 00000 n 
+0000039042 00000 n 
+0000039199 00000 n 
+0000047585 00000 n 
+0000047742 00000 n 
+0000056858 00000 n 
+0000057015 00000 n 
+0000057665 00000 n 
+0000057763 00000 n 
+0000057866 00000 n 
 trailer
-<< /Size 18 /Root 1 0 R >>
+<< /Size 20 /Root 1 0 R >>
 startxref
-55310
+57972
 %%EOF
